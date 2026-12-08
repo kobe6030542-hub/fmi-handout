@@ -1,0 +1,52 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+cb,商業銀行,commercial banks,吸收存款、放款賺錢的金融中介。,18,313,整個銀行業，但是在美國則大約有8000家商業銀行,0.95,ok,否
+nb,國家銀行,national banks,聯邦發照、由貨幣監理署監理的銀行。,18,314,nationalbanks)，它由美國財政部的一個部門一貨幣監理署監管,0.95,ok,否
+sb,州立銀行,state banks,由各州發照的銀行。,18,314,稱為州立銀行，statebanks),0.95,ok,否
+dual,雙重銀行體系,dual banking system,聯邦發照和州發照的銀行並存。,18,314,雙重銀行體系(dualbankingsystem)，即由聯邦政府監管的銀行與由各州監管的銀行並行運作,0.95,ok,否
+occ,貨幣監理署,Office of the Comptroller of the Currency,財政部底下監理國家銀行的機關。,18,314,美國貨幣監理署對擁有商業銀行體系一半以上資產的3000家,0.95,ok,否
+fed,聯準會,Federal Reserve System,1913 年成立的美國中央銀行。,18,314,直到1913年，美國為了建立更安全的銀行體系而成立了聯邦儲備系統,0.95,ok,否
+fdic,聯邦存款保險公司,FDIC,為銀行存款提供保險。,18,314,1933年銀行立法建立起聯邦存款保險公司,0.95,ok,否
+gs,格拉斯—史蒂格爾法案,Glass-Steagall Act,1933 年銀行法，禁止商業銀行承銷公司證券。,18,314,〈也被稱為《格拉斯一斯蒂格爾法案》）規定禁止商業銀行承銷或交易公司證券,0.95,ok,否
+bhc,銀行控股公司,bank holding companies,擁有一家或多家銀行的公司。,18,315,擁有一家或多家銀行的公司（稱為銀行控股公司,0.95,ok,否
+fi,金融創新,financial innovation,金融環境改變時，金融機構找有利可圖的新產品。,18,315,金融環境的改變會刺激金融機構尋找可能有利可,0.95,ok,否
+fe,金融工程,financial engineering,研究開發新金融產品和服務的過程。,18,315,研究和開發新的產品與服務以滿足顧客的需要並獲取利潤，這一過程被稱為金融工程(financial,0.95,ok,否
+demand,對需求改變的反應,responses to changes in demand conditions,例如利率波動變大帶來的創新。,18,315,對需求改變的反應,0.95,ok,否
+supply,對供給改變的反應,responses to changes in supply conditions,資訊科技降低成本帶來的創新。,18,316,對供給改變的反應,0.95,ok,否
+avoid,規避管制,avoidance of existing regulations,為了繞過管制而出現的創新。,18,320,規避現存的監管法規,0.95,ok,否
+irr,利率風險,interest-rate risk,利率變動造成報酬不確定的風險。,18,315,回憶一下，與利率波動以及回報率有關的風險被稱為利率風險,0.95,ok,否
+arm,可變利率房貸,adjustable-rate mortgages,利率跟著市場利率調整的房貸。,18,316,加利福尼亞的儲蓄和貸款機構開始發行可變利率抵押貸款,0.95,ok,否
+deriv,金融衍生性商品,financial derivatives,例如利率期貨，可以用來避險。,18,316,(financialderivatives)的期貨合約，就能用它來進行套期保值,0.95,ok,否
+card,銀行信用卡,bank credit cards,Visa、萬事達卡等銀行發行的信用卡。,18,316,功的銀行信用卡計劃,0.95,ok,否
+debit,簽帳金融卡,debit cards,消費金額立刻從帳戶扣掉的卡。,18,317,銀行信用卡的成功促使金融機構推出一種新的金融創新，即簽帳金融卡,0.95,ok,否
+atm,自動櫃員機,automated teller machines,可以提款、存款、轉帳的機器。,18,317,電子銀行裝置的一種重要形式是自動櫃員機,0.95,ok,否
+vb,虛擬銀行,virtual bank,沒有實體分行、只存在網路上的銀行。,18,317,沒有實際場所，只存在於網路中的銀行，即虛擬銀行(virtualbank)出現了,0.95,ok,否
+emoney,電子貨幣,electronic money,只以電子形式存在的錢。,18,318,以電子貨幣(electronicmoney或e-money)的形式,0.95,ok,否
+junk,垃圾債券,junk bonds,評等在 Baa 以下的債券。,18,319,這樣的債券被貶稱為,0.95,ok,否
+cp,商業票據,commercial paper,大企業和大銀行發行的短期債務證券。,18,320,商業票據是由大銀行和大公司發行的一種短期債務證券,0.95,ok,否
+secz,證券化,securitization,把流動性低的貸款變成可以買賣的證券。,18,320,證券化(securitization)是將不具流動性的金融資產,0.95,ok,否
+loop,鑽漏洞,loophole mining,規避管制的過程。,18,320,將這種規避監管法規的過程描述為,0.95,ok,否
+rr,法定準備金要求,reserve requirements,像對存款課 i × r 的稅。,18,320,理解法定準備金要求導致金融創新的關鍵是要認識到,0.95,ok,否
+regq,Q 條例,Regulation Q,定期存款利率的上限。,18,321,聯儲對定期存款可以支付的利率水平制定了最高上限,0.95,ok,否
+disint,脫媒,disintermediation,存款流出銀行，可貸資金減少。,18,321,存款的流失減少了銀行的可貸資金量（被稱為脫媒，,0.95,ok,否
+mmf,貨幣市場共同基金,money market mutual funds,可以開支票、不算存款的基金。,18,321,貨幣市場共同基金會發行股份，這些股份可以透過簽發支票以固定價格,0.95,ok,否
+sweep,清掃帳戶,sweep accounts,每天把超額餘額掃去買隔夜證券。,18,321,促使銀行規避法定準備金要求影響的另外一項創新是清理賬戶(sweepaccount),0.95,ok,否
+strips,本息分離國債,Treasury strips,把附息國債拆成一組零息債券。,18,322,本息剝離國債。越受歡迎的本息剝離零息國債的利率水平越低,0.95,ok,否
+trad,傳統銀行業務,traditional banking,借短貸長的資產轉換。,18,323,銀行業傳統的金融中介職能指的是發放長期貸款，然後透過發行短期存款來為這些貸款融資,0.95,ok,否
+branch,分行限制,branching restrictions,限制銀行開設分行的規定。,18,326,美國有這麼多的商業銀行實際上反映了過去對這些金融機構開設分支機構(branches）,0.95,ok,否
+mcf,麥克法登法案,McFadden Act,1927 年，實際上禁止跨州設分行。,18,326,1927年的《麥克法登法案》頒佈的目的在於使國家銀行和州立銀行受到同等的對,0.95,ok,否
+consol,銀行合併,bank consolidation,銀行數目減少的主因。,18,328,商業銀行數量減少的主要因素是什麼呢？答案就是銀行合併,0.95,ok,否
+eos,規模經濟,economies of scale,規模越大，平均成本越低。,18,328,規模經濟的優勢。兼併和收購能夠解釋銀行合併的第一個階段,0.95,ok,否
+scope,範圍經濟,economies of scope,用同一種資源生產多種產品和服務。,18,328,還會增加範圍經濟(economiesofscope)，即用一種資源生產出許多不同產品和服務的能力,0.95,ok,否
+srb,超級區域銀行,superregional banks,貨幣中心城市以外靠擴張壯大的銀行。,18,328,銀行即跨區域銀行（superregionalbanks)的發展,0.95,ok,否
+lcbo,大型複雜銀行組織,"large, complex banking organizations",合併後的大型綜合金融機構。,18,328,被美聯儲稱為大型、綜合化銀行組織機構,0.95,ok,否
+rn,里格—尼爾法案,Riegle-Neal Act,1994 年，開放跨州收購和跨州分行。,18,329,《裡格一尼爾州際銀行與分支機構開設效率法案》的透過進一步刺激銀行合併,0.95,ok,否
+glb,金融服務現代化法案,Gramm-Leach-Bliley Act,1999 年，廢除分業規定。,18,331,年的《金融服務現代化法案》允許證券公司和保險公司收購銀行,0.95,ok,否
+struct,銀行與證券業的體制,banking and securities structures,世界上有三種基本體制。,18,331,基本的銀行和證券業結構型別,0.95,ok,否
+univ,德式全能銀行,universal banking,銀行、證券、保險在同一個法人裡。,18,331,第一類是德國、荷蘭和瑞士實行的全能銀行制,0.95,ok,否
+brit,英式全能銀行,British-style universal banking,可承銷證券，但多用子公司。,18,331,第二類是英國式的仝能銀行,0.95,ok,否
+sep,法律分業體制,legally separated system,美國、日本：法律規定銀行和證券分業。,18,332,第三類是美國和日本這類由法律規定銀行業和證券業分業經營的制度,0.95,ok,否
+intl,國際銀行業務,international banking,銀行跨國經營。,18,332,跨國銀行業務的驚人發展,0.95,ok,否
+euro,歐洲美元,Eurodollars,存在美國以外、以美元計價的存款。,18,332,當美國賬戶中的存款轉移到國外銀行仍保持美元形式時，就創造出了歐洲美元,0.95,ok,否
+edge,埃奇法公司,Edge Act corporation,專做國際銀行業務的特殊子公司。,18,333,即主要從事國際銀行業務的特殊的附屬公司,0.95,ok,否
+ibf,國際銀行業務設施,international banking facilities,設在美國、享受境外待遇的業務單位。,18,333,它能夠接受外國人的定期存款，但是不必受準備金要求和利息支付限制條件的約束,0.95,ok,否
+iba,國際銀行法,International Banking Act of 1978,讓外國銀行和國內銀行比較平等。,18,333,《國際銀行法》的透過，使外國銀行和國內銀行處於比較,0.95,ok,否
