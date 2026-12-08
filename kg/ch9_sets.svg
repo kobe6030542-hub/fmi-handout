@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-09T02:13:40.450849</dc:date>
+    <dc:date>2026-12-09T02:50:03.095172</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ C 138.839696 380.514321 104.312471 463.870416 104.312471 550.774165
 C 104.312471 637.677913 138.839696 721.034009 200.289926 782.484239 
 C 261.740156 843.934469 345.096251 878.461694 432 878.461694 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 408.439711 758.382217 
@@ -53,7 +53,7 @@ C 341.477132 644.642941 333.590552 663.682829 333.590552 683.533058
 C 333.590552 703.383287 341.477132 722.423174 355.513363 736.459406 
 C 369.549595 750.495637 388.589482 758.382217 408.439711 758.382217 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 477.288219 618.468528 
@@ -66,7 +66,7 @@ C 410.32564 504.729252 402.43906 523.76914 402.43906 543.619369
 C 402.43906 563.469598 410.32564 582.509485 424.361872 596.545717 
 C 438.398103 610.581948 457.43799 618.468528 477.288219 618.468528 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 630.148835 587.653116 
@@ -79,7 +79,7 @@ C 563.186256 473.91384 555.299676 492.953728 555.299676 512.803957
 C 555.299676 532.654186 563.186256 551.694073 577.222487 565.730305 
 C 591.258719 579.766536 610.298606 587.653116 630.148835 587.653116 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 321.695156 628.800815 
@@ -92,7 +92,7 @@ C 254.732577 515.06154 246.845997 534.101427 246.845997 553.951656
 C 246.845997 573.801885 254.732577 592.841772 268.768808 606.878004 
 C 282.80504 620.914236 301.844927 628.800815 321.695156 628.800815 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 527.031598 470.679645 
@@ -105,7 +105,7 @@ C 460.069018 356.94037 452.182439 375.980257 452.182439 395.830486
 C 452.182439 415.680715 460.069018 434.720603 474.10525 448.756834 
 C 488.141481 462.793066 507.181369 470.679645 527.031598 470.679645 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 371.438535 481.011933 
@@ -118,7 +118,7 @@ C 304.475955 367.272657 296.589376 386.312545 296.589376 406.162774
 C 296.589376 426.013003 304.475955 445.05289 318.512187 459.089122 
 C 332.548418 473.125353 351.588306 481.011933 371.438535 481.011933 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 252.846648 768.714504 
@@ -131,7 +131,7 @@ C 185.884069 654.975229 177.997489 674.015116 177.997489 693.865345
 C 177.997489 713.715574 185.884069 732.755462 199.9203 746.791693 
 C 213.956532 760.827925 232.996419 768.714504 252.846648 768.714504 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 585.030012 778.210587 
@@ -144,7 +144,7 @@ C 500.328304 634.340519 490.352482 658.424283 490.352482 683.533058
 C 490.352482 708.641832 500.328304 732.725596 518.082889 750.480181 
 C 535.837473 768.234765 559.921237 778.210587 585.030012 778.210587 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 585.030012 761.957611 
@@ -157,7 +157,7 @@ C 532.514953 672.758169 526.329943 687.690103 526.329943 703.257543
 C 526.329943 718.824983 532.514953 733.756917 543.522795 744.764759 
 C 554.530638 755.772602 569.462572 761.957611 585.030012 761.957611 
 z
-" clip-path="url(#p0a5d121987)" style="fill: #fff3e8; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p84cfd20568)" style="fill: #fff3e8; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 貨幣市場的參與者 -->
@@ -2785,7 +2785,7 @@ C 138.839696 1226.917521 104.312471 1310.273616 104.312471 1397.177365
 C 104.312471 1484.081113 138.839696 1567.437209 200.289926 1628.887439 
 C 261.740156 1690.337669 345.096251 1724.864894 432 1724.864894 
 z
-" clip-path="url(#pff0c94ea32)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pd2a570418c)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_14">
     <path d="M 528.121675 1688.710551 
@@ -2798,7 +2798,7 @@ C 445.567734 1548.488571 435.844867 1571.961647 435.844867 1596.433743
 C 435.844867 1620.905839 445.567734 1644.378915 462.872118 1661.6833 
 C 480.176503 1678.987685 503.64958 1688.710551 528.121675 1688.710551 
 z
-" clip-path="url(#pff0c94ea32)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pd2a570418c)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_15">
     <path d="M 335.878325 1688.710551 
@@ -2811,7 +2811,7 @@ C 253.324383 1548.488571 243.601516 1571.961647 243.601516 1596.433743
 C 243.601516 1620.905839 253.324383 1644.378915 270.628768 1661.6833 
 C 287.933153 1678.987685 311.406229 1688.710551 335.878325 1688.710551 
 z
-" clip-path="url(#pff0c94ea32)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pd2a570418c)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_16">
     <path d="M 432 1522.222926 
@@ -2824,7 +2824,7 @@ C 349.446058 1382.000946 339.723192 1405.474022 339.723192 1429.946118
 C 339.723192 1454.418213 349.446058 1477.89129 366.750443 1495.195675 
 C 384.054828 1512.500059 407.527904 1522.222926 432 1522.222926 
 z
-" clip-path="url(#pff0c94ea32)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pd2a570418c)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_17">
     <path d="M 624.243351 1522.222926 
@@ -2837,7 +2837,7 @@ C 541.689409 1382.000946 531.966542 1405.474022 531.966542 1429.946118
 C 531.966542 1454.418213 541.689409 1477.89129 558.993794 1495.195675 
 C 576.298178 1512.500059 599.771255 1522.222926 624.243351 1522.222926 
 z
-" clip-path="url(#pff0c94ea32)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pd2a570418c)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_18">
     <path d="M 239.756649 1522.222926 
@@ -2850,7 +2850,7 @@ C 157.202708 1382.000946 147.479841 1405.474022 147.479841 1429.946118
 C 147.479841 1454.418213 157.202708 1477.89129 174.507093 1495.195675 
 C 191.811477 1512.500059 215.284554 1522.222926 239.756649 1522.222926 
 z
-" clip-path="url(#pff0c94ea32)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pd2a570418c)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_19">
     <path d="M 528.121675 1355.735301 
@@ -2863,7 +2863,7 @@ C 445.567734 1215.51332 435.844867 1238.986397 435.844867 1263.458492
 C 435.844867 1287.930588 445.567734 1311.403664 462.872118 1328.708049 
 C 480.176503 1346.012434 503.64958 1355.735301 528.121675 1355.735301 
 z
-" clip-path="url(#pff0c94ea32)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pd2a570418c)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_20">
     <path d="M 335.878325 1355.735301 
@@ -2876,7 +2876,7 @@ C 253.324383 1215.51332 243.601516 1238.986397 243.601516 1263.458492
 C 243.601516 1287.930588 253.324383 1311.403664 270.628768 1328.708049 
 C 287.933153 1346.012434 311.406229 1355.735301 335.878325 1355.735301 
 z
-" clip-path="url(#pff0c94ea32)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pd2a570418c)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_11">
     <!-- 貨幣市場工具 -->
@@ -4640,7 +4640,7 @@ C 74.014366 1935.503024 56.973882 1976.642391 56.973882 2019.532659
 C 56.973882 2062.422927 74.014366 2103.562294 104.342366 2133.890293 
 C 134.670365 2164.218292 175.809732 2181.258776 218.7 2181.258776 
 z
-" clip-path="url(#p18d9acf7b5)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe89178b319)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_22">
     <path d="M 284.75047 2137.247979 
@@ -4653,7 +4653,7 @@ C 228.023133 2040.893772 221.342019 2057.023409 221.342019 2073.839527
 C 221.342019 2090.655645 228.023133 2106.785282 239.913924 2118.676073 
 C 251.804715 2130.566864 267.934352 2137.247979 284.75047 2137.247979 
 z
-" clip-path="url(#p18d9acf7b5)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe89178b319)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_23">
     <path d="M 152.64953 2137.247979 
@@ -4666,7 +4666,7 @@ C 95.922193 2040.893772 89.241079 2057.023409 89.241079 2073.839527
 C 89.241079 2090.655645 95.922193 2106.785282 107.812984 2118.676073 
 C 119.703775 2130.566864 135.833412 2137.247979 152.64953 2137.247979 
 z
-" clip-path="url(#p18d9acf7b5)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe89178b319)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_24">
     <path d="M 218.7 2022.845208 
@@ -4679,7 +4679,7 @@ C 161.972663 1926.491002 155.291549 1942.620639 155.291549 1959.436757
 C 155.291549 1976.252875 161.972663 1992.382512 173.863454 2004.273303 
 C 185.754245 2016.164094 201.883882 2022.845208 218.7 2022.845208 
 z
-" clip-path="url(#p18d9acf7b5)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe89178b319)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_19">
     <!-- 貨幣市場證券的三個特徵 -->
@@ -5716,7 +5716,7 @@ C 500.614366 1935.503024 483.573882 1976.642391 483.573882 2019.532659
 C 483.573882 2062.422927 500.614366 2103.562294 530.942366 2133.890293 
 C 561.270365 2164.218292 602.409732 2181.258776 645.3 2181.258776 
 z
-" clip-path="url(#p0abfb3cec1)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p5444b9b9fe)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_26">
     <path d="M 716.459492 2104.018383 
@@ -5729,7 +5729,7 @@ C 655.34428 2000.211153 648.14638 2017.588421 648.14638 2035.705271
 C 648.14638 2053.82212 655.34428 2071.199389 668.154827 2084.009935 
 C 680.965374 2096.820482 698.342643 2104.018383 716.459492 2104.018383 
 z
-" clip-path="url(#p0abfb3cec1)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p5444b9b9fe)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_27">
     <path d="M 574.140508 2104.018383 
@@ -5742,7 +5742,7 @@ C 513.025297 2000.211153 505.827396 2017.588421 505.827396 2035.705271
 C 505.827396 2053.82212 513.025297 2071.199389 525.835843 2084.009935 
 C 538.64639 2096.820482 556.023659 2104.018383 574.140508 2104.018383 
 z
-" clip-path="url(#p0abfb3cec1)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p5444b9b9fe)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_23">
     <!-- 國庫券的投標方式 -->
@@ -9153,16 +9153,16 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p0a5d121987">
+  <clipPath id="p84cfd20568">
    <rect x="22.390588" y="108.396" width="819.218824" height="835.6032"/>
   </clipPath>
-  <clipPath id="pff0c94ea32">
+  <clipPath id="pd2a570418c">
    <rect x="22.390588" y="954.7992" width="819.218824" height="835.6032"/>
   </clipPath>
-  <clipPath id="p18d9acf7b5">
+  <clipPath id="pe89178b319">
    <rect x="16.542353" y="1801.2024" width="404.315294" height="412.4016"/>
   </clipPath>
-  <clipPath id="p0abfb3cec1">
+  <clipPath id="p5444b9b9fe">
    <rect x="443.142353" y="1801.2024" width="404.315294" height="412.4016"/>
   </clipPath>
  </defs>
