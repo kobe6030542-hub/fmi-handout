@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-09T01:47:45.031464</dc:date>
+    <dc:date>2026-12-09T02:47:54.075152</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ C 70.457953 205.49777 52.99861 247.648355 52.99861 291.592877
 C 52.99861 335.537399 70.457953 377.687984 101.531423 408.761454 
 C 132.604893 439.834924 174.755478 457.294267 218.7 457.294267 
 z
-" clip-path="url(#pa451a356f3)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p485bd1f625)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 286.374009 412.201672 
@@ -53,7 +53,7 @@ C 228.252298 313.479053 221.40696 330.005161 221.40696 347.234623
 C 221.40696 364.464086 228.252298 380.990194 240.435368 393.173264 
 C 252.618438 405.356334 269.144546 412.201672 286.374009 412.201672 
 z
-" clip-path="url(#pa451a356f3)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p485bd1f625)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 151.025991 412.201672 
@@ -66,7 +66,7 @@ C 92.904281 313.479053 86.058942 330.005161 86.058942 347.234623
 C 86.058942 364.464086 92.904281 380.990194 105.08735 393.173264 
 C 117.27042 405.356334 133.796528 412.201672 151.025991 412.201672 
 z
-" clip-path="url(#pa451a356f3)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p485bd1f625)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 218.7 294.98685 
@@ -79,7 +79,7 @@ C 160.578289 196.264231 153.732951 212.790339 153.732951 230.019801
 C 153.732951 247.249264 160.578289 263.775372 172.761359 275.958442 
 C 184.944429 288.141512 201.470537 294.98685 218.7 294.98685 
 z
-" clip-path="url(#pa451a356f3)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p485bd1f625)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- 風險結構的三個因素 -->
@@ -1455,7 +1455,7 @@ C 497.057953 205.49777 479.59861 247.648355 479.59861 291.592877
 C 479.59861 335.537399 497.057953 377.687984 528.131423 408.761454 
 C 559.204893 439.834924 601.355478 457.294267 645.3 457.294267 
 z
-" clip-path="url(#pe6b7ce2fde)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe6bf5d9cb5)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 712.974009 412.201672 
@@ -1468,7 +1468,7 @@ C 654.852298 313.479053 648.00696 330.005161 648.00696 347.234623
 C 648.00696 364.464086 654.852298 380.990194 667.035368 393.173264 
 C 679.218438 405.356334 695.744546 412.201672 712.974009 412.201672 
 z
-" clip-path="url(#pe6b7ce2fde)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe6bf5d9cb5)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 577.625991 412.201672 
@@ -1481,7 +1481,7 @@ C 519.504281 313.479053 512.658942 330.005161 512.658942 347.234623
 C 512.658942 364.464086 519.504281 380.990194 531.68735 393.173264 
 C 543.87042 405.356334 560.396528 412.201672 577.625991 412.201672 
 z
-" clip-path="url(#pe6b7ce2fde)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe6bf5d9cb5)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 645.3 294.98685 
@@ -1494,7 +1494,7 @@ C 587.178289 196.264231 580.332951 212.790339 580.332951 230.019801
 C 580.332951 247.249264 587.178289 263.775372 599.361359 275.958442 
 C 611.544429 288.141512 628.070537 294.98685 645.3 294.98685 
 z
-" clip-path="url(#pe6b7ce2fde)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#pe6bf5d9cb5)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_5">
     <!-- 分類依據：曲線斜率的正負 -->
@@ -3015,7 +3015,7 @@ C 70.457953 619.167225 52.99861 661.317809 52.99861 705.262332
 C 52.99861 749.206854 70.457953 791.357439 101.531423 822.430908 
 C 132.604893 853.504378 174.755478 870.963722 218.7 870.963722 
 z
-" clip-path="url(#pec5d7e2c6a)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p7d35cda0d5)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 286.374009 825.871126 
@@ -3028,7 +3028,7 @@ C 228.252298 727.148507 221.40696 743.674615 221.40696 760.904078
 C 221.40696 778.133541 228.252298 794.659649 240.435368 806.842718 
 C 252.618438 819.025788 269.144546 825.871126 286.374009 825.871126 
 z
-" clip-path="url(#pec5d7e2c6a)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p7d35cda0d5)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 151.025991 825.871126 
@@ -3041,7 +3041,7 @@ C 92.904281 727.148507 86.058942 743.674615 86.058942 760.904078
 C 86.058942 778.133541 92.904281 794.659649 105.08735 806.842718 
 C 117.27042 819.025788 133.796528 825.871126 151.025991 825.871126 
 z
-" clip-path="url(#pec5d7e2c6a)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p7d35cda0d5)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_13">
     <path d="M 218.7 708.656305 
@@ -3054,7 +3054,7 @@ C 160.578289 609.933685 153.732951 626.459793 153.732951 643.689256
 C 153.732951 660.918719 160.578289 677.444827 172.761359 689.627897 
 C 184.944429 701.810967 201.470537 708.656305 218.7 708.656305 
 z
-" clip-path="url(#pec5d7e2c6a)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p7d35cda0d5)" style="fill: #e3f4ea; stroke-dasharray: 6.4,4.8; stroke-dashoffset: 0; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_10">
     <!-- 期限結構理論 -->
@@ -4220,7 +4220,7 @@ C 497.057953 619.167225 479.59861 661.317809 479.59861 705.262332
 C 479.59861 749.206854 497.057953 791.357439 528.131423 822.430908 
 C 559.204893 853.504378 601.355478 870.963722 645.3 870.963722 
 z
-" clip-path="url(#pb7d104b24d)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p698cd8781a)" style="fill: #eef4ff; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_15">
     <path d="M 718.208612 791.824738 
@@ -4233,7 +4233,7 @@ C 655.591171 685.465897 648.216344 703.270304 648.216344 721.832471
 C 648.216344 740.394637 655.591171 758.199044 668.716605 771.324477 
 C 681.842039 784.449911 699.646446 791.824738 718.208612 791.824738 
 z
-" clip-path="url(#pb7d104b24d)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p698cd8781a)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="patch_16">
     <path d="M 572.391388 791.824738 
@@ -4246,7 +4246,7 @@ C 509.773948 685.465897 502.399121 703.270304 502.399121 721.832471
 C 502.399121 740.394637 509.773948 758.199044 522.899381 771.324477 
 C 536.024815 784.449911 553.829222 791.824738 572.391388 791.824738 
 z
-" clip-path="url(#pb7d104b24d)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#p698cd8781a)" style="fill: #e3f4ea; stroke: #1d2433; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_14">
     <!-- 分類依據：是否在 Baa（BBB）以上 -->
@@ -7672,16 +7672,16 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pa451a356f3">
+  <clipPath id="p485bd1f625">
    <rect x="11.573262" y="67.896" width="414.253476" height="422.538545"/>
   </clipPath>
-  <clipPath id="pe6b7ce2fde">
+  <clipPath id="pe6bf5d9cb5">
    <rect x="438.173262" y="67.896" width="414.253476" height="422.538545"/>
   </clipPath>
-  <clipPath id="pec5d7e2c6a">
+  <clipPath id="p7d35cda0d5">
    <rect x="11.573262" y="481.565455" width="414.253476" height="422.538545"/>
   </clipPath>
-  <clipPath id="pb7d104b24d">
+  <clipPath id="p698cd8781a">
    <rect x="438.173262" y="481.565455" width="414.253476" height="422.538545"/>
   </clipPath>
  </defs>
