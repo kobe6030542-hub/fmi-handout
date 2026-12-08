@@ -1,0 +1,27 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+coi,利益衝突,conflicts of interest,替利益不同的人服務，因而有動機誤用或隱瞞資訊。,16,278,道德風險問題所引發的利益衝突(conflictsofinterest),0.95,ok,否
+eos,範圍經濟,economies of scope,同一份資訊用在多種服務上，降低每種服務的成本。,16,278,範圍經濟(economiesofscope),0.95,ok,否
+ai,資訊不對稱,asymmetric information,利益衝突讓可靠資訊變少，資訊不對稱更嚴重。,16,279,將使資訊不對稱問題更頻繁地出,0.95,ok,否
+ethics,道德兩難,ethical dilemma,從業人員有動機傷害自己服務的客戶。,16,279,利益衝突還會使那些從事金融服務業的人陷人道德兩難的困境,0.95,ok,否
+areas,最容易出現利益衝突的四個領域,four areas of conflicts,承銷研究、審計諮詢、評等諮詢、綜合銀行。,16,279,金融服務活動的4個領域為利益衝突產生提供了最大的可能性,0.95,ok,否
+uw,投資銀行的承銷和研究,underwriting and research,發行公司要樂觀報告，投資人要公正報告。,16,279,投資銀行業中的承銷和研究,0.95,ok,否
+ac,會計師事務所的審計和諮詢,auditing and consulting,同時做審計和非審計服務，或給討好的意見。,16,279,會計公司的審計和諮詢,0.95,ok,否
+cr,信用評等機構的評等和諮詢,credit assessment and consulting,發行者付費，又提供附帶諮詢。,16,279,信用評級機構的信用評估和諮詢,0.95,ok,否
+ub,綜合銀行,universal banking,商業銀行、投資銀行、保險結合在一起。,16,282,16·3·4全能銀行,0.95,ok,否
+spin,違規配售新股,spinning,把熱門 IPO 股票分給經理人換取生意。,16,280,違規派發新股(spinning),0.95,ok,否
+fr,搭便車問題,free-rider problem,影印讓評等資訊免費流傳。,16,282,搭便車問題變得很普遍,0.95,ok,否
+gs,格拉斯—史提格爾法案,Glass-Steagall Act,1933 年禁止商業銀行和投資銀行結合，1999 年廢除。,16,282,1933年出臺的《格拉斯一斯蒂格爾法案》禁止,0.95,ok,否
+rep,聲譽,reputation,利用衝突被發現會損害聲譽。,16,283,其聲譽就會陷人危險境地,0.95,ok,否
+rr,聲譽租金,reputation rents,因為市場信任而賺到的利潤。,16,285,聲譽租金（reputationrents）,0.95,ok,否
+comp,獎酬制度,compensation schemes,設計不良時讓個人有動機利用衝突。,16,285,如果金融公司的補償機制設計不當,0.95,ok,否
+sox,沙賓法案,Sarbanes-Oxley Act,2002 年的會計改革和投資人保護法。,16,285,2002年的《薩班斯一奧克斯利法案》,0.95,ok,否
+pcaob,公眾公司會計監督委員會,PCAOB,監督會計師事務所。,16,285,監督委員會(PCAOB)，負責監管會計師事務所,0.95,ok,否
+obs,表外交易揭露,off-balance-sheet disclosure,年報季報必須揭露重大表外交易。,16,285,必須披露所有重大的表外交易,0.95,ok,否
+gls,全球和解協議,Global Legal Settlement,2002 年和十大投資銀行的和解。,16,286,2002年的《全球法律清算條例》,0.95,ok,否
+remedy,處理利益衝突的方法,approaches to remedies,五種方法，政府介入由少到多。,16,286,5種一般的方法來解決這些利益衝突,0.95,ok,否
+mkt,交給市場,leave it to the market,靠聲譽和市場懲罰。,16,286,1·將其留給市場,0.95,ok,否
+disc,強制揭露資訊,regulate for transparency,要求揭露，讓市場看見衝突。,16,287,2．對資訊透明度的管制,0.95,ok,否
+sup,監理監督,supervisory oversight,監理機關檢查內部控制。,16,287,3·監督監察,0.95,ok,否
+sep,業務分離,separation of functions,防火牆、獨立子公司或完全禁止。,16,287,4．職能分離,0.95,ok,否
+soc,資訊生產社會化,socialization of information production,由公家提供或資助資訊。,16,288,5·資訊生產社會化,0.95,ok,否
+pg,公共財,public good,資訊有公共財的性質，私人生產不足。,16,287,資訊具有公共品的特性,0.95,ok,否
