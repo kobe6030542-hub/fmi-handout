@@ -1,0 +1,36 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+fxi,外匯干預,foreign exchange intervention,央行買賣貨幣以影響匯率。,14,239,(foreignexchangeintervention）的國際金融交易，目的就在於影響匯率,0.95,ok,否
+ir,國際準備,international reserves,央行持有的外幣資產。,14,239,稱為國際儲備，internationalreserve,0.95,ok,否
+mb,貨幣基礎,monetary base,流通中的通貨加準備。,14,239,因為貨幣基礎是由流通中的貨幣和貨幣儲備所組成,0.95,ok,否
+unst,非沖銷式干預,unsterilized intervention,讓貨幣基礎跟著改變的干預。,14,240,非衝消式外匯干預(unsterilizedforeignexchangeintervention),0.95,ok,否
+st,沖銷式干預,sterilized intervention,用反向公開市場操作抵銷，貨幣基礎不變。,14,240,被稱為衝消式外匯干預（sterilized,0.95,ok,否
+omo,公開市場操作,open market operations,買賣政府債券。,14,240,中央銀行出售外匯資產和透過公開市場出售一,0.95,ok,否
+bop,國際收支,balance of payments,記錄一國和外國所有資金往來的帳。,14,242,使用國際收支(balanceofpayments)來度量這些交易,0.95,ok,否
+ca,經常帳,current account,商品和服務的國際交易。,14,242,(currentaccount)，該賬戶表示涉及經常生產的商品和服務的國際交易,0.95,ok,否
+tb,貿易餘額,trade balance,商品出口減進口。,14,242,易差額(tradebalance),0.95,ok,否
+ka,資本帳,capital account,資本交易的淨收入。,14,242,國際收支平衡表的另一個重要的專案是資本賬戶(capitalaccount),0.95,ok,否
+regime,匯率制度,exchange rate regimes,固定或浮動。,14,243,國際金融體系中的匯率制度有兩種基本型別,0.95,ok,否
+fixed,固定匯率制度,fixed exchange rate regime,貨幣釘住錨貨幣，匯率固定。,14,243,exchangerateregime)下，各種貨幣的價值釘住一種貨幣,0.95,ok,否
+anchor,錨貨幣,anchor currency,被釘住的那種貨幣。,14,243,被稱為錨貨幣，anchorcurrency,0.95,ok,否
+float,浮動匯率制度,floating exchange rate regime,匯率可以變動。,14,243,在浮動匯率制(floatingexchangerateregime）下，允許各種貨幣的比值波動,0.95,ok,否
+managed,有管理的浮動,managed float,浮動但央行會干預，又叫骯髒浮動。,14,243,因此這種匯率制度也被稱為有管理的浮動匯率制,0.95,ok,否
+bw,布列敦森林體系,Bretton Woods system,戰後以美元為中心的固定匯率，1971 年瓦解。,14,243,即佈雷頓森林體系(Brettonwoods,0.95,ok,否
+imf,國際貨幣基金,IMF,維持固定匯率規則、借錢給國際收支困難的國家。,14,243,佈雷頓森林協議建立了國際貨幣基全組織,0.95,ok,否
+wbk,世界銀行,World Bank,借長期資金給開發中國家。,14,243,佈雷頓森林協議也建立了國際復興開發銀行,0.95,ok,否
+wto,世界貿易組織,WTO,由關稅暨貿易總協定發展而來。,14,243,逐漸發展成為世界貿易組織,0.95,ok,否
+rc,準備貨幣,reserve currency,各國用來計價國際準備的貨幣（美元）。,14,243,美元被稱為儲備貨幣(reservecurrency),0.95,ok,否
+ems,歐洲貨幣體系,European Monetary System,歐盟會員國之間的固定匯率，實際釘住馬克。,14,243,被稱為歐洲貨幣體系(EMS),0.95,ok,否
+deval,調降平價（貶值）,devaluation,把平價匯率調低。,14,244,"(devaluation),這就意味著平價匯率會重新定在一個較低的水平上",0.95,ok,否
+reval,調高平價（升值）,revaluation,把平價匯率調高。,14,244,（貨幣增值，revaluation),0.95,ok,否
+cbd,貨幣發行局,currency board,本國貨幣 100% 以外匯準備為後盾。,14,245,這種戰略的一個極端例子是貨幣發行局制(currencyboard),0.95,ok,否
+dol,美元化,dollarization,完全改用別國貨幣。,14,245,極端的策略則是美元化(dollarization),0.95,ok,否
+seig,鑄幣稅,seigniorage,政府發行貨幣賺到的收入。,14,247,即鑄幣稅,0.95,ok,否
+spec,投機攻擊,speculative attack,大量賣出弱勢貨幣造成匯率劇變。,14,245,大量出售一種疲軟貨幣或大量購買一種堅挺貨幣所引起的匯率的急劇變動,0.95,ok,否
+bopc,國際收支危機,balance-of-payments crises,讓國際準備大幅變動的外匯危機。,14,246,所以這些危機也被成為國際收支危機(balance-of-paymentcrises),0.95,ok,否
+cc,資本管制,capital controls,限制資本跨國流動。,14,249,新興市場國家應該用資本管制來限制資本的流動,0.95,ok,否
+cco,資本外流管制,controls on capital outflows,限制資金流出。,14,249,14·4·1資本外逃管制,0.95,ok,否
+cci,資本流入管制,controls on capital inflows,限制資金流入。,14,249,14·4．2資本流入管制,0.95,ok,否
+corr,貪污,corruption,管制常滋生的問題。,14,249,對資本外逃的管制通常會滋生腐敗,0.95,ok,否
+sup,銀行監理,bank supervision,針對金融脆弱的根源。,14,249,另一方面，有很多強有力的案例支援加強對銀行的管制和監督,0.95,ok,否
+lolr,國際最後貸款人,international lender of last resort,危機時提供流動性的國際機構。,14,250,國際貨幣基金組織是否應該成為國際最後貸款人,0.95,ok,否
+mh,道德風險,moral hazard,知道會被救就冒更大風險。,14,250,這種安全保障產生了著名的道德風險問題,0.95,ok,否
