@@ -1,0 +1,42 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+fx,匯率,exchange rate,一種貨幣用另一種貨幣表示的價格。,13,218,一種貸幣用另一種貨幣表示的價被稱為匯率,0.95,ok,否
+fxm,外匯市場,foreign exchange market,決定匯率的金融市場。,13,218,外匯市場是確定匯率的金融市場,0.95,ok,否
+spott,即期交易,spot transaction,銀行存款馬上（兩天內）交換。,13,219,占主導地位的被稱為即期交易(spottransaction),0.95,ok,否
+fwdt,遠期交易,forward transaction,約定在未來某天交換。,13,219,另一種交易型別是遠期交易(forwardtransaction）,0.95,ok,否
+spot,即期匯率,spot exchange rate,即期交易用的匯率。,13,219,即期匯率(spotexchangerate)是即期交易所使用的匯率,0.95,ok,否
+fwd,遠期匯率,forward exchange rate,遠期交易用的匯率。,13,219,則是遠期交易所使用的匯率,0.95,ok,否
+app,升值,appreciation,貨幣變得更值錢。,13,219,該貨幣就在經歷升值(appreciation),0.95,ok,否
+dep,貶值,depreciation,貨幣變得不值錢。,13,219,這種貨幣就在貶值(depreciation),0.95,ok,否
+relp,相對價格,relative prices,國內外商品的價格比較。,13,221,匯率之所以重要是因為它能夠對國內外商品的相對價格產生影響,0.95,ok,否
+otc,店頭市場,over-the-counter market,沒有集中交易所，交易商用電腦連線。,13,221,外匯市場是一個有組織的場外交易市場,0.95,ok,否
+lr,長期匯率,long-run exchange rates,由相對物價等長期因素決定。,13,222,首先，我們將探究在長期幣匯率是如何確定的,0.95,ok,否
+st,短期匯率,short-run exchange rates,由利率平價條件決定。,13,225,必須再發展一種解釋在短期內當期匯率（即期匯率）如何,0.95,ok,否
+lop,一價定律,law of one price,一樣的商品全世界價格一樣。,13,222,一價定律(lawofoneprice)的簡單思想,0.95,ok,否
+ppp,購買力平價,purchasing power parity,匯率反映兩國物價水準的變化。,13,222,購買力平價理論(theoryofpurchasingpowerparity，PPP）是關於匯率如何決定的最著名的理,0.95,ok,否
+lrf,長期因素,long-run factors,相對物價、貿易障礙、偏好、生產力。,13,223,在長期中，有四種主要的因素會對匯,0.95,ok,否
+plev,相對物價水準,relative price levels,本國物價相對上升，本國貨幣貶值。,13,224,一國價格水平（相對於外國價格水平）的提高，將會導致該國貨幣貶,0.95,ok,否
+tb,貿易障礙,trade barriers,提高貿易障礙，本國貨幣升值。,13,224,在長期裡，提高貿易壁壘將會導致該國貨幣升值,0.95,ok,否
+tariff,關稅,tariffs,對進口商品課的稅。,13,224,像關稅（tariffs，對進口商品徵收的稅）,0.95,ok,否
+quota,配額,quotas,限制進口的數量。,13,224,"配額(quotas,限制可以進口的外國商品數量）",0.95,ok,否
+pref,進出口偏好,preferences for goods,出口需求增加升值，進口需求增加貶值。,13,224,從長期來看，對一國出口商品需求的增加，將會導致該國貨幣升值,0.95,ok,否
+prod,生產力,productivity,生產力相對提升，本國貨幣升值。,13,224,一國相對於其他國家生產率更高，那麼其貨幣將會升值,0.95,ok,否
+asset,資產市場方法,asset market approach,把匯率當成資產的價格來分析。,13,225,相關的資產市場方法,0.95,ok,否
+er,相對預期回報率,relative expected return,兩種存款預期回報率的差。,13,225,影響對本國（美元）存款和外國（歐元）存款的需求最重要的因素是兩種資產之間的相,0.95,ok,否
+capm,資本流動性,capital mobility,資金可以自由跨國買賣資產。,13,226,我們生活在一個具有資本流動性(capitalmobility)的世界中,0.95,ok,否
+ps,完全替代品,perfect substitutes,兩種存款同樣受歡迎。,13,226,可以假定所有的存款都是完全替代品,0.95,ok,否
+ip,利率平價條件,interest parity condition,本國利率＝外國利率－本國貨幣預期升值率。,13,226,該式被稱為利率平價條件,0.95,ok,否
+eq,外匯市場均衡,equilibrium,Rᴰ＝Rᶠ 的匯率。,13,227,外匯市場的均衡條件,0.95,ok,否
+rf,外幣存款回報線 Rᶠ,expected return on foreign deposits,向上傾斜。,13,227,該曲線向上傾斜，即隨著匯率提高，歐元存款的預期回報率也相應提高,0.95,ok,否
+rd,本國存款回報線 Rᴰ,expected return on domestic deposits,等於本國利率，垂直。,13,227,用美元表示的美元存款的預期回報率RD總是等於美元存款的利率,0.95,ok,否
+fr,外國利率,foreign interest rate,上升使 Rᶠ 右移。,13,229,外幣存款的利率嚴提高，這些存款的預期回報率也必須提高,0.95,ok,否
+eer,預期未來匯率,expected future exchange rate,上升使 Rᶠ 左移、本幣升值。,13,229,預期未來匯率的提高將會使RF曲線向左移動，使本幣升值,0.95,ok,否
+dr,本國利率,domestic interest rate,上升使 Rᴰ 右移、本幣升值。,13,230,本幣利率滬的上升將使尺曲線向右移動，並使本幣升值,0.95,ok,否
+fisher,費雪方程式,Fisher equation,名義利率＝實質利率＋預期通膨。,13,232,費雪方程式說明造成利率變動的原因有兩,0.95,ok,否
+rr,實質利率,real interest rate,上升使本幣升值。,13,232,當本國實際利率提高時，本幣將升值,0.95,ok,否
+einf,預期通膨,expected inflation,造成的利率上升使本幣貶值。,13,232,期通貨膨脹率的提高導致本幣利率上升時，本幣貶值,0.95,ok,否
+ms,貨幣供給,money supply,增加使本國貨幣貶值。,13,233,本國貨幣供給量的增加將造成本國貨幣貶值,0.95,ok,否
+neut,貨幣中性,monetary neutrality,長期物價同比例上漲，實質不變。,13,233,(monetary neutrality）,0.95,ok,否
+over,匯率超調,exchange rate overshooting,短期跌得比長期多。,13,233,（exchange rate overshooting）,0.95,ok,否
+vol,匯率波動,exchange rate volatility,預期不斷改變加上超調。,13,234,直接解釋了匯率的不穩定性,0.95,ok,否
+eeri,有效匯率指數,effective exchange rate index,對一籃子外幣的價值。,13,234,被稱為有效匯率指數(effectiveexchangerateindex),0.95,ok,否
+fcst,匯率預測,exchange rate forecasts,影響金融機構的資產配置和交易。,13,235,對未來匯率的預測將會對金融機構從外匯交易操作中獲得的利潤產生很大的影響,0.95,ok,否
