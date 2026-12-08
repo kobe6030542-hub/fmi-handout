@@ -1,0 +1,697 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>金融市場與金融機構 講義</title><style>/* Layout: a single study-notebook column; sticky chapter strip; each chapter opens with a big hand-lettered number, sections are ruled notes with page refs in the margin line. */
+:root{
+  --paper:#f6f7f4; --card:#ffffff; --ink:#1d2433; --muted:#5d6577;
+  --rule:#dde1e6; --accent:#2f5bb7; --marker:#ffe36e; --warn:#a24c14; --warn-bg:#fff3e8;
+  --ok-bg:#eef4ff; --code-bg:#f0f2f6; --ok:#1f7a4d; --ok-soft:#e3f4ea; --bad:#b3261e; --bad-soft:#fbe9e7;
+  --f-display:"LXGW WenKai TC","Kaiti TC","STKaiti",serif;
+  --f-body:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#14171d; --card:#1c2029; --ink:#e7e9ee; --muted:#9aa2b3;
+  --rule:#2d3340; --accent:#8fb0ff; --marker:#6b5a12; --warn:#ffb27a; --warn-bg:#2b2017;
+  --ok-bg:#1d2638; --code-bg:#252a35; --ok:#6fd3a0; --ok-soft:#1c3328; --bad:#ff8a80; --bad-soft:#3a2220; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#14171d; --card:#1c2029; --ink:#e7e9ee; --muted:#9aa2b3;
+  --rule:#2d3340; --accent:#8fb0ff; --marker:#6b5a12; --warn:#ffb27a; --warn-bg:#2b2017;
+  --ok-bg:#1d2638; --code-bg:#252a35; --ok:#6fd3a0; --ok-soft:#1c3328; --bad:#ff8a80; --bad-soft:#3a2220; color-scheme:dark }
+
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.8;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+.wrap{max-width:40rem;margin:0 auto;padding-block:1.5rem 4rem;display:flex;flex-direction:column;gap:2.5rem}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.3;margin:0}
+h1{font-size:2.1rem} h2{font-size:1.7rem} h3{font-size:1.2rem}
+p{margin:0}
+a{color:var(--accent)}
+b{font-weight:650}
+mark{background:var(--marker);color:inherit;padding:0 .15em;border-radius:2px}
+code{font-family:var(--f-mono);font-size:.86em;background:var(--code-bg);padding:.05em .35em;border-radius:4px;overflow-wrap:anywhere}
+pre{margin:0;background:var(--code-bg);border-radius:8px;padding:.8rem 1rem;overflow-x:auto;font-size:.8rem;line-height:1.6}
+pre code{background:none;padding:0;font-size:inherit;overflow-wrap:normal}
+ul,ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:.3rem}
+.muted{color:var(--muted)}
+
+header.top{display:flex;flex-direction:column;gap:.7rem}
+.label{font-size:.75rem;letter-spacing:.08em;color:var(--muted)}
+nav.chips{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);
+  margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:.5rem max(16px,env(safe-area-inset-left,0px));
+  border-bottom:1px solid var(--rule);overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav.chips a{display:inline-block;font-family:var(--f-mono);font-size:.8rem;text-decoration:none;color:var(--ink);
+  border:1px solid var(--rule);border-radius:999px;padding:.2rem .75rem;margin-right:.35rem;background:var(--card)}
+nav.chips a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.toc{display:flex;flex-direction:column;border-top:1px solid var(--rule)}
+.toc a{display:grid;grid-template-columns:2.2rem 1fr auto;gap:.6rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.toc .n{font-family:var(--f-display);font-size:1.2rem;color:var(--accent)}
+.toc .t{min-width:0}
+.toc .pp{font-family:var(--f-mono);font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}
+
+article.chap{display:flex;flex-direction:column;gap:1.6rem;scroll-margin-top:3.5rem}
+.chap-h{display:flex;gap:.9rem;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:.8rem}
+.chap-h .num{font-family:var(--f-display);font-size:4rem;line-height:.9;color:var(--accent);min-width:2.6rem}
+.chap-h > div{min-width:0;display:flex;flex-direction:column;gap:.1rem}
+.kicker{font-size:.85rem;color:var(--muted)}
+.pg{font-family:var(--f-mono);font-size:.72rem;color:var(--muted)}
+.lead{font-size:1.02rem}
+.sec{display:flex;flex-direction:column;gap:.75rem;min-width:0}
+.sec h3{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;border-bottom:1px dashed var(--rule);padding-bottom:.25rem}
+.sec h3 .p{font-family:var(--f-mono);font-size:.7rem;font-weight:400;color:var(--muted);white-space:nowrap}
+aside{border-radius:8px;padding:.7rem .9rem;font-size:.92rem;display:block}
+aside > * + *{margin-top:.4rem}
+aside > ul,aside > ol{margin-top:.4rem}
+aside > pre{margin:.4rem 0}
+aside.now{background:var(--warn-bg);color:var(--ink)}
+aside.now::before{content:"現代寫法";display:block;margin-bottom:.3rem;font-size:.72rem;letter-spacing:.06em;color:var(--warn);font-weight:700}
+aside.faq{background:var(--ok-bg)}
+.quiz{border:1px solid var(--rule);background:var(--card);border-radius:10px;padding:.8rem .9rem;display:flex;flex-direction:column;gap:.5rem}
+details summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:.92rem}
+details[open] > summary{margin-bottom:.5rem}
+details > *:not(summary){margin-top:.5rem}
+.tool{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:1rem}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.88rem;min-width:28rem}
+th,td{text-align:left;padding:.45rem .5rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--muted);font-size:.8rem}
+.tag{font-family:var(--f-body);font-size:.68rem;font-weight:600;border-radius:4px;padding:0 .4rem;background:var(--warn-bg);color:var(--warn);white-space:nowrap;align-self:center}
+.sec h3 .tag{order:2}
+[hidden]{display:none!important}
+.small{font-size:.85rem}
+/* 練習區 */
+.drill{display:flex;flex-direction:column;gap:.9rem;background:var(--ok-bg);border-radius:14px;padding:1rem;min-width:0}
+.drill-h{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.drill-score{font-family:var(--f-mono);font-size:.78rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.q{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:.85rem;display:flex;flex-direction:column;gap:.6rem;min-width:0}
+.qtype{align-self:flex-start;font-size:.7rem;letter-spacing:.06em;font-weight:700;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 .55rem}
+.qtext{font-weight:600}
+.opts{display:flex;flex-direction:column;gap:.45rem}
+button{font:inherit;color:inherit}
+.opt{text-align:left;background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:.6rem .75rem;cursor:pointer;font-family:var(--f-mono);font-size:.85rem;overflow-wrap:anywhere;min-height:44px}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.picked.wrong{border-color:var(--bad);background:var(--bad-soft)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fb{font-size:.9rem;border-radius:8px;padding:.55rem .7rem}
+.fb.ok{background:var(--ok-soft);color:var(--ink);border-left:3px solid var(--ok)}
+.fb.bad{background:var(--bad-soft);color:var(--ink);border-left:3px solid var(--bad)}
+.btnrow{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{background:var(--accent);color:var(--card);border:0;border-radius:8px;padding:.5rem 1rem;cursor:pointer;min-height:40px;font-weight:600}
+.act.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.fillcode code{white-space:pre}
+.blank{font-family:var(--f-mono);font-size:.85rem;border:0;border-bottom:2px solid var(--accent);background:var(--card);color:var(--ink);padding:.1rem .25rem;width:6.5em;border-radius:3px}
+.pz-label{font-size:.75rem;color:var(--muted);letter-spacing:.05em}
+.pz-ans{min-height:2.6rem;border:1px dashed var(--accent);border-radius:8px;padding:.4rem .4rem .4rem 2rem;gap:.35rem;margin:0}
+.pz-ans li::marker{color:var(--muted);font-family:var(--f-mono);font-size:.75rem}
+.pz-pool{display:flex;flex-direction:column;gap:.35rem}
+.pz-line{display:block;width:100%;text-align:left;white-space:pre;overflow-x:auto;font-family:var(--f-mono);font-size:.78rem;background:var(--code-bg);border:1px solid var(--rule);border-radius:6px;padding:.45rem .6rem;cursor:pointer;min-height:38px}
+.readmark{display:flex;align-items:center;gap:.5rem;font-weight:600;padding:.4rem 0}
+.readmark input{width:1.2rem;height:1.2rem;accent-color:var(--accent)}
+/* 學習計畫 */
+.plan{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:1rem}
+.prog{display:grid;grid-template-columns:1fr;gap:.3rem}
+.pr{display:flex;justify-content:space-between;font-size:.85rem;font-variant-numeric:tabular-nums}
+.bar{height:8px;background:var(--code-bg);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .3s}
+.plan-form{display:grid;grid-template-columns:auto 1fr;gap:.5rem .8rem;align-items:center;font-size:.9rem}
+.plan-form select,.plan-form input{font:inherit;font-size:.9rem;padding:.4rem .5rem;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink);min-width:0;min-height:40px}
+.plan-sum{font-size:.95rem}
+.plan-list{list-style:none;padding:0;gap:0;border-top:1px solid var(--rule)}
+.plan-list li{display:grid;grid-template-columns:5.6rem 1fr;gap:.6rem;padding:.5rem 0;border-bottom:1px solid var(--rule);font-size:.88rem}
+.plan-list li.done{opacity:.55}
+.plan-list li.done .pd::after{content:" ✓";color:var(--ok)}
+.pd{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.pt{min-width:0}
+.pm{color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums}
+.linkbtn{background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer;padding:0 .3rem;font-size:inherit}
+.confirm{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;background:var(--bad-soft);border-radius:8px;padding:.6rem;font-size:.9rem}
+.top-link{align-self:flex-end;font-size:.8rem}
+footer{font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:1rem}
+@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
+/* 插圖 */
+.fig{margin:.2rem 0;display:flex;flex-direction:column;gap:.45rem;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:.8rem .6rem .7rem}
+.fig svg{display:block;width:100%;max-width:30rem;height:auto;margin:0 auto;color:var(--ink);font-family:var(--f-mono);font-size:12px}
+.fig figcaption{font-size:.85rem;color:var(--muted);padding:0 .3rem;line-height:1.6}
+.fig svg text{fill:currentColor}
+.fig svg text.cj{font-family:var(--f-body)}
+.fig svg text.s{font-size:10.5px}
+.fig svg text.l{font-size:13.5px;font-weight:600}
+.fig svg text.ta{fill:var(--accent)}
+.fig svg text.tm{fill:var(--muted)}
+.fig svg text.tw{fill:var(--warn)}
+.fig svg text.tb{fill:var(--bad)}
+.fig svg .b{fill:var(--card);stroke:currentColor;stroke-width:1.2}
+.fig svg .h{fill:var(--ok-bg);stroke:var(--accent);stroke-width:1.6}
+.fig svg .w{fill:var(--warn-bg);stroke:var(--warn);stroke-width:1.2}
+.fig svg .bad{fill:var(--bad-soft);stroke:var(--bad);stroke-width:1.2}
+.fig svg .ln{stroke:currentColor;stroke-width:1.3;fill:none}
+.fig svg .ln.lnA{stroke:var(--accent);stroke-width:1.6}
+.fig svg .ln.tm{stroke:var(--muted)}
+.fig svg .ln.tb{stroke:var(--bad)}
+.fig svg .ln.twl{stroke:var(--warn);stroke-width:1.6}
+.fig svg .dash{stroke-dasharray:4 3}
+.fig svg .mk{fill:currentColor}
+.fig svg .mkA{fill:var(--accent)}
+/* 定義黃底 */
+.def{background:var(--def-bg);color:var(--ink);border-radius:3px;padding:.05em .2em;-webkit-box-decoration-break:clone;box-decoration-break:clone;
+  box-shadow:inset 0 -2px 0 var(--def-line)}
+:root{--def-bg:#fff1a6;--def-line:#e8c93a}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--def-bg:#4a3f0e;--def-line:#a68a1c}}
+:root[data-theme="dark"]{--def-bg:#4a3f0e;--def-line:#a68a1c}
+.def.rel::before{content:"⊂";font-family:var(--f-mono);font-size:.72em;font-weight:700;color:var(--warn);margin-right:.25em;vertical-align:.08em}
+/* 情境說明框 */
+.walk{border-left:3px solid var(--accent);background:var(--card);border-radius:0 8px 8px 0;padding:.55rem .8rem .6rem;font-size:.92rem}
+.walk.happen{border-left-color:var(--ok);background:var(--ok-bg)}
+.walk-h{font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--accent);margin-bottom:.3rem}
+.walk.happen .walk-h{color:var(--ok)}
+.walk ol{gap:.35rem}
+/* 網站題改編 */
+.pz-src{font-size:.78rem;color:var(--warn);background:var(--warn-bg);border-radius:6px;padding:.25rem .55rem;align-self:flex-start}
+.q pre.pz-out{border-left:3px solid var(--ok)}
+.q pre{font-size:.78rem}
+/* Python 練習場 */
+.pg-fab{position:fixed;z-index:30;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  height:52px;padding:0 1rem 0 .85rem;border-radius:999px;border:0;background:var(--ink);color:var(--paper);cursor:pointer;
+  display:flex;align-items:center;gap:.45rem;font-family:var(--f-mono);font-size:.9rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.pg-fab svg{width:20px;height:20px}
+.pg-fab:focus-visible{outline:3px solid var(--marker);outline-offset:3px}
+.pg-panel{position:fixed;z-index:32;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(80px + env(safe-area-inset-bottom,0px));
+  width:min(460px,calc(100vw - 32px));height:min(620px,calc(100dvh - 110px));background:var(--card);color:var(--ink);
+  border:1px solid var(--rule);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;font-size:15px;line-height:1.5}
+@media (min-width:1360px){
+  .pg-panel{top:16px;bottom:16px;height:auto;width:calc((100vw - 40rem) / 2 - 40px);max-width:560px}
+  .pg-panel:not([hidden]) ~ .pg-fab{display:none}
+}
+@media (max-width:600px){
+  .pg-panel{left:0;right:0;bottom:0;width:auto;height:min(86dvh,680px);border-radius:16px 16px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom,0px)}
+  .pg-panel:not([hidden]) ~ .pg-fab{display:none}
+}
+.pg-head{display:flex;align-items:center;gap:.4rem;padding:.55rem .5rem .55rem 1rem;border-bottom:1px solid var(--rule)}
+.pg-head h2{font-size:1.1rem;flex:1;min-width:0}
+.pg-status{font-family:var(--f-mono);font-size:.7rem;color:var(--muted);white-space:nowrap}
+.pg-status.ok{color:var(--ok)} .pg-status.bad{color:var(--bad)}
+.pg-ib{background:none;border:0;color:var(--muted);cursor:pointer;min-width:40px;min-height:40px;border-radius:8px;font-size:.8rem}
+.pg-ib:hover{background:var(--code-bg)}
+.pg-body{flex:1;display:flex;flex-direction:column;min-height:0;padding:.6rem .8rem .7rem;gap:.5rem}
+.pg-code{flex:1 1 55%;min-height:7rem;resize:none;font-family:var(--f-mono);font-size:14px;line-height:1.55;tab-size:4;padding:.6rem .7rem;
+  border:1px solid var(--rule);border-radius:10px;background:var(--code-bg);color:var(--ink);white-space:pre;overflow:auto}
+.pg-code:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.pg-bar{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.pg-bar .act{min-height:40px;padding:.4rem .9rem}
+.pg-bar .hint{font-size:.72rem;color:var(--muted);margin-left:auto}
+.pg-stdin{display:flex;flex-direction:column;gap:.25rem;font-size:.78rem;color:var(--muted)}
+.pg-stdin textarea{font-family:var(--f-mono);font-size:13px;min-height:2.2rem;max-height:5rem;resize:vertical;padding:.35rem .5rem;border:1px solid var(--rule);border-radius:8px;background:var(--paper);color:var(--ink)}
+.pg-out{flex:1 1 45%;min-height:5rem;overflow:auto;margin:0;font-family:var(--f-mono);font-size:13px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;
+  padding:.6rem .7rem;border-radius:10px;background:var(--paper);border:1px solid var(--rule)}
+.pg-out .err{color:var(--bad)} .pg-out .sys{color:var(--muted);font-style:italic}
+.pg-files{font-size:.75rem;color:var(--muted)}
+.pg-files code{font-size:.72rem}
+.pg-wrap{position:relative;min-width:0}
+.pg-try{position:absolute;top:.35rem;right:.35rem;z-index:1;font-family:var(--f-mono);font-size:.7rem;font-weight:600;border:1px solid var(--accent);color:var(--accent);
+  background:var(--card);border-radius:999px;padding:.15rem .6rem;cursor:pointer;opacity:.9;min-height:28px}
+.pg-try:hover{opacity:1;background:var(--ok-bg)}
+.pg-online-note{font-size:.72rem;color:var(--muted);margin:-.15rem 0 0}
+a.act{display:inline-flex;align-items:center;text-decoration:none}
+/* 問 Claude 對話框 */
+.ask-fab{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  width:56px;height:56px;border-radius:50%;border:0;background:var(--accent);color:var(--card);cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.ask-fab svg{width:26px;height:26px}
+.ask-fab:focus-visible{outline:3px solid var(--marker);outline-offset:3px}
+.ask-panel{position:fixed;z-index:31;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px));
+  width:min(400px,calc(100vw - 32px));height:min(600px,calc(100dvh - 120px));background:var(--card);color:var(--ink);
+  border:1px solid var(--rule);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;font-size:15px;line-height:1.65}
+.ask-head{display:flex;align-items:center;gap:.5rem;padding:.6rem .6rem .6rem 1rem;border-bottom:1px solid var(--rule)}
+.ask-head h2{font-size:1.15rem;flex:1}
+.ask-ib{background:none;border:0;color:var(--muted);cursor:pointer;min-width:40px;min-height:40px;border-radius:8px;font-size:.8rem}
+.ask-ib:hover{background:var(--code-bg)}
+.ask-log{flex:1;overflow-y:auto;padding:.9rem 1rem;display:flex;flex-direction:column;gap:.8rem;overscroll-behavior:contain}
+.ask-msg{max-width:92%;border-radius:12px;padding:.55rem .8rem;display:flex;flex-direction:column;gap:.5rem;overflow-wrap:anywhere;min-width:0}
+.ask-msg.me{align-self:flex-end;background:var(--accent);color:var(--card);white-space:pre-wrap}
+.ask-msg.ai{align-self:flex-start;background:var(--paper);border:1px solid var(--rule)}
+.ask-msg.ai pre{font-size:.78rem;max-width:100%}
+.ask-msg.ai ul,.ask-msg.ai ol{gap:.15rem}
+.ask-msg.err{align-self:stretch;background:var(--bad-soft);font-size:.88rem}
+.ask-msg .ctxnote{font-size:.72rem;opacity:.8}
+.ask-wait{color:var(--muted);font-style:italic}
+.ask-intro{color:var(--muted);font-size:.88rem;display:flex;flex-direction:column;gap:.5rem}
+.ask-sugg{display:flex;flex-wrap:wrap;gap:.4rem}
+.ask-sugg button{background:var(--ok-bg);border:1px solid var(--rule);border-radius:999px;padding:.3rem .75rem;cursor:pointer;font-size:.82rem;min-height:36px}
+.ask-ctx{display:flex;flex-wrap:wrap;gap:.35rem;padding:.45rem 1rem 0;font-size:.75rem;color:var(--muted)}
+.ask-chip{display:inline-flex;align-items:center;gap:.25rem;background:var(--code-bg);border-radius:999px;padding:.1rem .2rem .1rem .6rem;max-width:100%}
+.ask-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:15rem}
+.ask-chip button{background:none;border:0;color:var(--muted);cursor:pointer;min-width:28px;min-height:28px;font-size:.9rem}
+.ask-form{display:flex;gap:.5rem;padding:.6rem 1rem calc(.7rem + env(safe-area-inset-bottom,0px) * 0);align-items:flex-end}
+.ask-form textarea{flex:1;resize:none;font:inherit;font-size:16px;line-height:1.4;padding:.55rem .7rem;border:1px solid var(--rule);border-radius:10px;
+  background:var(--paper);color:var(--ink);max-height:8.5rem;min-height:44px}
+.ask-form textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.ask-form .act{min-height:44px}
+@media (max-width:600px){
+  .ask-panel{left:0;right:0;bottom:0;width:auto;height:min(82dvh,640px);border-radius:16px 16px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom,0px)}
+  .ask-panel:not([hidden]) ~ .ask-fab{display:none}
+}
+/* ---- 100 天手冊：一次顯示一天 ---- */
+body{font-family:var(--f-body);overflow-wrap:break-word}
+#view{min-width:0}
+#view:focus{outline:none}
+.wrap{padding-bottom:7rem;gap:1.6rem}
+.body{display:flex;flex-direction:column;gap:.9rem;min-width:0}
+.body>*{min-width:0}
+.body h3,.body h4,.body h5,.body h6{margin-top:1rem;scroll-margin-top:4rem}
+.body h3{border-bottom:1px dashed var(--rule);padding-bottom:.25rem}
+.body h4{font-size:1.08rem}.body h5,.body h6{font-size:1rem}
+.body img{height:auto;max-width:100%;background:#fff;border-radius:8px;cursor:zoom-in;display:block;margin:0 auto}
+.body li>p+p,.body li>pre{margin-top:.5rem}
+blockquote{margin:0;background:var(--ok-bg);border-radius:8px;padding:.7rem .9rem;font-size:.94rem;display:flex;flex-direction:column;gap:.4rem;min-width:0}
+pre{max-width:100%;box-sizing:border-box}
+pre[data-lang]::before{content:attr(data-lang);display:block;font-family:var(--f-mono);font-size:.66rem;color:var(--muted);letter-spacing:.05em;margin-bottom:.2rem}
+math{overflow-x:auto;max-width:100%}
+math[display="block"]{display:block math;overflow-x:auto;overflow-y:hidden;padding:.3rem 0}
+.inner{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:.6rem .9rem}
+.inner ol{padding-left:1.4em;margin-top:.4rem}
+.inner a{text-decoration:none}
+.stage{display:flex;flex-direction:column;gap:.3rem}
+.stage>p{font-size:.9rem;color:var(--muted)}
+.stage h3{display:flex;justify-content:space-between;gap:.6rem;align-items:baseline}
+.stage h3 small{font-family:var(--f-mono);font-size:.75rem;font-weight:400;color:var(--muted);white-space:nowrap}
+.toc a.done .t::after{content:" ✓";color:var(--ok)}
+.toc a{grid-template-columns:2.9rem 1fr auto}
+.find{display:flex;flex-direction:column;gap:.5rem}
+.find input{font:inherit;font-size:16px;padding:.65rem .8rem;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink);min-height:46px;min-width:0;box-sizing:border-box;width:100%}
+.hits{display:flex;flex-direction:column;gap:.4rem}
+.hits a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:.5rem .7rem;text-decoration:none;color:var(--ink);font-size:.9rem}
+.hits b{color:var(--accent);display:block}
+.pn{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:space-between}
+.pn a{flex:1 1 8rem;min-width:0;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:.6rem .8rem;text-decoration:none;font-size:.92rem}
+.pn a:last-child{text-align:right}
+.chap-h .num{font-size:3.2rem}
+.lb{position:fixed;inset:0;z-index:50;background:#fff;overflow:auto;cursor:zoom-out;display:block;border:0;padding:0}
+.lb img{max-width:none;display:block;min-width:100%;height:auto}
+.pg-keep{font-size:.8rem;display:inline-flex;gap:.35rem;align-items:center;min-height:36px}
+.pg-out img{max-width:100%;background:#fff;border-radius:6px;display:block;margin:.4rem 0}
+.ask-msg.ai a{display:block}
+.resume{align-self:flex-start;text-decoration:none}
+@media (max-width:600px){.pg-code{flex-basis:45%}}
+#view{display:flex;flex-direction:column;gap:1.6rem}
+
+/* ---- 自動化無聊事：章內索引與譯本樣式 ---- */
+.body [data-en]::after{content:attr(data-en);display:block;font-family:var(--f-body);font-size:.68rem;font-weight:400;color:var(--muted);line-height:1.4}
+.body h3{font-size:1.35rem;margin-top:1.8rem}.body h4{font-size:1.12rem}
+.body .tn{font-size:.86rem;color:var(--muted);background:var(--warn-bg);border-radius:8px;padding:.5rem .75rem}
+.body aside{background:var(--ok-bg)}.body .bt{font-weight:700;color:var(--accent)}
+.body .cap{font-weight:650;font-size:.9rem}
+.body .src{font-size:.8rem;color:var(--muted);border-top:1px solid var(--rule);padding-top:.8rem}
+.body figure{margin:0}.body figcaption{font-size:.84rem;color:var(--muted);text-align:center;margin-top:.4rem}
+.body table{min-width:0;width:auto;max-width:100%}
+.body a{overflow-wrap:anywhere}
+.body ol,.body ul{gap:.45rem}
+pre b{font-weight:600;color:var(--ok)}
+pre[data-run] code{display:block;padding-top:1.1rem}
+.inner a,.ix a{display:block;text-decoration:none;color:var(--ink);padding:.3rem .5rem;border-radius:6px;line-height:1.5;min-height:24px}
+.inner a:hover,.ix a:hover{background:var(--code-bg);color:var(--accent)}
+.inner a.l3,.ix a.l3{font-weight:650}.inner a.l4,.ix a.l4{padding-left:1.5rem;font-size:.93em}.inner a.l5,.ix a.l5{padding-left:2.5rem;font-size:.88em;color:var(--muted)}
+.ix a.on{background:var(--ok-bg);color:var(--accent);box-shadow:inset 3px 0 var(--accent)}
+.inner a:focus-visible,.ix a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.ix-fab{position:fixed;z-index:30;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));height:52px;padding:0 1.1rem;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:.45rem;font-size:.95rem;font-weight:650;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.ix-fab:focus-visible{outline:3px solid var(--marker);outline-offset:3px}
+.ix{position:fixed;z-index:31;left:50%;transform:translateX(-50%);bottom:calc(80px + env(safe-area-inset-bottom,0px));width:min(420px,calc(100vw - 32px));max-height:min(620px,calc(100dvh - 120px));background:var(--card);border:1px solid var(--rule);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;font-size:15px}
+.ix-h{display:flex;align-items:center;padding:.4rem .5rem .4rem 1rem;border-bottom:1px solid var(--rule)}.ix-h h2{font-size:1.1rem;flex:1}
+.ix-b{overflow-y:auto;padding:.5rem;overscroll-behavior:contain}
+.chips a.on{background:var(--ink);color:var(--paper)}
+@media (max-width:600px){.ix{left:0;transform:none;bottom:0;width:100%;max-height:78dvh;border-radius:16px 16px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom,0px)}.ix:not([hidden])~.ix-fab{display:none}}
+@media (min-width:1240px){.ix{left:max(16px,env(safe-area-inset-left,0px));transform:none;top:72px;bottom:88px;width:calc((100vw - 40rem)/2 - 48px);max-width:300px;max-height:none;box-shadow:none;background:transparent;border:0;font-size:14px}.ix-fab,#ix-x{display:none}}
+/* ---- 浮動視窗：模組樹 ---- */
+.ds{position:fixed;z-index:30;box-sizing:border-box;top:72px;right:max(12px,env(safe-area-inset-right,0px));width:min(380px,calc(100% - 24px));height:min(52dvh,460px);background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:0 10px 34px rgba(0,0,0,.25);display:flex;flex-direction:column;overflow:hidden;font-size:var(--ds-fs,16px);line-height:1.6}
+.ds-head{display:flex;align-items:center;gap:.35rem;flex:none;min-height:46px;padding:.2rem .35rem .2rem .8rem;background:var(--code-bg);cursor:move;touch-action:none;user-select:none;-webkit-user-select:none;font-size:14px}
+.ds-head .grip{flex:none;width:10px;height:18px;margin-right:.2rem;background:radial-gradient(circle,var(--muted) 1.4px,transparent 1.6px) 0 0/5px 6px}
+.ds-head b{white-space:nowrap}
+.ds-head .now{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:.86rem;padding-left:.2rem}
+.ds-head.lit .now{color:var(--accent);font-weight:600}
+.ds-head button{flex:none;border:0;background:none;color:var(--muted);cursor:pointer;min-width:34px;min-height:38px;padding:0 .25rem;border-radius:8px;font-size:.82rem;display:grid;place-items:center}
+.ds-head button:hover{background:var(--card);color:var(--ink)}
+.ds-head:focus-visible,.ds-head button:focus-visible,.ds summary:focus-visible,.ds a:focus-visible,.ds-tabs button:focus-visible,.ds-b:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.ds-in{display:flex;flex-direction:column;flex:1;min-height:0}
+.ds-rs{position:absolute;z-index:2;touch-action:none}
+.ds-rs[data-d=n]{top:0;left:16px;right:16px;height:6px;cursor:ns-resize}.ds-rs[data-d=s]{bottom:0;left:16px;right:16px;height:8px;cursor:ns-resize}
+.ds-rs[data-d=w]{left:0;top:16px;bottom:16px;width:7px;cursor:ew-resize}.ds-rs[data-d=e]{right:0;top:16px;bottom:16px;width:7px;cursor:ew-resize}
+.ds-rs[data-d=nw]{left:0;top:0;width:14px;height:14px;cursor:nwse-resize}.ds-rs[data-d=ne]{right:0;top:0;width:10px;height:10px;cursor:nesw-resize}
+.ds-rs[data-d=sw]{left:0;bottom:0;width:26px;height:26px;cursor:nesw-resize}.ds-rs[data-d=se]{right:0;bottom:0;width:30px;height:30px;cursor:nwse-resize}
+.ds-rs[data-d=se]::after{content:"";position:absolute;right:6px;bottom:6px;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);border-radius:0 0 3px 0}
+body.ds-moving{user-select:none;-webkit-user-select:none}
+.ds-fab{position:fixed;z-index:29;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px));height:46px;padding:0 1rem;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:.45rem;font-size:.9rem;font-weight:650;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.ds-fab.lit::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.ds-fab:focus-visible{outline:3px solid var(--marker);outline-offset:3px}
+@media (min-width:1240px){.ds{bottom:92px;height:auto;right:max(16px,env(safe-area-inset-right,0px));width:calc((100vw - 40rem)/2 - 40px);max-width:400px}}
+.ds-tabs{display:flex;gap:.4rem;padding:.45rem 16px;border-bottom:1px solid var(--rule)}
+.ds-tabs button{border:1px solid var(--rule);background:transparent;border-radius:999px;padding:.2rem .9rem;min-height:34px;cursor:pointer;font-size:.85rem}
+.ds-tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ds-b{flex:1;overflow-y:auto;padding:.5rem 16px 1rem;margin-bottom:20px;overscroll-behavior:contain}
+.ds .none{color:var(--muted);padding:.5rem 0}
+.ds ul{list-style:none;padding:0;margin:0;display:block}
+.ds .tree ul{padding-left:1.05rem}
+.ds .tree ul>li{position:relative}
+.ds .tree ul>li::before{content:"";position:absolute;left:-.65rem;top:-.1rem;width:.5rem;height:1.1rem;border-left:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule);border-radius:0 0 0 4px}
+.ds .tree ul>li:not(:last-child)::after{content:"";position:absolute;left:-.65rem;top:0;bottom:0;border-left:1.5px solid var(--rule)}
+.ds .rt{font-weight:700;font-size:.95em}.ds .kd{font-weight:650;color:var(--muted);font-size:.82em;display:block;padding:.2rem 0}
+.ds summary{display:flex;flex-wrap:wrap;gap:.1rem .5rem;align-items:baseline;padding:.28rem .4rem;border-radius:6px;color:var(--ink);font-weight:400;list-style:none;min-height:24px;font-size:.88em}
+.ds summary::-webkit-details-marker{display:none}
+.ds summary::before{content:"＋";color:var(--muted);font-size:.75em;width:1.1em}.ds details[open]>summary::before{content:"－"}
+.ds details>*:not(summary){margin-top:0}.ds details[open]>summary{margin-bottom:0}
+.ds .mod>summary code{font-weight:700;font-size:1.08em;background:none;padding:0;color:var(--accent)}
+.ds .mem>summary code{font-size:1em;background:none;padding:0;font-weight:600}
+.ds .de{color:var(--muted);font-size:.94em}
+.ds .on>summary{background:var(--ok-bg)}.ds .mem.on>summary code{color:var(--ok)}
+.ds .loc a{display:block;padding:.22rem .4rem;border-radius:6px;text-decoration:none;font-size:.84em}.ds .loc a:hover{background:var(--code-bg)}
+.ds .loc a.on{background:var(--marker);color:var(--ink)}
+.ds .ping>summary{animation:ping 1.2s}@keyframes ping{0%,60%{background:var(--marker)}}
+@media (prefers-reduced-motion:reduce){.ds .ping>summary{animation:none;background:var(--marker)}}
+code.mk{cursor:pointer;border-bottom:1.5px dotted var(--accent)}code.mk:focus-visible{outline:2px solid var(--accent)}
+
+/* ---- 關鍵字按鈕：跳到範例程式碼 ---- */
+code.kw{cursor:pointer;background:var(--card);border:1px solid var(--accent);color:var(--accent);border-radius:6px;padding:.08em .4em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+code.kw:hover{background:var(--accent);color:var(--card)}code.kw:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+code.kwf{background:var(--marker);color:var(--ink)}
+pre.kwp{outline:2px solid var(--accent);outline-offset:2px}
+mark.kwm{background:var(--marker);color:inherit;border-radius:3px;padding:0;box-shadow:0 0 0 1px var(--marker)}
+.kwb{position:fixed;z-index:30;left:50%;transform:translateX(-50%);bottom:calc(80px + env(safe-area-inset-bottom,0px));width:max-content;display:flex;align-items:center;gap:.2rem;max-width:calc(100% - 24px);box-sizing:border-box;padding:.25rem .3rem .25rem .7rem;background:var(--card);border:1px solid var(--accent);border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.25);font-size:.85rem}
+.kwb code{min-width:2rem;max-width:11rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;overflow-wrap:normal;background:none;padding:0;color:var(--accent);font-weight:600}
+.kwb span{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.kwb button{flex:none;border:0;background:none;min-width:38px;min-height:42px;padding:0 .45rem;border-radius:999px;cursor:pointer;white-space:nowrap}
+.kwb button:hover{background:var(--code-bg)}.kwb button:disabled{opacity:.3;cursor:default}.kwb button.go{background:var(--accent);color:var(--card);font-weight:650;padding:0 .8rem}
+.kwb button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+@media (max-width:600px){.kwb code{max-width:5.5rem}.kwb button{min-width:34px;padding:0 .3rem}#kwb-m{display:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (max-width:600px){body:has(.kwb:not([hidden])) .ds-fab{display:none}}
+/* ---- 練習題答案與程式磁鐵 ---- */
+.ans{margin:.35rem 0 .2rem}
+.body .ans>summary{display:inline-flex;align-items:center;list-style:none;min-height:34px;padding:0 .9rem;border:1px solid var(--accent);border-radius:999px;color:var(--accent);background:var(--card);font-size:.85rem;font-weight:650;margin:0}
+.ans>summary::-webkit-details-marker{display:none}.ans[open]>summary{background:var(--accent);color:var(--card)}
+.ans-b{background:var(--ok-soft);border-left:3px solid var(--ok);border-radius:0 8px 8px 0;padding:.6rem .85rem;display:flex;flex-direction:column;gap:.45rem;min-width:0}
+.ans-b pre{background:var(--card)}
+.mg{background:var(--ok-bg);border-radius:14px;padding:1rem;display:flex;flex-direction:column;gap:.6rem;min-width:0}
+.mg-h{display:flex;justify-content:space-between;gap:.6rem;align-items:baseline}.mg-st{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}.mg.solved .mg-st{color:var(--ok);font-weight:650}
+.mg-tip{font-size:.92rem}
+.mg-l{display:flex;flex-direction:column;gap:.35rem;border-radius:10px;padding:.5rem;min-width:0;min-height:3.2rem}
+.mg-a{background:var(--card);border:1.5px dashed var(--accent)}.mg-a:empty::before{content:"把磁鐵放在這裡";color:var(--muted);font-size:.85rem;margin:auto}
+.mg-p{background:var(--code-bg)}
+.mg-i{display:flex;align-items:stretch;min-width:0;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:7px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.12);user-select:none;-webkit-user-select:none}
+.mg-g{flex:none;width:34px;cursor:grab;touch-action:none;background:radial-gradient(circle,var(--muted) 1.5px,transparent 1.7px) center/6px 7px;background-clip:content-box;padding:calc(50% - 10px) 11px;padding-block:9px}
+.mg-t{flex:1;min-width:0;font-family:var(--f-mono);font-size:.8rem;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;padding:.5rem .6rem .5rem 0;tab-size:4}
+.mg-i.ok{border-left-color:var(--ok);background:var(--ok-soft)}.mg-i.no{border-left-color:var(--bad);background:var(--bad-soft)}
+.mg-i.drag{opacity:.6;outline:2px solid var(--accent)}.mg-i:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.mg-m{font-size:.9rem;min-height:1.2em}.mg .tn{margin:0}
+/* ---- 模組樹：函式詳解 ---- */
+.ds .api-tag{font-size:.7em;font-weight:650;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:0 .45em;line-height:1.5}
+.ds .api{margin:.25rem 0 .4rem 1.1rem;padding:.6rem .7rem;background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;display:flex;flex-direction:column;gap:.45rem;font-size:.86em;line-height:1.6;min-width:0}
+.ds .api pre{margin:0;padding:.45rem .6rem;border-radius:6px;background:var(--code-bg);font-size:.92em;white-space:pre-wrap;overflow-wrap:anywhere}
+.ds .api pre code{background:none;padding:0;overflow-wrap:anywhere;white-space:pre-wrap}
+.ds .api-s{border-left:3px solid var(--accent)}
+.ds .api-i{color:var(--muted)}
+.ds .api .an{color:var(--ink);font-weight:600}
+.ds .api-s .av,.ds .api .av code{color:var(--ok);font-weight:650}
+.ds .api-h{margin:0;font-weight:700;font-size:.92em}.ds .api-h span{font-weight:400;color:var(--muted);font-size:.9em;margin-left:.5em}
+.ds .api-p{display:flex;flex-direction:column;gap:.35rem}
+.ds .api-p li{display:flex;flex-wrap:wrap;gap:.1rem .45rem;align-items:baseline;padding-bottom:.3rem;border-bottom:1px dashed var(--rule)}
+.ds .api-p li:last-child{border-bottom:0;padding-bottom:0}
+.ds .api-p code.an{background:var(--code-bg);padding:.05em .35em;border-radius:4px}
+.ds .api-p .rq,.ds .api-p .av,.ds .api-p .kw{font-size:.82em;border-radius:4px;padding:0 .4em;white-space:nowrap}
+.ds .api-p .rq{background:var(--bad-soft);color:var(--bad);font-weight:650}
+.ds .api-p .av{background:var(--ok-soft);color:var(--ok)}.ds .api-p .av code{background:none;padding:0}
+.ds .api-p .kw{background:var(--code-bg);color:var(--muted)}
+.ds .api-p .pd{flex-basis:100%}
+.ds .api-r{margin:0}.ds .api-r b{margin-right:.5em}
+.ds .api-t{list-style:disc;padding-left:1.2rem;display:flex;flex-direction:column;gap:.2rem}
+.ds .api-t li::before,.ds .api-t li::after,.ds .api-p li::before,.ds .api-p li::after{display:none}
+.ds .api-at{margin:.2rem 0 0 1.1rem;font-size:.8em;color:var(--muted)}
+.ds .api code{font-size:.95em}
+/* ---- 各節測驗 ---- */
+.qz{margin:1.6rem 0 .6rem}
+.qz-d{border:1.5px solid var(--accent);border-radius:14px;background:var(--card);overflow:hidden}
+.body .qz-d>summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .7rem;list-style:none;cursor:pointer;padding:.75rem 1rem;margin:0;min-height:44px;background:var(--ok-bg);font-size:1rem}
+.qz-d>summary::-webkit-details-marker{display:none}
+.qz-d>summary::after{content:"展開";margin-left:auto;font-size:.8rem;color:var(--accent);font-weight:650}.qz-d[open]>summary::after{content:"收起"}
+.qz-d>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.qz-c{font-size:.84rem;color:var(--muted)}
+.qz-st{font-size:.8rem;font-weight:650;color:var(--bad);font-variant-numeric:tabular-nums}.qz-st.full{color:var(--ok)}
+.qz-b{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:1rem;min-width:0}
+.qz-tip{font-size:.84rem;color:var(--muted);margin:0}
+.qz-q{display:flex;flex-direction:column;gap:.5rem;padding:.8rem .9rem;border:1px solid var(--rule);border-radius:12px;min-width:0}
+.qz-q.graded.right,.qz-q[data-k=g].right{border-color:var(--ok)}.qz-q.graded.wrong{border-color:var(--bad)}
+.qz-n{display:flex;gap:.5rem;align-items:center;margin:0;font-weight:700;font-size:.9rem}
+.qz-k{font-size:.72rem;font-weight:650;border-radius:999px;padding:.05rem .55rem;background:var(--code-bg);color:var(--muted)}
+.qz-k.k-m{background:var(--warn-bg);color:var(--ink)}.qz-k.k-g{background:var(--ok-soft);color:var(--ok)}
+.qz-t{display:flex;flex-direction:column;gap:.45rem;min-width:0}.qz-t p{margin:0}.qz-t pre{margin:0}
+.qz-hint{font-size:.8rem;color:var(--muted);margin:0}
+.qz-o{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.qz-op{display:flex;gap:.55rem;align-items:flex-start;padding:.55rem .7rem;border:1px solid var(--rule);border-radius:9px;cursor:pointer;min-height:44px;box-sizing:border-box;line-height:1.55;min-width:0}
+.qz-op:hover{background:var(--code-bg)}
+.qz-op input{margin:.3rem 0 0;flex:none;width:18px;height:18px;accent-color:var(--accent)}
+.qz-op:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:1px}
+.qz-l{flex:none;font-weight:700;color:var(--muted);font-family:var(--f-mono);font-size:.85rem;padding-top:.08rem}
+.qz-ot{flex:1;min-width:0;overflow-wrap:anywhere}
+.qz-op.ok{border-color:var(--ok);background:var(--ok-soft)}.qz-op.bad{border-color:var(--bad);background:var(--bad-soft)}
+.qz-op.miss{box-shadow:inset 4px 0 var(--ok)}
+.qz-r{margin:0;font-weight:650;font-size:.9rem}.qz-q.right .qz-r{color:var(--ok)}.qz-q.wrong .qz-r{color:var(--bad)}
+.qz-r:empty,.qz-ex:empty{display:none}
+.qz-ex{font-size:.88rem;background:var(--code-bg);border-radius:8px;padding:.55rem .75rem;line-height:1.65;margin:0}
+.qz-ex b{display:inline-block;margin-right:.5em;color:var(--accent)}
+.qz-ex>p{margin:.35rem 0 0}.qz-ex>b+p{display:inline;margin:0}.qz-ex code{overflow-wrap:anywhere}
+.qz-why{display:block;margin-top:.3rem;font-size:.84rem;line-height:1.6;color:var(--ink)}.qz-why b{font-weight:700}.qz-why.y b{color:var(--ok)}.qz-why.n b{color:var(--bad)}
+.qz-k.k-a{background:var(--accent);color:var(--card)}
+.qz-q .mg{padding:.6rem;background:var(--code-bg)}
+.qz-bar{margin:0}.qz-sc{margin:0;font-weight:700}.qz-sc.ok{color:var(--ok)}.qz-sc.bad{color:var(--bad)}.qz-sc:empty{display:none}
+/* 閱讀計時 */
+.tm{position:fixed;z-index:28;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(80px + env(safe-area-inset-bottom,0px));display:flex;align-items:stretch;height:44px;border:1px solid var(--rule);border-radius:999px;background:var(--card);box-shadow:0 4px 14px rgba(0,0,0,.18);overflow:hidden}
+.tm-b,.tm-m{border:0;background:none;color:var(--ink);cursor:pointer;font:inherit;display:flex;align-items:center}
+.tm-b{gap:.45rem;padding:0 .55rem 0 .85rem;font-weight:650;font-size:.92rem;min-width:44px}
+.tm-i{font-size:.72rem;width:1.1em;text-align:center;color:var(--accent)}
+.tm-t{font-variant-numeric:tabular-nums;font-family:var(--f-mono);font-size:.88rem}
+.tm-m{padding:0 .75rem;border-left:1px solid var(--rule);color:var(--muted);font-size:1.05rem;min-width:40px;justify-content:center}
+.tm.on{border-color:var(--accent)}.tm.on .tm-b{background:var(--accent);color:var(--card)}.tm.on .tm-i{color:var(--card)}
+.tm-b:focus-visible,.tm-m:focus-visible{outline:3px solid var(--marker);outline-offset:-3px}
+.tm-p{position:fixed;z-index:32;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(132px + env(safe-area-inset-bottom,0px));width:min(300px,calc(100vw - 32px));max-height:min(520px,calc(100dvh - 170px));overflow:auto;box-sizing:border-box;padding:.8rem .95rem;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.25);font-size:.9rem;display:flex;flex-direction:column;gap:.35rem}
+.tm-p[hidden]{display:none}
+.tm-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.2rem}
+.tm-s{font-size:.78rem;color:var(--muted)}
+.tm-r{display:flex;justify-content:space-between;gap:.8rem;margin:0;line-height:1.5}.tm-r span{color:var(--muted);min-width:0;overflow-wrap:anywhere}.tm-r b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tm-d summary{cursor:pointer;color:var(--accent);font-weight:650;margin:.25rem 0;min-height:32px;display:flex;align-items:center}.tm-d .tm-r{font-size:.85rem;padding-left:.6rem}
+.tm-x{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.tm-n{font-size:.76rem;color:var(--muted);margin:.2rem 0 0}
+.tm-x .act.warn{border-color:var(--bad);background:var(--bad-soft);color:var(--bad);font-weight:650}.tm-n:empty{display:none}
+@media (min-width:1240px){.tm{left:calc(max(16px,env(safe-area-inset-left,0px)) + 116px);bottom:calc(20px + env(safe-area-inset-bottom,0px))}.tm-p{left:calc(max(16px,env(safe-area-inset-left,0px)) + 116px);bottom:calc(74px + env(safe-area-inset-bottom,0px))}}
+@media (max-width:600px){body:has(.kwb:not([hidden])) .tm,body:has(.ix:not([hidden])) .tm{display:none}}
+/* 方法鏈小框（tip.js） */
+.tip{position:fixed;z-index:60;box-sizing:border-box;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:.6rem .75rem .55rem;font-size:14px;line-height:1.55;pointer-events:none}
+.tip-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .5rem;margin-bottom:.4rem}
+.tip-h code{font-weight:700;color:var(--accent)}.tip-h span{color:var(--muted);font-size:.9em}
+.tip-ch{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:flex-start;gap:.15rem}
+.tip-ch li{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .3rem;max-width:100%}
+.tip-ch li+li::before{content:"↓";color:var(--accent);font-weight:700;width:1em;text-align:center;margin-right:.1rem}
+.tip-ch li+li{padding-left:0}
+.tip-c{display:inline-flex;align-items:center;gap:.25rem;padding:.08rem .45rem;border-radius:7px;border:1px solid var(--rule);background:var(--code-bg);max-width:100%;overflow-wrap:anywhere}
+.tip-a{color:var(--muted);font-weight:700}
+.tip-ch code{background:none;padding:0;font-size:.92em}
+.tip-ch .tip-l{font-size:.72em;color:var(--muted);letter-spacing:.04em}
+.tip-ch .tip-t{background:transparent;border-style:dashed;border-color:var(--accent)}.tip-ch .tip-t b{color:var(--accent)}
+.tip-ch .tip-r{background:transparent}
+.tip-ch .tip-m code{font-weight:700}
+.tip-ch .on{border-color:var(--accent);background:var(--accent)}.tip-ch .on code{color:var(--card);font-weight:700}
+.tip-cd{margin:.5rem 0 0;padding:.4rem .55rem;border-radius:8px;background:var(--code-bg);font-size:.82em;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.tip-cd code{background:none;padding:0}
+.tip-k{margin:.4rem 0 0;font-size:.8em;color:var(--muted)}
+.tip-k b{color:var(--ink);font-weight:600}
+code.ty{border-bottom:1.5px dashed var(--accent);cursor:help}
+.ds .tip-in .tip-ch{font-size:.92em}.ds .tip-in{margin-bottom:.3rem}
+@media (prefers-reduced-motion:no-preference){.tip{animation:tipin .12s ease-out}@keyframes tipin{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}}
+
+.hello-x{margin:2em 0 1em;padding:.8em 1em;border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;background:var(--ok-bg)}
+.hello-x b{display:block;margin-bottom:.3em}
+.hello-x p{margin:.3em 0}
+
+.body{display:flex;flex-direction:column;gap:1rem}
+.body aside{border-radius:10px;padding:.8rem 1rem;display:flex;flex-direction:column;gap:.5rem}
+.body h4{margin:.6rem 0 0}.body .cap{margin-top:.4rem}
+.body .cap+p{font-family:var(--f-mono);font-size:.92rem;background:var(--code-bg);border-radius:8px;padding:.5rem .8rem;overflow-x:auto}
+.tbl{overflow-x:auto}.body table{border-collapse:collapse;font-size:.9rem}.body th,.body td{border-bottom:1px solid var(--rule);padding:.35rem .6rem;text-align:left;vertical-align:top}
+.toc{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:.6rem .9rem}.toc summary{font-weight:700;cursor:pointer}
+.note{font-size:.85rem;color:var(--muted)}
+</style></head><body><div class="wrap">
+<header class="top"><p class="label">講義（校對用）</p><h1>金融市場與金融機構</h1>
+<p class="note">依 Mishkin、Eakins《金融市場與金融機構》（原書第 5 版）的章節架構整理的重點講義；例題與練習題為講義自編。每個大節最後有小測驗，作答紀錄只存在這台裝置的瀏覽器裡。</p></header>
+<nav><details class="toc" open><summary>第 3 章　利率的意義與定價</summary><div class="inner"><a class="l3" href="#c3">章首</a><a class="l3" href="#c3-s1">衡量利率</a><a class="l4" href="#c3-s2">現值</a><a class="l4" href="#c3-s3">四種借款工具</a><a class="l4" href="#c3-s4">到期收益率</a><a class="l3" href="#c3-s5">實質利率與名目利率</a><a class="l3" href="#c3-s6">利率與報酬率</a><a class="l4" href="#c3-s7">到期期限與利率風險</a><a class="l4" href="#c3-s8">再投資風險</a><a class="l4" href="#c3-s9">存續期間</a><a class="l3" href="#c3-s10">總結</a><a class="l3" href="#c3-s11">練習題</a></div></details></nav><article class="body" id="c3"><p class="label">第 3 章</p><h2 data-en="WHAT DO INTEREST RATES MEAN AND WHAT IS THEIR ROLE IN VALUATION?">利率的意義與定價</h2>
+<p>新聞上天天都在講「利率」，但同一個詞背後藏著好幾種不同的算法。本章先建立整本書最基本的工具：<b>現值</b>（present value），然後用它定義經濟學家口中的利率，也就是<b>到期收益率</b>（yield to maturity）。接著你會學到兩組很容易混淆的觀念：實質利率和名目利率、利率和報酬率。最後會看到，為什麼「最安全」的長期公債也可能讓你一年虧掉四成。</p>
+<p>學完本章，你應該能夠：</p>
+<ul>
+<li>計算一筆未來現金流的現值</li>
+<li>說出四種借款工具的付款方式，並算出它們的到期收益率</li>
+<li>用費雪方程式換算實質利率</li>
+<li>計算持有債券的報酬率，並解釋利率風險和再投資風險</li>
+</ul>
+<h3 id="c3-s1" data-s="c3-s1" data-en="Measuring Interest Rates">衡量利率</h3>
+<p>不同的借款工具，付錢的時間點完全不一樣：有的到期一次還清，有的每個月攤還，有的每年付息。要比較它們的利率，必須先有一個共同的尺，這把尺就是現值。</p>
+<h4 id="c3-s2" data-s="c3-s2" data-en="Present Value">現值</h4>
+<p>今天的 100 元和一年後的 100 元並不等值。今天拿到的錢可以先存起來賺利息，所以比較值錢。把未來的錢換算成今天的價值，就叫<b>現值</b>，又稱<b>折現值</b>（discounting）。</p>
+<p>如果利率是 <i>i</i>，<i>n</i> 年後收到的一筆錢 CF，現值為：</p>
+<p class="cap">現值公式</p>
+<p>PV = CF ÷ (1 + <i>i</i>)<sup>n</sup></p>
+<aside><p class="bt">例題 3-1：簡單現值</p>
+<p>利率 10% 時，一年後的 100 元，現值是 100 ÷ 1.1 ≈ 90.91 元。兩年後的 100 元，要除兩次：100 ÷ 1.21 ≈ 82.64 元。</p>
+<p>越遠的錢，現值越小；利率越高，現值也越小。</p>
+</aside>
+<p>現值是整本書的基礎。債券、股票、房貸，甚至一家公司值多少錢，最後都是在問同一件事：未來會收到的一串現金流，今天加起來值多少？</p>
+<h4 id="c3-s3" data-s="c3-s3" data-en="Four Types of Credit Market Instruments">四種借款工具</h4>
+<p>依照付款方式，常見的借款工具可以分成四種：</p>
+<div class="tbl"><table>
+<tr><th>工具</th><th>付款方式</th><th>例子</th></tr>
+<tr><td>簡單貸款</td><td>到期時一次償還本金加利息</td><td>商業短期放款</td></tr>
+<tr><td>定期定額償還貸款</td><td>每期付相同金額，本金和利息一起攤還</td><td>房貸、車貸</td></tr>
+<tr><td>附息債券</td><td>每年付固定利息（息票），到期償還面額</td><td>中長期公債、公司債</td></tr>
+<tr><td>貼現債券（零息債券）</td><td>不付利息，以低於面額的價格發行，到期付面額</td><td>國庫券</td></tr>
+</table></div>
+<p>附息債券有幾個名詞要先認識：<b>面額</b>（face value）是到期時償還的金額；<b>息票利率</b>（coupon rate）是每年利息除以面額。面額 1,000 元、息票利率 10% 的債券，每年付 100 元利息。</p>
+<h4 id="c3-s4" data-s="c3-s4" data-en="Yield to Maturity">到期收益率</h4>
+<p>經濟學家說的「利率」，指的是<b>到期收益率</b>：讓一項工具未來所有付款的現值，剛好等於它今天價格的那個利率。</p>
+<p>簡單貸款最直覺。借 100 元、一年後還 110 元，到期收益率就是 10%，因為 110 ÷ 1.1 = 100。</p>
+<p>附息債券的到期收益率要解一條方程式：</p>
+<p class="cap">附息債券的價格</p>
+<p>P = C ÷ (1 + <i>i</i>) + C ÷ (1 + <i>i</i>)<sup>2</sup> + … + C ÷ (1 + <i>i</i>)<sup>n</sup> + F ÷ (1 + <i>i</i>)<sup>n</sup></p>
+<p>其中 P 是價格、C 是每年利息、F 是面額、<i>n</i> 是到期年數。手算很麻煩，實務上用財務計算機或試算表的 <code>RATE()</code> 函式。不過從公式可以直接看出三個規律：</p>
+<ul>
+<li>價格等於面額時，到期收益率等於息票利率。</li>
+<li>價格低於面額（折價）時，到期收益率高於息票利率；價格高於面額（溢價）時，到期收益率低於息票利率。</li>
+<li><b>債券價格和到期收益率反向變動</b>：利率上升，債券價格下跌。</li>
+</ul>
+<aside><p class="bt">例題 3-2：永續債券</p>
+<p>永續債券（consol）沒有到期日，永遠每年付固定利息 C。它的價格公式特別簡單：P = C ÷ <i>i</i>。</p>
+<p>每年付 100 元、利率 10% 時，價格是 100 ÷ 0.10 = 1,000 元。利率升到 20%，價格變成 100 ÷ 0.20 = 500 元。利率翻倍，價格砍半，反向關係一目瞭然。</p>
+</aside>
+<aside><p class="bt">例題 3-3：貼現債券</p>
+<p>一年期國庫券到期付 1,000 元，今天賣 900 元。到期收益率 = (1,000 − 900) ÷ 900 ≈ 11.1%。</p>
+<p>注意分母是買價 900，不是面額 1,000。</p>
+</aside>
+<p class="tn">講義補充：書中的全球視點提到 1998 年 11 月日本半年期國庫券出現負利率，當時是 50 年來首見。2010 年代歐洲和日本的負利率已變得常見，書出版時還沒發生。</p>
+<div class="qz" data-id="3-c3-s1" data-g="{&quot;t&quot;: &quot;衡量利率&quot;, &quot;q&quot;: [{&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;利率 10% 時，兩年後的 121 元，現值是多少？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;兩年要除以 (1 + i) 兩次。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;110 元&quot;, 0, &quot;這只折現了一年。&quot;], [&quot;100 元&quot;, 1, &quot;121 ÷ 1.1² = 121 ÷ 1.21 = 100。&quot;], [&quot;121 元&quot;, 0, &quot;未來的錢必須折現，現值會比較小。&quot;], [&quot;99 元&quot;, 0, &quot;計算錯誤。&quot;]]}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;「現值」最像下面哪個比喻？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;不同時間點的錢不能直接相加，要先換算成同一個時間點。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;把外幣換算成台幣，才能和其他價錢比較&quot;, 1, &quot;現值就是把「未來的錢」換成「今天的錢」這個共同單位。&quot;], [&quot;把錢放進撲滿&quot;, 0, &quot;那是儲蓄，不是換算。&quot;], [&quot;把發票拿去兌獎&quot;, 0, &quot;和時間價值無關。&quot;]], &quot;a&quot;: 1}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;房貸每個月繳相同金額、本金利息一起攤還，屬於哪一種工具？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;定期定額償還貸款常見於房貸和車貸。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;簡單貸款&quot;, 0, &quot;簡單貸款是到期一次還本付息。&quot;], [&quot;定期定額償還貸款&quot;, 1, &quot;每期付款相同，到期時本金剛好還完。&quot;], [&quot;附息債券&quot;, 0, &quot;附息債券每期只付利息，本金到期才還。&quot;], [&quot;貼現債券&quot;, 0, &quot;貼現債券期間內完全不付款。&quot;]]}, {&quot;k&quot;: &quot;m&quot;, &quot;q&quot;: &quot;&lt;p&gt;關於貼現債券（零息債券），哪些敘述正確？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;貼現債券的收益完全來自買價和面額的差距。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;期間內不付利息&quot;, 1, &quot;正確。&quot;], [&quot;以低於面額的價格發行&quot;, 1, &quot;正確，折價就是投資人的收益。&quot;], [&quot;到期時償還面額加利息&quot;, 0, &quot;到期只付面額。&quot;], [&quot;美國國庫券屬於此類&quot;, 1, &quot;正確。&quot;]]}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;債券售價低於面額時，到期收益率和息票利率的關係是？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;價格和到期收益率反向變動。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;到期收益率高於息票利率&quot;, 1, &quot;折價買進，除了利息還多賺價差。&quot;], [&quot;到期收益率低於息票利率&quot;, 0, &quot;這是溢價債券的情況。&quot;], [&quot;兩者相等&quot;, 0, &quot;只有售價等於面額時才相等。&quot;]]}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;每年付 80 元的永續債券，利率 5% 時價格是多少？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;永續債券價格公式 P = C ÷ i。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;400 元&quot;, 0, &quot;不是乘法，是除法。&quot;], [&quot;1,600 元&quot;, 1, &quot;P = C ÷ i = 80 ÷ 0.05。&quot;], [&quot;1,000 元&quot;, 0, &quot;永續債券沒有面額可以參考。&quot;], [&quot;840 元&quot;, 0, &quot;計算錯誤。&quot;]]}]}"></div>
+<h3 id="c3-s5" data-s="c3-s5" data-en="The Distinction Between Real and Nominal Interest Rates">實質利率與名目利率</h3>
+<p>平常看到的利率是<b>名目利率</b>（nominal interest rate），沒有考慮物價變動。扣除通貨膨脹後，你真正多得到的購買力，才是<b>實質利率</b>（real interest rate）。兩者的關係由費雪方程式描述：</p>
+<p class="cap">費雪方程式</p>
+<p>名目利率 <i>i</i> = 實質利率 <i>r</i> + 預期通膨率 π<sup>e</sup></p>
+<aside><p class="bt">例題 3-4：實質利率</p>
+<p>一年期貸款利率 5%，預期通膨 3%，實質利率 = 5% − 3% = 2%。</p>
+<p>若利率 8%、通膨 10%，實質利率 = −2%。表面上賺利息，實際上能買的東西變少，借錢的人反而佔便宜。美國 1970 年代就常出現負的實質利率。</p>
+</aside>
+<p>實質利率比名目利率更能反映借錢的真實成本：實質利率低時，大家比較願意借錢、比較不想存錢。</p>
+<p>預期通膨看不到，所以實質利率很難直接觀察。美國在 1997 年開始發行<b>抗通膨公債</b>（TIPS），本金隨物價指數調整，它的利率就是實質利率。拿同期限一般公債利率減去 TIPS 利率，就能推算市場預期的通膨。書中舉的例子是 2004 年 12 月：10 年期公債 4.16%、10 年期 TIPS 1.65%，市場預期未來十年通膨約 2.51%。</p>
+<div class="qz" data-id="3-c3-s5" data-g="{&quot;t&quot;: &quot;實質利率與名目利率&quot;, &quot;q&quot;: [{&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;名目利率 2%、預期通膨 3%，實質利率是？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;費雪方程式：r = i − π&lt;sup&gt;e&lt;/sup&gt;。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;5%&quot;, 0, &quot;應該相減，不是相加。&quot;], [&quot;1%&quot;, 0, &quot;正負號弄反了。&quot;], [&quot;−1%&quot;, 1, &quot;2% − 3% = −1%。&quot;], [&quot;0%&quot;, 0, &quot;計算錯誤。&quot;]]}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;實質利率為負時，誰佔便宜？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;負實質利率會鼓勵借錢、打擊儲蓄。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;借款人&quot;, 1, &quot;還錢時的購買力比借到時少。&quot;], [&quot;放款人&quot;, 0, &quot;放款人實際上損失購買力。&quot;], [&quot;兩者都沒影響&quot;, 0, &quot;購買力確實移轉了。&quot;]]}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;「名目利率和實質利率」最像下面哪個比喻？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;實質利率 = 名目利率 − 預期通膨，看的是購買力。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;薪水調漲 3%，但物價漲 5%，實際上變窮了&quot;, 1, &quot;名目數字變大，真正的購買力卻變小。&quot;], [&quot;薪水每個月固定入帳&quot;, 0, &quot;沒有比較物價變化。&quot;], [&quot;換工作薪水變高&quot;, 0, &quot;沒有扣掉通膨。&quot;]], &quot;a&quot;: 1}]}"></div>
+<h3 id="c3-s6" data-s="c3-s6" data-en="The Distinction Between Interest Rates and Returns">利率與報酬率</h3>
+<p><b>報酬率</b>（rate of return）是持有一段時間後實際賺到的比例，包含兩部分：收到的利息，以及價格的漲跌。</p>
+<p class="cap">一年期報酬率</p>
+<p>R = (C + P<sub>t+1</sub> − P<sub>t</sub>) ÷ P<sub>t</sub> = 當期收益率 <i>i</i><sub>c</sub> + 資本利得率 <i>g</i></p>
+<p>其中當期收益率 <i>i</i><sub>c</sub> = C ÷ P<sub>t</sub>，資本利得率 <i>g</i> = (P<sub>t+1</sub> − P<sub>t</sub>) ÷ P<sub>t</sub>。</p>
+<aside><p class="bt">例題 3-5：報酬率</p>
+<p>用 1,000 元買進息票利率 10% 的債券，一年後收到 100 元利息，再以 1,200 元賣出：R = (100 + 200) ÷ 1,000 = 30%。</p>
+<p>如果一年後跌到 800 元：R = (100 − 200) ÷ 1,000 = −10%。</p>
+<p>同一張債券的到期收益率一開始只有 10%，可見利率不等於報酬率。</p>
+</aside>
+<h4 id="c3-s7" data-s="c3-s7" data-en="Maturity and the Volatility of Bond Returns: Interest-Rate Risk">到期期限與利率風險</h4>
+<p>假設你用面額買進幾張息票利率 10% 的債券，到期年數各不相同。一年後市場利率從 10% 升到 20%，持有一年的報酬率大約如下：</p>
+<div class="tbl"><table>
+<tr><th>到期年數</th><th>一年後價格（約）</th><th>報酬率（約）</th></tr>
+<tr><td>1</td><td>1,000</td><td>10%</td></tr>
+<tr><td>2</td><td>917</td><td>1.7%</td></tr>
+<tr><td>5</td><td>741</td><td>−15.9%</td></tr>
+<tr><td>10</td><td>597</td><td>−30.3%</td></tr>
+<tr><td>20</td><td>516</td><td>−38.4%</td></tr>
+<tr><td>30</td><td>503</td><td>−39.7%</td></tr>
+</table></div>
+<p>從這張表可以整理出幾條對所有債券都成立的規律：</p>
+<ul>
+<li>只有到期年數等於持有期間的債券，報酬率才等於原本的到期收益率。</li>
+<li>利率上升會讓債券價格下跌，到期日比持有期間長的債券會產生資本損失。</li>
+<li><b>到期年數越長，利率變動造成的價格變動越大。</b></li>
+<li>即使一開始的利率很高，只要持有期間利率上升，報酬率仍可能是負的。</li>
+</ul>
+<p>這種因利率變動而造成的價格風險，稱為<b>利率風險</b>（interest-rate risk）。長期債券的利率風險遠大於短期債券。書中的小案例提到，先鋒集團把旗下債券基金依平均到期年數分成低、中、高利率風險三級，讓投資人自己選擇。</p>
+<h4 id="c3-s8" data-s="c3-s8" data-en="Reinvestment Risk">再投資風險</h4>
+<p>短期債券也有風險。如果你打算投資五年，卻買一年期債券，每年到期後都得把錢重新投資。萬一利率下跌，你只能用較低的利率再投資，總報酬就變少。這叫<b>再投資風險</b>（reinvestment risk）。</p>
+<p>簡單說：持有期間比到期年數短，怕利率上升；持有期間比到期年數長，怕利率下降。</p>
+<h4 id="c3-s9" data-s="c3-s9" data-en="Calculating Duration to Measure Interest-Rate Risk">存續期間</h4>
+<p>兩張都是 10 年到期的債券，利率風險不一定相同。10 年期零息債券的錢全部在第 10 年才拿到；10 年期、每年付息 10% 的債券，中間每年都拿回一些錢，平均拿到錢的時間比較早，風險比較小。</p>
+<p><b>存續期間</b>（duration）就是每筆付款時間的加權平均，權重是各筆付款的現值占債券價格的比例。零息債券的存續期間等於到期年數；附息債券的存續期間比到期年數短。書中算出，10 年期、息票利率 10% 的債券在利率 10% 時，存續期間約 6.76 年。</p>
+<p>存續期間最好用的地方，是可以近似價格對利率的敏感度：</p>
+<p class="cap">存續期間與價格變動</p>
+<p>%ΔP ≈ −DUR × Δ<i>i</i> ÷ (1 + <i>i</i>)</p>
+<aside><p class="bt">例題 3-6：用存續期間估計價格變動</p>
+<p>上述債券（DUR = 6.76）在利率從 10% 升到 11% 時：%ΔP ≈ −6.76 × 0.01 ÷ 1.10 ≈ −6.1%。價格大約下跌 6%。</p>
+</aside>
+<p>存續期間越長，利率風險越大。金融機構的經理人用它來衡量整個資產組合的利率風險，第 24 章會再用到。</p>
+<div class="qz" data-id="3-c3-s6" data-g="{&quot;t&quot;: &quot;利率與報酬率&quot;, &quot;q&quot;: [{&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;1,000 元買進息票 5% 的債券，一年後以 1,050 元賣出，報酬率是？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;報酬率 = 當期收益率 + 資本利得率。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;5%&quot;, 0, &quot;只算到利息，漏了資本利得。&quot;], [&quot;10%&quot;, 1, &quot;(50 + 50) ÷ 1,000。&quot;], [&quot;0%&quot;, 0, &quot;計算錯誤。&quot;], [&quot;15%&quot;, 0, &quot;計算錯誤。&quot;]]}, {&quot;k&quot;: &quot;m&quot;, &quot;q&quot;: &quot;&lt;p&gt;市場利率突然上升時，下列哪些正確？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;長期債券利率風險較大。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;既有債券價格下跌&quot;, 1, &quot;正確。&quot;], [&quot;到期年數越長，跌幅越大&quot;, 1, &quot;正確，這就是利率風險。&quot;], [&quot;一年期債券持有一年會虧損&quot;, 0, &quot;持有到期，報酬率等於原到期收益率。&quot;], [&quot;長期債券的持有報酬率可能為負&quot;, 1, &quot;正確。&quot;]]}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;打算投資 5 年，卻每年買一年期債券，最怕什麼？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;持有期間比到期年數長，有再投資風險。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;利率上升&quot;, 0, &quot;利率上升時，每年續買反而能拿到更高利率。&quot;], [&quot;利率下降&quot;, 1, &quot;每年到期的錢只能用更低利率再投資。&quot;], [&quot;通膨下降&quot;, 0, &quot;不是這個策略的主要風險。&quot;]]}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;存續期間 5 年的債券，利率從 4% 升到 5%，價格約變動多少？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;%ΔP ≈ −DUR × Δi ÷ (1 + i)。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;約 −4.8%&quot;, 1, &quot;−5 × 0.01 ÷ 1.04 ≈ −4.8%。&quot;], [&quot;約 +4.8%&quot;, 0, &quot;利率上升，價格下跌。&quot;], [&quot;約 −5% 整&quot;, 0, &quot;還要除以 1 + i。&quot;], [&quot;約 −1%&quot;, 0, &quot;要乘以存續期間。&quot;]]}, {&quot;k&quot;: &quot;s&quot;, &quot;q&quot;: &quot;&lt;p&gt;「到期越長，利率風險越大」最像下面哪個比喻？&lt;/p&gt;&quot;, &quot;e&quot;: &quot;&lt;p&gt;存續期間就像離支點的距離，越長越敏感。&lt;/p&gt;&quot;, &quot;o&quot;: [[&quot;蹺蹺板坐得離支點越遠，上下晃得越厲害&quot;, 1, &quot;利率稍微一動，長期債券的價格擺動就很大。&quot;], [&quot;雨傘越大越不怕雨&quot;, 0, &quot;方向相反。&quot;], [&quot;存錢越久利息越多&quot;, 0, &quot;講的是報酬，不是價格風險。&quot;]], &quot;a&quot;: 1}]}"></div>
+<h3 id="c3-s10" data-s="c3-s10" data-en="Summary">總結</h3>
+<p>現值把未來的現金流折算成今天的價值，是比較各種借款工具的共同基準。經濟學家所說的利率是到期收益率，也就是讓未來付款現值等於今天價格的利率；債券價格與到期收益率反向變動。</p>
+<p>實質利率等於名目利率減去預期通膨，才反映借錢的真實成本。報酬率等於當期收益率加上資本利得率，不等於利率。利率上升時，到期日越長的債券跌得越多，這就是利率風險；短期債券則有再投資風險。存續期間是衡量利率風險的工具，存續期間越長，風險越大。</p>
+<h3 id="c3-s11" data-s="c3-s11" data-en="Practice Questions">練習題</h3>
+<ol>
+<li value="1">利率 5% 時，三年後收到的 1,000 元現值是多少？<details class="ans"><summary>看答案</summary><div class="ans-b"><p>1,000 ÷ 1.05³ ≈ 863.84 元。</p></div></details></li>
+<li value="2">一年期國庫券到期付 10,000 元，今天售價 9,500 元，到期收益率是多少？<details class="ans"><summary>看答案</summary><div class="ans-b"><p>(10,000 − 9,500) ÷ 9,500 ≈ 5.26%。</p></div></details></li>
+<li value="3">面額 1,000 元、息票利率 8% 的債券，目前售價 950 元。它的到期收益率比 8% 高還是低？為什麼？<details class="ans"><summary>看答案</summary><div class="ans-b"><p>比 8% 高。售價低於面額，投資人除了每年 80 元利息，到期還多賺 50 元價差。</p></div></details></li>
+<li value="4">每年付 50 元的永續債券，在利率 4% 和 5% 時的價格各是多少？<details class="ans"><summary>看答案</summary><div class="ans-b"><p>利率 4%：50 ÷ 0.04 = 1,250 元；利率 5%：50 ÷ 0.05 = 1,000 元。</p></div></details></li>
+<li value="5">名目利率 3%、預期通膨 4%，實質利率是多少？這時借錢的人和放款的人誰佔便宜？<details class="ans"><summary>看答案</summary><div class="ans-b"><p>3% − 4% = −1%。借錢的人佔便宜，因為還錢時的購買力比借到時少。</p></div></details></li>
+<li value="6">用 1,000 元買進息票利率 6% 的債券，一年後以 940 元賣出。持有一年的報酬率是多少？<details class="ans"><summary>看答案</summary><div class="ans-b"><p>(60 + 940 − 1,000) ÷ 1,000 = 0%。利息剛好被價格下跌抵銷。</p></div></details></li>
+<li value="7">「公債沒有違約風險，所以買公債一定不會虧錢。」這句話對嗎？請用利率風險說明。<details class="ans"><summary>看答案</summary><div class="ans-b"><p>不對。公債雖然不會違約，但市場利率上升時價格會下跌，長期公債跌幅尤其大，提前賣出就可能虧損。</p></div></details></li>
+<li value="8">你打算持有債券 10 年，應該擔心利率上升還是下降？如果改買一年期債券每年續買呢？<details class="ans"><summary>看答案</summary><div class="ans-b"><p>買 10 年期債券持有到期，中途價格漲跌不影響最後拿回的錢，只有每年的利息要再投資，所以主要擔心利率下降。改買一年期債券每年續買，整筆本金每年都要再投資，同樣怕利率下降，而且影響更大，這就是再投資風險。</p></div></details></li>
+<li value="9">存續期間 8 年的債券，利率從 5% 升到 6%，價格大約變動多少？<details class="ans"><summary>看答案</summary><div class="ans-b"><p>−8 × 0.01 ÷ 1.05 ≈ −7.6%。</p></div></details></li>
+</ol>
+<p class="src">本講義依 Frederic S. Mishkin、Stanley G. Eakins《金融市場與金融機構》（原書第 5 版）第 3 章的架構另行撰寫，是重點整理與導讀，不是原書內容的翻譯或轉錄；例題數字與練習題為講義自編。僅供個人學習。</p></article></div><script>// 各節結尾的小測驗：單選、複選、程式磁貼
+(function(){
+  const el=(t,c,x)=>{const e=document.createElement(t); if(c)e.className=c; if(x!=null)e.textContent=x; return e;};
+  const K='fmi-qz'; let rec={}; try{rec=JSON.parse(localStorage.getItem(K)||'{}')||{};}catch(e){}
+  const keep=()=>{try{localStorage.setItem(K,JSON.stringify(rec));}catch(e){}};
+  const shuffle=a=>{ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; };
+  const KIND={s:'單選',m:'複選',g:'程式磁貼',a:'白話比喻'}, ABC='ABCDEFGH';
+  function make(box){
+    const g=JSON.parse(box.dataset.g), id=box.dataset.id, cnt={s:0,m:0,g:0,a:0}; g.q.forEach(q=>cnt[q.a?'a':q.k]++);
+    const de=el('details','qz-d'), su=el('summary'), st=el('span','qz-st');
+    su.append(el('b','','📝 本節測驗'),el('span','qz-c',g.q.length+' 題 · '+['a','s','m','g'].filter(k=>cnt[k]).map(k=>KIND[k]+' '+cnt[k]).join('、')),st);
+    de.append(su); box.textContent=''; box.append(de);
+    const paint=()=>{ const r=rec[id]; st.textContent=r?'上次 '+r[0]+'／'+r[1]:''; st.classList.toggle('full',!!r&&r[0]===r[1]); };
+    paint(); let built=false;
+    de.addEventListener('toggle',()=>{ if(de.open&&!built){ built=true; build(); } });
+    function build(){
+      const wrap=el('div','qz-b'), cards=[];
+      wrap.append(el('p','qz-tip','以「'+g.t+'」這一節的概念出題。選擇題作答後按「交卷」看結果與解析。'));
+      g.q.forEach((q,i)=>{
+        const c=el('div','qz-q'); c.dataset.k=q.k; const hd=el('p','qz-n'); hd.append(el('span','','第 '+(i+1)+' 題'),el('span','qz-k k-'+(q.a?'a':q.k),KIND[q.a?'a':q.k])); c.append(hd);
+        if(q.k==='g'){ const m=el('div','mg'); m.dataset.id='qz'+id+'-'+i; m.dataset.g=JSON.stringify({s:q.s,x:q.x,h:q.h.replace(/`/g,''),n:'',r:null,k:'quiz',e:q.e}); c.append(m); c._q=q; c._m=m.dataset.id; cards.push(c); wrap.append(c); return; }
+        const qq=el('div','qz-t'); qq.innerHTML=q.q; c.append(qq);
+        if(q.k==='m') c.append(el('p','qz-hint','（可選多個答案，全部選對才算對）'));
+        const fs=el('fieldset','qz-o'); fs.append(el('legend','sr','第 '+(i+1)+' 題的選項'));
+        c.append(fs); const r=el('p','qz-r'), ex=el('div','qz-ex'); r.setAttribute('aria-live','polite'); c.append(r,ex); c._q=q; c._fs=fs; c._r=r; c._ex=ex; cards.push(c); wrap.append(c);
+      });
+      const bar=el('div','btnrow qz-bar'), sc=el('p','qz-sc'); sc.setAttribute('aria-live','polite');
+      const B=(t,f,cl)=>{ const b=el('button','act'+(cl||''),t); b.type='button'; b.addEventListener('click',f); return b; };
+      bar.append(B('交卷',grade),B('重做',reset,' ghost')); wrap.append(bar,sc); de.append(wrap);
+      function opts(c){ const q=c._q, fs=c._fs; [...fs.querySelectorAll('label')].forEach(x=>x.remove());
+        shuffle(q.o.map((o,j)=>j)).forEach((j,n)=>{ const lb=el('label','qz-op'), inp=el('input'); inp.type=q.k==='s'?'radio':'checkbox'; inp.name='qz'+id+'-'+cards.indexOf(c); inp.value=j;
+          const s=el('span','qz-ot'); s.innerHTML=q.o[j][0]; lb.append(inp,el('span','qz-l',ABC[n]),s); lb._j=j; lb._s=s; fs.append(lb);
+          inp.addEventListener('change',()=>{ if(c.classList.contains('graded')) unmark(c); }); }); }
+      function unmark(c){ c.classList.remove('graded','right','wrong'); c._r.textContent=''; c._ex.textContent=''; c._fs.querySelectorAll('label').forEach(l=>l.classList.remove('ok','bad','miss')); c._fs.querySelectorAll('.qz-why').forEach(x=>x.remove()); }
+      function grade(){
+        let ok=0, empty=0;
+        cards.forEach(c=>{ const q=c._q; if(q.k==='g'){ const d=window.MG&&MG.done(c._m); if(d) ok++; c.classList.toggle('right',!!d); return; }
+          const L=[...c._fs.querySelectorAll('label')], pick=L.filter(l=>l.querySelector('input').checked).map(l=>l._j);
+          if(!pick.length) empty++;
+          const good=q.o.map((o,j)=>o[1]?j:-1).filter(j=>j>=0), right=pick.length===good.length&&good.every(j=>pick.includes(j));
+          L.forEach(l=>{ const on=pick.includes(l._j), cor=!!q.o[l._j][1]; l.classList.toggle('ok',cor); l.classList.toggle('bad',on&&!cor); l.classList.toggle('miss',cor&&!on); const w=q.o[l._j][2]; if(w){ const y=el('span','qz-why '+(cor?'y':'n')); y.innerHTML='<b>'+(cor?'✓ 對：':'✗ 錯：')+'</b>'+w; l._s.append(y); } });
+          const letters=L.filter(l=>q.o[l._j][1]).map(l=>l.querySelector('.qz-l').textContent).join('、');
+          c.classList.add('graded'); c.classList.toggle('right',right); c.classList.toggle('wrong',!right);
+          c._r.textContent=right?'✓ 答對了':(pick.length?'✗ 答錯了，':'✗ 沒有作答，')+(right?'':'正確答案是 '+letters);
+          c._ex.innerHTML='<b>詳解</b>'+q.e; if(right) ok++; });
+        const n=cards.length, mg=cards.filter(c=>c._q.k==='g'&&!c.classList.contains('right')).length;
+        sc.textContent='得分 '+ok+'／'+n+(ok===n?'，全部答對！':'')+(empty?'（有 '+empty+' 題沒作答）':'')+(mg?'（磁貼題要先按它自己的「檢查」排對才算分）':'');
+        sc.className='qz-sc '+(ok===n?'ok':'bad'); rec[id]=[ok,n]; keep(); paint(); }
+      function reset(){ cards.forEach(c=>{ if(c._q.k==='g') return; unmark(c); opts(c); }); sc.textContent=''; sc.className='qz-sc'; cards[0]&&cards[0].scrollIntoView({block:'nearest'}); }
+      cards.forEach(c=>{ if(c._q.k!=='g') opts(c); });
+      if(window.MG) MG.set(wrap);
+    }
+  }
+  window.QZ={set(root){ root.querySelectorAll('.qz').forEach(make); }};
+})();
+
+QZ.set(document);</script></body></html>
