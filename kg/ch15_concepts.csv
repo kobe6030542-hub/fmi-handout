@@ -1,0 +1,45 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+ext,外部資金,external funds,企業以外來的錢。,15,256,美國工商企業如何使用外部資金,0.95,ok,否
+dir,直接融資,direct finance,企業直接向投資人發行證券。,15,257,直接融資包括向家庭出售諸如股票和債券這樣的可流通證券,0.95,ok,否
+ind,間接融資,indirect finance,透過金融中介。,15,257,（3）間接融資（包括金融中介機構的經營活動）的重要性遠遠大於直接融資,0.95,ok,否
+fi,金融中介,financial intermediaries,銀行等，企業外部資金最重要的來源。,15,257,（4）金融中介機構尤其是銀行，是工商企業外部融資最重要的來源,0.95,ok,否
+coll,擔保品,collateral,違約時保證債權人能拿到的財產。,15,258,抵押物(collateral)是指在借款者,0.95,ok,否
+sec,有擔保債務,secured debt,有擔保品的債務。,15,258,(secureddebt),0.95,ok,否
+unsec,無擔保債務,unsecured debt,沒有擔保品，例如信用卡。,15,258,無擔保債務(unsecureddebt),0.95,ok,否
+cov,限制條款,restrictive covenants,限制借款人行為的合約條款。,15,258,稱為限制性條款，restrictivecovenants,0.95,ok,否
+tc,交易成本,transaction costs,進行金融交易花費的時間和金錢。,15,258,交易成本是金融市場的主要問題,0.95,ok,否
+tcsol,降低交易成本的方法,reducing transaction costs,規模經濟和專業技術。,15,259,1522金融中介機構怎樣降低交易成本,0.95,ok,否
+eos,規模經濟,economies of scale,規模越大，每 1 美元的交易成本越低。,15,259,規模經濟指的是隨著交易規模的擴大，每一美元投資的交易成本隨之降低,0.95,ok,否
+exp,專業技術,expertise,用專業能力降低成本。,15,259,金融中介機構能夠更好地發展專業技能以降低交易成本,0.95,ok,否
+mf,共同基金,mutual funds,集合小投資人的錢投資。,15,259,同基金是將其股份出售給個人投資者，然後將所獲得的收益投資於債券或股票的一種金融中介機構,0.95,ok,否
+liq,流動性服務,liquidity services,讓客戶更方便交易。,15,259,使金融機構為其客戶提供流動性服務,0.95,ok,否
+ai,資訊不對稱,asymmetric information,一方比另一方知道得多。,15,259,資訊不對稱，即交易一方對另一方缺乏充足的資訊,0.95,ok,否
+as,逆向選擇,adverse selection,交易之前：最想借的人最可能不還。,15,260,逆向選擇是在交易發生之前所引發的資訊不對稱問題,0.95,ok,否
+mh,道德風險,moral hazard,交易之後：借款人做放款人不希望的事。,15,260,道德風險是在交易發生之後所引發的問題,0.95,ok,否
+agency,代理理論,agency theory,研究資訊不對稱如何影響經濟行為。,15,260,被稱為代理理論(agencytheory),0.95,ok,否
+lemon,檸檬問題,lemons problem,買方只付平均價，好貨退出市場。,15,260,由於這與二手車市場中的次品車問題相似,0.95,ok,否
+fr,搭便車問題,free-rider problem,不付錢就享受別人買的資訊。,15,261,然而，因為存在所謂的搭便車問題(free-riderproblem),0.95,ok,否
+assol,解決逆向選擇的方法,tools for adverse selection,民間資訊、政府管制、中介、擔保品和淨值。,15,261,15·4．2解決逆向選擇問題的手段,0.95,ok,否
+priv,民間生產和銷售資訊,private information,評等和研究公司賣資訊。,15,261,1私人生產和銷售資訊,0.95,ok,否
+gov,政府管制以增加資訊,government regulation,要求公司揭露真實資訊。,15,261,2．政府管制以增加資訊,0.95,ok,否
+audit,審計,audit,會計師查核財務報表。,15,261,要有獨立審計(audit),0.95,ok,否
+pecking,融資順位理論,pecking order hypothesis,越大越有名的公司越能直接發證券。,15,263,(peckingorderhypothesis）,0.95,ok,否
+nw,淨值,net worth,資產減負債，作用像擔保品。,15,263,淨值(networth)（也被稱為股權資本equitycapital),0.95,ok,否
+pa,委託—代理問題,principal–agent problem,經理照自己而非股東的利益做事。,15,264,代理問題(principal-agentproblem)的特殊道德風險的影響,0.95,ok,否
+pasol,解決委託—代理問題的方法,tools for principal–agent problem,監督、管制、中介、債務合約。,15,265,15·5·2解決委託一代理問題的手段,0.95,ok,否
+mon,監督,monitoring,審計和檢查經理的行為。,15,265,1．資訊生產：監督,0.95,ok,否
+csv,昂貴的狀態查證,costly state verification,監督很花時間和錢。,15,265,(costlystateverification）,0.95,ok,否
+vc,創投公司,venture capital firm,投資新公司並進董事會監督。,15,266,風險投資公司(venturecapitalfirm）,0.95,ok,否
+debt,債務合約,debt contract,定期付固定金額，只在違約時查證。,15,266,4·債務合約,0.95,ok,否
+ic,誘因相容,incentive-compatible,借款人和放款人的利益一致。,15,267,(incentive-compatible）機制,0.95,ok,否
+frep,金融壓抑,financial repression,金融體系不發達，拖累成長。,15,269,這種情況被稱為金融抑制,0.95,ok,否
+crisis,金融危機,financial crisis,金融市場的嚴重崩潰。,15,269,對逆向選擇和道德風險所造成影響的理論分析有助於我們理解金融危機(financialcrisis),0.95,ok,否
+cause,引發金融危機的因素,factors causing financial crises,利率、不確定性、資產負債表、銀行、財政。,15,270,有4種因素可以引發金融危機,0.95,ok,否
+ir,利率上升,increases in interest rates,風險低的人不借，逆向選擇加劇。,15,270,1·利率提高,0.95,ok,否
+unc,不確定性增加,increases in uncertainty,放款人更難分辨好壞。,15,270,2·不確定性增加,0.95,ok,否
+bs,資產負債表效果,balance sheet effects,股價、物價、匯率下跌讓淨值下降。,15,270,3．資本市場對資產負債表的影響,0.95,ok,否
+bank,銀行部門的問題,problems in the banking sector,銀行資產負債表惡化，放款減少。,15,271,4·銀行部門的問題,0.95,ok,否
+fisc,政府財政失衡,government fiscal imbalances,擔心政府違約。,15,271,5·政府財政失衡,0.95,ok,否
+cf,現金流,cash flow,現金收入減支出。,15,270,(cashflow),0.95,ok,否
+panic,銀行恐慌,bank panic,多家銀行同時倒閉。,15,271,(bankpanic),0.95,ok,否
+dd,債務緊縮,debt deflation,物價大跌讓債務變重、淨值下降。,15,272,緊縮(debtdeflation）,0.95,ok,否
