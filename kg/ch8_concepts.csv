@@ -1,0 +1,50 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+liab,聯準會的貨幣性負債,monetary liabilities,流通中的通貨和準備金。,8,116,一般將在資產負債表中的兩項負債流通中的貨幣和銀行準備金稱為美聯儲的貨幣性負債,0.95,ok,否
+cur,流通中的通貨,currency in circulation,民眾手上的鈔票。,8,116,流通中的貨幣指的是公眾手中（銀行以外）所持有的通貨,0.95,ok,否
+res,準備金,reserves,銀行在聯準會的存款加上庫存現金。,8,117,銀行準備金(reserves）包括銀行在聯儲中的存款加上,0.95,ok,否
+rreq,法定準備,required reserves,聯準會要求銀行持有的準備。,8,117,即法定銀行準備金(required,0.95,ok,否
+exr,超額準備,excess reserves,銀行自己多留的準備。,8,117,即超額銀行準備金,0.95,ok,否
+mb,貨幣基數,monetary base,通貨加上準備金（加財政部少量貨幣性負債）。,8,116,被稱為貨幣基礎(monetarybase),0.95,ok,否
+assets,聯準會的資產,Fed assets,政府證券和貼現貸款，都有利息收入。,8,117,由於這些資產（政府證券和貼息貸款）能夠獲得,0.95,ok,否
+gs,政府證券,government securities,聯準會持有的財政部證券。,8,117,這類資產包括美聯儲所持有的由美國財政部發行的證券,0.95,ok,否
+dl,貼現貸款,discount loans,聯準會借給銀行的錢。,8,117,透過向銀行提供貼現貸款的方式,0.95,ok,否
+pc,主要融通,primary credit,健全銀行想借多少都可以，利率是重貼現率。,8,124,運營良好的銀行被允許透過一級貸款業務借人任意需要的資金,0.95,ok,否
+sc,次級融通,secondary credit,借給財務困難的銀行，利率較高。,8,124,二級貸款發放給處於財政困境並面臨嚴重的流動性問題的銀行,0.95,ok,否
+ssc,季節性融通,seasonal credit,借給存款有季節性的小銀行。,8,124,季節性貸款是一種為了滿足有限幾家小銀行的需要而發放的,0.95,ok,否
+tools,三大政策工具,tools of monetary policy,公開市場操作、貼現政策、法定準備。,8,122,我們已經瞭解了3種貨幣政策工具（公開市場操作、貼息貸款和法定準備金）,0.95,ok,否
+omo,公開市場操作,open market operations,央行在公開市場買賣債券，最重要的工具。,8,117,是指中央銀行在公開市場上對債券進行購買或出售,0.95,ok,否
+dpol,貼現政策,discount policy,透過貼現窗口借錢給銀行。,8,123,美聯儲向銀行發放貼現貸款的業務被稱為貼現視窗,0.95,ok,否
+rrq,法定準備規定,reserve requirements,存款機構必須把一定比率的存款當準備。,8,119,即法定準備全要求(reserverequirements）,0.95,ok,否
+dyn,動態性公開市場操作,dynamic open market operations,為了改變準備金水準。,8,122,動態公開市場操作(dynamicopenmarketoperations）的目的是改,0.95,ok,否
+def,防禦性公開市場操作,defensive open market operations,為了抵消其他因素對準備金的影響。,8,122,而防禦性的公開市場操作(defensiveopenmarket),0.95,ok,否
+repo,附買回協議,repurchase agreement,暫時性的公開市場買進。,8,123,一種是回購協議(repurchaseagreement),0.95,ok,否
+rrepo,附賣回協議,reverse repo,暫時性的公開市場賣出。,8,123,有時被稱為逆回購協議,0.95,ok,否
+ffr,聯邦資金利率,federal funds rate,銀行之間借準備金的隔夜利率。,8,119,該利率是指一家銀行對借給另一家銀行的,0.95,ok,否
+rsup,準備金的供給,supply of reserves,非借入準備加上借入準備。,8,119,銀行準備金的供給曲線，可以分為兩個部分,0.95,ok,否
+nbr,非借入準備,nonborrowed reserves,公開市場操作供給的準備金。,8,119,這被稱為未借出準備金(Rn),0.95,ok,否
+br,借入準備,borrowed reserves,銀行向聯準會借的貼現貸款。,8,120,稱為借出準備金,0.95,ok,否
+lolr,最後貸款人,lender of last resort,恐慌時提供準備金防止金融危機。,8,125,充當最後貸款人(lenderofresort),0.95,ok,否
+mh,道德風險,moral hazard,知道會被救，就冒更大的風險。,8,125,便引發了類似於存款保險的道德風險問題,0.95,ok,否
+tbtf,太大不能倒,too big to fail,大銀行相信倒閉影響太大，一定會被救。,8,125,一旦倒閉，影響太大,0.95,ok,否
+goals,貨幣政策的六個目標,goals of monetary policy,央行常提到的六個目標。,8,127,當討論貨幣政策目標時，聯邦儲備系統以及其他中央銀行的人員經常會提到6個問題,0.95,ok,否
+emp,高就業,high employment,失業率接近自然失業率。,8,127,充分就業的目標非常有價值,0.95,ok,否
+grow,經濟成長,economic growth,穩定的經濟成長。,8,128,穩定經濟增長的目標同充分就業的目標是密切相關的,0.95,ok,否
+ps,物價穩定,price stability,避免通膨帶來的不確定性。,8,128,並更加註重將穩定的物價作為經濟政策的目標之一,0.95,ok,否
+irs,利率穩定,interest-rate stability,避免利率大起大落。,8,129,之所以希望保持利率穩定是因為利率的波動會造成經濟的不確定性,0.95,ok,否
+fms,金融市場穩定,stability of financial markets,避免金融危機。,8,129,因此促進形成一個更加穩定的金融市場從而避免,0.95,ok,否
+fxs,外匯市場穩定,stability in foreign exchange markets,避免美元大幅升貶。,8,129,穩定美元價值使其在外匯市場上不發生劇烈波動也被視為貨幣政策的一個重要目標,0.95,ok,否
+nru,自然失業率,natural rate of unemployment,勞動需求等於供給時的失業率。,8,128,該失業率水平被稱為自然失業率,0.95,ok,否
+fric,摩擦性失業,frictional unemployment,找工作過程中的失業，對經濟有益。,8,127,有的失業被稱為摩擦性失業,0.95,ok,否
+struct,結構性失業,structural unemployment,技能和工作不匹配，貨幣政策幫不上忙。,8,128,在充分就業時失業率不為零的另外一個原因是存在結構性失業,0.95,ok,否
+ot,操作目標,operating target,對工具反應靈敏的變數，例如聯邦資金利率。,8,130,這些變數被稱為操作目標(operatingtarget),0.95,ok,否
+itg,中間目標,intermediate target,直接影響就業和物價的變數，例如貨幣總量。,8,130,選擇一系列被稱為中間目標(intermediatetarget)的變數,0.95,ok,否
+crit,選擇目標的三個標準,criteria for targets,可衡量、可控制、可預測的影響。,8,132,必須是可以計量的，必須是可以為中央銀行所控制的，必須對政策目標具有可以預測的影響,0.95,ok,否
+meas,可衡量性,measurability,要能快速準確地量到。,8,132,對中間目標變數迅速和精確的計量是必要的,0.95,ok,否
+ctrl,可控制性,controllability,央行要能控制它。,8,132,那麼中央銀行必須能夠有效地控制這個變,0.95,ok,否
+pred,對目標可預測的影響,predictable effect on goals,最重要的標準。,8,133,一種變數作為中間目標是否有用的最重要的一個特徵在於其必須對政策目標具有可預測的影響,0.95,ok,否
+rbd,實質票據理論,real bills doctrine,用於生產的貸款不會造成通膨，已被揚棄。,8,133,該理論被稱為真實票據理論,0.95,ok,否
+na,名義錨,nominal anchor,讓貨幣政策不會有通膨傾向的目標。,8,139,貨幣總量目標可以作為政策指示標或名義錨,0.95,ok,否
+mt,貨幣目標化,monetary targeting,以貨幣總量當名義錨。,8,139,來評估貨幣總量目標,0.95,ok,否
+fx,匯率錨,exchange-rate anchor,釘住通膨紀錄好的國家的貨幣。,8,140,貨幣政策的另外一個名義錨可以是匯率,0.95,ok,否
+it,通膨目標化,inflation targeting,公開宣布通膨目標當名義錨。,8,141,對名義錨的尋找使得很多國家將通貨膨脹目標作為其最基本的貨幣戰略,0.95,ok,否
+fw,聯準會觀察家,Fed watchers,推測聯準會政策走向的專家。,8,142,會仔細研究聯儲官員釋出的公開報告以推測聯儲,0.95,ok,否
