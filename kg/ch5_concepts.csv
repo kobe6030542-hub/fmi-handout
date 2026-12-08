@@ -1,0 +1,28 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+rs,利率的風險結構,risk structure of interest rates,到期期限相同的債券，利率之間的關係。,5,65,仍被稱為利率的風險結構(riskstructureofinterestrates）,0.95,ok,否
+ts,利率的期限結構,term structure of interest rates,不同期限債券利率之間的關係。,5,65,不同期限債券利率之間的關係被稱為利率的期限結構,0.95,ok,否
+rsf,風險結構的三個因素,factors of risk structure,解釋同期限債券利率差異的三個因素。,5,70,釋，即違約風險、流動性以及對債券利率支付的所得稅待遇,0.95,ok,否
+dr,違約風險,default risk,發行人付不出利息或本金的可能性。,5,66,當債券發行者不能或不願按照事先預定的,0.95,ok,否
+liq,流動性,liquidity,債券能多快、多便宜地換成現金。,5,68,影響債券利率的另一因素是其流動性,0.95,ok,否
+tax,所得稅因素,income tax considerations,利息是否需要繳所得稅。,5,69,市政債券的利息支付不用繳納聯邦所得稅,0.95,ok,否
+dfb,無違約風險債券,default-free bonds,沒有違約風險的債券，例如美國國債。,5,66,類似這種沒有違約風險的債券，被稱為無違約風險債券,0.95,ok,否
+rp,風險溢酬,risk premium,有違約風險的債券和無違約風險債券之間的利差。,5,66,之間的利差被稱為風險溢價(riskpremium),0.95,ok,否
+cra,信用評等機構,credit-rating agencies,依違約機率替債券評等的投資顧問公司。,5,67,該資訊由信用評級機構(credit-ratingagencies)提供,0.95,ok,否
+grade,債券信用等級,bond ratings,穆迪和標準普爾的評等分級。,5,67,穆迪公司和標準普爾公司的債券信用等級,0.95,ok,否
+ig,投資級債券,investment-grade securities,Baa（BBB）以上，違約風險相對低。,5,67,稱為投資級別證券,0.95,ok,否
+junk,垃圾債券,junk bonds,Baa（BBB）以下，違約風險高。,5,67,故被貼切地稱為垃圾債券,0.95,ok,否
+muni,市政債券,municipal bonds,州和地方政府發行的債券，利息免聯邦所得稅。,5,69,為什麼這些債券的利率在至少40年內都比美國國債低呢,0.95,ok,否
+yc,殖利率曲線,yield curve,風險、流動性、稅都相同的債券，期限和殖利率的關係圖。,5,71,所繪製的曲線稱為收益曲線(yieldcurve),0.95,ok,否
+shape,殖利率曲線的形狀,yield curve shapes,殖利率曲線的三種基本形狀。,5,71,收益曲線可以分為向上傾斜、水平以及向下傾斜三種型別,0.95,ok,否
+up,向上傾斜,upward-sloping,長期利率高於短期利率。,5,71,當收益曲線向上傾斜時,0.95,ok,否
+flat,水平,flat,長短期利率相等。,5,71,當收益曲線是水平的時，短期利率和長期利率相等,0.95,ok,否
+inv,倒掛,inverted yield curve,長期利率低於短期利率。,5,71,第三種通常被稱為倒掛的收益曲線,0.95,ok,否
+tst,期限結構理論,term structure theories,解釋殖利率曲線的三種理論。,5,72,目前提出了3種理論來解釋理論的期限結構,0.95,ok,否
+pet,純預期理論,pure expectations theory,長期利率等於預期未來短期利率的平均。,5,72,期限結構的純預期理論(pureexpectationstheory）,0.95,ok,否
+mst,市場區隔理論,market segmentation theory,不同期限的市場完全分開，各由供需決定。,5,75,期限結構的市場細分理論（marketsegmentationtheory）,0.95,ok,否
+lpt,流動性溢酬理論,liquidity premium theory,長期利率等於預期短期利率平均加上流動性溢酬。,5,76,期限結構的流動性溢價理論(liquiditypremiumtheory）,0.95,ok,否
+ps,完全替代品,perfect substitutes,投資人不在乎期限，各期限預期報酬必須相等。,5,72,如果不同到期期限的債券是完全替代品,0.95,ok,否
+lp,流動性溢酬,liquidity premium,持有長期債券要多拿的補償，為正且隨期限增加。,5,76,加上該債券受供需影響的流動性溢價,0.95,ok,否
+fr,遠期利率,forward rate,由即期利率反推的未來短期利率。,5,80,被稱為遠期利率(forwardrate),0.95,ok,否
+spot,即期利率,spot rate,今天在市場上觀察到的利率。,5,80,我們將這些觀測到的利率稱為即期利率,0.95,ok,否
+afr,調整後遠期利率,adjusted forward rate,扣掉流動性溢酬後算出的遠期利率。,5,81,很自然地被稱為調整後的遠期利率,0.95,ok,否
