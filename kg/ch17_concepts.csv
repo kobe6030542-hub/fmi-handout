@@ -1,0 +1,45 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+bs,資產負債表,balance sheet,列出銀行的資產和負債，永遠平衡。,17,294,(balancesheet)，該表列出了銀行的資產和負債,0.95,ok,否
+liab,負債（資金來源）,liabilities,銀行取得資金的方式。,17,295,銀行透過發行（出售）債務來獲得資金，因此這也被稱為資金來源,0.95,ok,否
+chk,支票存款,checkable deposits,可以開支票給第三人的帳戶。,17,295,支票存款是一種允許賬戶擁有者向第三方簽發支票的賬戶,0.95,ok,否
+ntd,非交易存款,nontransaction deposits,不能開支票、利息較高；最主要的資金來源。,17,295,非交易存款是銀行資金的主要來源,0.95,ok,否
+sav,儲蓄帳戶,savings accounts,隨時存提。,17,295,儲蓄賬戶一度是最普遍的非交易存款,0.95,ok,否
+time,定期存款,time deposits,有固定期限，提早解約要罰款。,17,295,定期存款具有固定的到期期限,0.95,ok,否
+borr,借款,borrowings,向聯準會、其他銀行、公司等借。,17,295,銀行透過從聯邦儲備系統、聯邦住宅貸款銀行、其他銀行以及公司借款來獲取資金,0.95,ok,否
+disc,貼現貸款,discount loans,向聯準會借的錢。,17,295,貼現貸款(discountloans),0.95,ok,否
+cap,銀行資本,bank capital,資產減負債，是損失的緩衝。,17,296,最後一項是銀行資本，也就是銀行的淨財富,0.95,ok,否
+asset,資產（資金用途）,assets,銀行用資金買進的資產。,17,296,銀行的資產自然,0.95,ok,否
+res,準備金,reserves,存在聯準會的存款加庫存現金。,17,296,準備金(reserves）等於這,0.95,ok,否
+rr,法定準備金,required reserves,依法定準備率必須持有的準備金。,17,296,根據準備金要求(requiredreserves),0.95,ok,否
+er,超額準備金,excess reserves,法定以外的準備金，流動性最高。,17,296,超額準備金(excessreserves),0.95,ok,否
+cip,託收中款項,cash items in process of collection,存入別家銀行的支票，錢還沒收到。,17,296,該支票就被歸人託收中款項,0.95,ok,否
+sec,證券,securities,銀行持有的債務工具。,17,296,銀行持有的證券是一項能夠獲得收人的重要資產,0.95,ok,否
+sr,次級準備,secondary reserves,流動性很高的美國政府證券。,17,296,美國政府證券又被稱為次級準備金(secondaryreserves）,0.95,ok,否
+loan,貸款,loans,主要利潤來源，流動性低、風險高。,17,296,銀行主要依靠發放貸款來獲取利潤,0.95,ok,否
+at,資產轉換,asset transformation,借短貸長。,17,297,這個過程通常被稱為資產轉換,0.95,ok,否
+tacc,T 字帳,T-account,只列出變動的簡化資產負債表。,17,297,T型賬戶(T-account),0.95,ok,否
+mgmt,銀行管理的四個課題,four concerns of bank management,流動性、資產、負債、資本適足。,17,298,銀行經理最關心4個方面的問題,0.95,ok,否
+lm,流動性管理,liquidity management,確保有足夠現金應付存款流出。,17,299,流動性管理(liquiditymanagement),0.95,ok,否
+am,資產管理,asset management,報酬高、風險低、分散、保持流動性。,17,299,資產管理，assetmanagement,0.95,ok,否
+lbm,負債管理,liability management,用低成本取得資金。,17,299,負債管理，,0.95,ok,否
+cam,資本適足管理,capital adequacy management,決定並取得適當的資本。,17,299,capitaladequacymanagement,0.95,ok,否
+out,存款流出,deposit outflows,存款人提款讓銀行失去存款。,17,298,存款流出(depositoutflows),0.95,ok,否
+mcb,貨幣中心銀行,money center banks,主動做負債管理的大銀行。,17,301,moneycenterbanks,0.95,ok,否
+ncd,可轉讓存單,negotiable CDs,可在次級市場轉售的大額存單，1961 年出現。,17,302,轉讓存單（最早出現於1961年）,0.95,ok,否
+roa,資產報酬率,return on assets,稅後淨利 ÷ 資產。,17,303,資產回報率（returnofassets，ROA),0.95,ok,否
+roe,股東權益報酬率,return on equity,稅後淨利 ÷ 股東權益。,17,303,股東權益回報率（returnonequity，ROE),0.95,ok,否
+em,權益乘數,equity multiplier,資產 ÷ 股東權益。,17,303,權益乘數（equitymultiplier，EM）,0.95,ok,否
+insolv,無力清償,insolvency,資產價值低於負債。,17,302,因此已經資不抵債〈破產）了,0.95,ok,否
+crunch,信用緊縮,credit crunch,1990 年代初銀行資本不足而減少放款。,17,304,很可能是出現了信貸危機,0.95,ok,否
+obs,表外業務,off-balance-sheet activities,影響利潤但不在資產負債表上。,17,305,資產負債表外業務(off-balance-sheetactivities),0.95,ok,否
+ls,出售貸款,loan sales,把貸款的現金流賣掉。,17,305,出售貸款,0.95,ok,否
+fee,手續費收入,generation of fee income,提供專業服務收費。,17,305,17·4．2獲得收費收入,0.95,ok,否
+lc,放款承諾,loan commitment,在一定期間、額度內客戶要就借。,17,305,貸款承諾(loancommitment),0.95,ok,否
+trade,交易業務,trading activities,期貨、選擇權、利率交換、外匯交易。,17,305,17．4·3交易業務和風險管理技術,0.95,ok,否
+pa,委託—代理問題,principal–agent problem,交易員拿銀行的錢冒過度的風險。,17,305,託一代理問題特別重要,0.95,ok,否
+var,風險值,value-at-risk,一段時間內某機率下的最大損失。,17,306,所謂的風險價值方法,0.95,ok,否
+stress,壓力測試,stress testing,用模型看危機時的情況。,17,306,另一種方法被稱為“壓力測試,0.95,ok,否
+oi,營業收入,operating income,經營業務的收入，大部分是利息收入。,17,307,營業收入．〈operatingincome）,0.95,ok,否
+oe,營業費用,operating expense,經營業務的費用，大部分是利息費用。,17,308,營業費用（operatingexpense),0.95,ok,否
+llp,貸款損失準備,provisions for loan losses,預先把可能的壞帳列為費用。,17,308,在營業費用中所列的最後一項為貸款損失準備,0.95,ok,否
+nim,淨利差,net interest margin,（利息收入 － 利息費用）÷ 資產。,17,308,淨息差(netinterestmargin，NIM),0.95,ok,否
