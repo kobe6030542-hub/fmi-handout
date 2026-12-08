@@ -1,0 +1,29 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+asset,資產,asset,能保存價值的財產。,4,47,資產(asset)是一種具有價值貯藏功能的財產,0.95,ok,否
+det,資產需求的決定因素,determinants of asset demand,決定要不要買一項資產時考慮的四個因素。,4,47,當個人面對是否購買或者持有一種資產或者是否購買一種資產而不去購買其他資產的時候，都會考慮下面的幾個因素,0.95,ok,否
+w,財富,wealth,個人擁有的全部資源。,4,47,財富(wealth），個人所擁有的所有資源，包括所有的資產,0.95,ok,否
+er,預期報酬率,expected return,所有可能報酬率的機率加權平均。,4,47,一種資產相對於另外可替代資產的預期回報率,0.95,ok,否
+risk,風險,risk,報酬的不確定程度。,4,47,一種資產相對於另外可替代資產的風險,0.95,ok,否
+liq,流動性,liquidity,資產換成現金的難易程度和速度。,4,47,一項資產能夠兌換為現金的難易程度和速度,0.95,ok,否
+sd,標準差,standard deviation,衡量報酬不確定性的指標。,4,48,我們可以用標準差(standarddeviation)來計量風險,0.95,ok,否
+attitude,對風險的態度,attitudes toward risk,投資人依對風險的偏好分成兩類。,4,49,大多數人都屬於風險厭惡型,0.95,ok,否
+averse,風險趨避者,risk-averse,報酬相同時偏好風險較低的資產。,4,49,大多數人都屬於風險厭惡型,0.95,ok,否
+pref,風險愛好者,risk preferrer,喜歡冒險的投資人。,4,49,相反，風險偏好型投資者是風險愛好者,0.95,ok,否
+dc,需求曲線,demand curve,其他條件不變時，價格和需求量的關係。,4,50,獲得一條需求曲線(demandcurve),0.95,ok,否
+sc,供給曲線,supply curve,其他條件不變時，價格和供給量的關係。,4,51,表示供給數量和債券價格的供給曲線(SUPPly,0.95,ok,否
+eq,市場均衡,market equilibrium,需求量等於供給量。,4,52,就實現了市場均衡（marketequilibrium),0.95,ok,否
+ei,均衡利率,equilibrium interest rate,市場均衡時的利率，又稱市場結清利率。,4,52,被稱為均衡或市場出清利率,0.95,ok,否
+es,超額供給,excess supply,價格高於均衡時，供給量大於需求量。,4,52,被稱為超額供給(excessSUPP1y),0.95,ok,否
+ed,超額需求,excess demand,價格低於均衡時，需求量大於供給量。,4,52,這被稱為超額需求(excessdemand),0.95,ok,否
+bs,債券供給,supply of bonds,企業和政府發行債券的數量。,4,53,債券的供給則可以被重新解釋為對可貸資金的需求,0.95,ok,否
+bd,債券需求,demand for bonds,投資人想買債券的數量。,4,53,債券的需求曲線可以被重新表示為可貸資金的供給曲線,0.95,ok,否
+lfd,可貸資金的需求,demand for loanable funds,想借錢的數量。,4,53,債券的供給則可以被重新解釋為對可貸資金的需求,0.95,ok,否
+lfs,可貸資金的供給,supply of loanable funds,想借出錢的數量。,4,53,債券的需求曲線可以被重新表示為可貸資金的供給曲線,0.95,ok,否
+lff,可貸資金架構,loanable funds framework,用可貸資金供需分析利率的方法。,4,53,這一分析也常被稱為可貸資金理論框架,0.95,ok,否
+ama,資產市場法,asset market approach,以資產存量分析資產價格的方法。,4,54,理解金融市場行為的資產市場方法(assetmarketapproach）,0.95,ok,否
+ssf,使債券供給移動的因素,factors that shift bond supply,投資機會的預期獲利、預期通膨、政府活動。,4,56,有一些因素能夠使債券供給曲線位移，其中包括,0.95,ok,否
+prof,投資機會的預期獲利,expected profitability of investment,企業預期能賺錢的投資機會多寡。,4,56,投資機會的預期盈利能力,0.95,ok,否
+epi,預期通膨,expected inflation,大家預期的物價上漲率。,4,56,預期通貨膨脹,0.95,ok,否
+gov,政府活動,government activities,例如政府赤字和發行公債。,4,57,政府活動會以幾種方式影響債哛的供給,0.95,ok,否
+i,利率,interest rate,本章指名目利率。,4,58,當預期通貨膨脹率提高時，利率水平會上升,0.95,ok,否
+exp,景氣擴張,business cycle expansion,經濟成長、所得增加的時期。,4,59,使得在商業週期擴張期，著收人的提高，利率也提高,0.95,ok,否
