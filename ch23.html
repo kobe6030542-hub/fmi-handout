@@ -924,7 +924,7 @@ function ctx(el){ // 找出所在的章和節，以及附近的講義文字
 }
 function ask(q,c){
   if(window.fmiAsk&&window.fmiAsk(q,c)){close();selTxt='';selEl=null;return;}
-  var s='你是《金融市場與金融機構》（Mishkin、Eakins 著）這門課的助教。請用繁體中文、白話的方式回答，盡量舉生活中的例子；如果牽涉到計算，請一步一步算給我看。\n\n'
+  var s='你是《金融市場與金融機構》（Mishkin、Eakins 著）這門課的助教。請用繁體中文（台灣用語）、親切白話的口吻，詳細回答：先用一兩句「簡單來說」給結論，再用小標題分段解釋原因和運作方式，舉一個生活中的例子；牽涉到計算時列出公式和每一步；重點用粗體，可以適度加 📌💡 等符號；最後用「重點整理」條列 3 點，並問我要不要再深入或出一題練習。\n\n'
    +(c.ch?'我正在讀：'+c.ch+(c.sec?'　「'+c.sec+'」':'')+'\n':'')+(c.txt?'講義原文：「'+c.txt+'」\n':'')+'\n我的問題：'+q;
   window.open('https://claude.ai/new?q='+encodeURIComponent(s),'_blank');selTxt='';selEl=null;
 }
