@@ -1,0 +1,67 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+mf,共同基金,mutual fund,集合小投資人的錢買證券。,21,369,共同基金透過向眾多小投資者銷基金份額來聚集資金,0.95,ok,否
+assettr,資產轉換,asset transformation,發行小面額份額，買大量證券。,21,369,資產轉煥過程,0.95,ok,否
+ica,1940 年投資公司法,Investment Company Act of 1940,要求基金揭露收費和投資政策，並向 SEC 註冊。,21,369,1940年頒佈的《投資公司法案》,0.95,ok,否
+ben,共同基金的優點,benefits of mutual funds,吸引投資人的五個主要優點。,21,369,共同基金吸引投資者的5個主要優點是,0.95,ok,否
+liq,流動性中介,liquidity intermediation,隨時、低成本地贖回任意金額。,21,370,流動性中介意味著投資者能夠以低成本迅速將其投資變現,0.95,ok,否
+denom,小額中介,denomination intermediation,讓小投資人買得到大面額證券。,21,370,小額中介允許小投資者購買證券,0.95,ok,否
+div,分散投資,diversification,持有很多種證券降低風險。,21,370,投資多樣化(diversification）是投資於共同基金可以獲得的主要好處之一,0.95,ok,否
+cost,成本優勢,cost advantages,分享機構投資人較低的交易成本。,21,370,共同基金的投資者可以獲得明顯的低成本優勢,0.95,ok,否
+prof,專業管理,managerial expertise,請專業經理人選股。,21,370,獲得專業化的管理是推動共同基金增長的一個重要因素,0.95,ok,否
+emh,效率市場理論,efficient market theory,經理人很難持續打敗市場。,21,370,根據我們討論過的市場有效性理論,0.95,ok,否
+dc,確定提撥制退休金計畫,defined contribution pension plans,員工自己決定怎麼投資退休金。,21,370,固定供款養老金計劃數量的增長也是推動共同基金增長的一個重要因素,0.95,ok,否
+k401,401(k) 計畫,401(k) plan,雇主提供的確定提撥制計畫。,21,371,特別是401(k),0.95,ok,否
+ira,個人退休帳戶,individual retirement account,退休資金流進共同基金的另一個管道。,21,371,計劃以及個人退休賬戶(1RAs),0.95,ok,否
+family,傘型基金,fund family,同一管理下的一群基金，可以方便轉換。,21,372,它們被稱為傘形基金,0.95,ok,否
+closed,封閉式基金,closed-end fund,份額固定、不能贖回，在市場上交易。,21,372,第一種組織形式是封閉式基金,0.95,ok,否
+open,開放式基金,open-end fund,隨時可以申購和贖回。,21,373,如今，封閉式基金已經被開放式基金(open-endfund)大規模取代,0.95,ok,否
+nav,淨資產價值,net asset value (NAV),（資產 － 負債）÷ 流通在外份額。,21,373,這就是淨資產價值(netassetvalue，NAV),0.95,ok,否
+shareholder,基金股東,fund shareholders,基金投資人就是股東，選出董事會。,21,373,基金投資者是份額持有,0.95,ok,否
+board,董事會,board of directors,監督基金，任命投資顧問和主承銷商。,21,373,董事會監督基金活動並制定政策,0.95,ok,否
+adviser,投資顧問,investment adviser,實際挑選證券、決定買賣。,21,373,投資顧問根據基金制定的目標和政策來管理基金,0.95,ok,否
+underwriter,主承銷商,principal underwriter,負責銷售基金份額。,21,373,主承銷商負責銷售基金份額,0.95,ok,否
+equity,股票基金,equity funds,投資股票的基金，原書時最大的一類。,21,374,股票基金（也稱為股權基金）,0.95,ok,否
+capapp,資本增值型基金,capital appreciation funds,追求股價快速上漲，風險較高。,21,375,資本增值型基金追求資本的快速增值,0.95,ok,否
+totret,總報酬型基金,total return funds,同時追求股利和股價上漲。,21,375,完全收益型基金試圖尋求當期收益與資本收益,0.95,ok,否
+world,全球型股票基金,world equity funds,投資外國公司的股票。,21,375,世界型股票基金主要投資於外國公司的股票,0.95,ok,否
+bondf,債券基金,bond funds,投資債券的基金。,21,375,債券基金持有的資產總額只相當於股票基,0.95,ok,否
+strat,策略收益型債券基金,strategic income bond funds,投資美國企業債券，追求高的當期收益。,21,375,戰略型收人債券基,0.95,ok,否
+govb,政府債券基金,government bond funds,幾乎沒有違約風險，收益率較低。,21,375,政府債券基金是第二大類最受歡迎的基金,0.95,ok,否
+hybrid,混合基金,hybrid funds,同時投資股票和債券。,21,375,混合基金是一種把股票和債券的投資組合在一起的基金,0.95,ok,否
+mmf,貨幣市場基金,money market funds,只投資貨幣市場證券的開放式基金。,21,376,所有的貨幣市場基金都是隻投資於貨幣市場證券的開放式基金,0.95,ok,否
+regq,Q 條例,Regulation Q,限制銀行存款利率的上限。,21,376,Q條例限制銀行不能為儲蓄賬戶支付超過,0.95,ok,否
+cp,商業票據,commercial paper,原書時貨幣市場基金持有最多的資產。,21,377,商業票據在這些基金中所佔份額最大,0.95,ok,否
+index,指數基金,index funds,持有某個指數的所有證券，費用低。,21,377,一個指數基金包含了一個指數下的所有股票,0.95,ok,否
+active,主動管理基金,actively managed funds,由經理人選股，費用較高。,21,377,管理的主動型基金,0.95,ok,否
+load,收費基金,load funds,透過經紀人銷售、要付銷售佣金的基金。,21,378,所以這些基金又被稱為收傭基金,0.95,ok,否
+front,前端收費基金,front-end load funds,申購時收佣金，大多 4%–5%。,21,378,被稱為前端收傭基金,0.95,ok,否
+deferred,遞延收費基金,deferred load funds,贖回時收，比率逐年降低。,21,378,遞延收傭基金（deferredload),0.95,ok,否
+noload,免收費基金,no-load funds,不收銷售佣金，可直接向基金公司購買。,21,378,這些基金被稱為免傭基金,0.95,ok,否
+fees,基金的各種費用,mutual fund fees,不管有沒有銷售費都會收的費用。,21,378,共同基金通常收取的費,0.95,ok,否
+cdsc,或有遞延銷售費用,contingent deferred sales charge,贖回時收，只在投資前幾年收。,21,378,或有遞延銷售費用是贖回基金份額時收取的費用,0.95,ok,否
+redfee,贖回費,redemption fee,贖回時的後端費用。,21,378,贖回費是贖回基金時的一種後端費用,0.95,ok,否
+exchfee,轉換費,exchange fee,在同一家公司的基金之間轉換時收。,21,378,交易費用是在同一個基金公司中從一種基金向另一種基金轉移資金時收取的費用,0.95,ok,否
+acctfee,帳戶維護費,account maintenance fee,對低餘額帳戶收取。,21,378,賬戶維持費用是由一些基金收取的用於維持低餘額賬戶運轉的費用,0.95,ok,否
+b1,12b-1 費用,12b-1 fee,從基金資產支付的行銷費用，每年最多 1%。,21,378,12b、1費用每年不能超過平均淨資產的1％,0.95,ok,否
+sec,證券交易委員會,Securities and Exchange Commission (SEC),監理共同基金，要求揭露費用。,21,378,美國證券交易委員會對共同基金做出的規定,0.95,ok,否
+prosp,公開說明書,prospectus,說明基金目標、費用、策略和風險。,21,379,共同基金的招股計劃書說明基金的目標,0.95,ok,否
+indep,獨立董事,independent directors,法律強制基金設立的獨立董事。,21,379,共同基金是唯一被法律強制規定設立獨立董事的公司,0.95,ok,否
+hedge,對沖基金,hedge fund,最低投資額高、收費高、常用槓桿的特殊基金。,21,379,對沖基金(hedgefund)是一種特殊型別的共同基金,0.95,ok,否
+mneutral,市場中立,market neutral,不受整體市場漲跌影響，但不是沒有風險。,21,379,儘管對沖基金常常試圖保持市場中性,0.95,ok,否
+ltcm,長期資本管理公司,Long-Term Capital Management (LTCM),1998 年崩潰、由紐約聯準銀行召集救援的對沖基金。,21,380,長期資本管理公司是一家對沖基金公司,0.95,ok,否
+leverage,槓桿,leverage,用借來的錢擴大部位，放大獲利也放大虧損。,21,380,長期資本管理公司宣揚其槓桿比率為20：1,0.95,ok,否
+rescue,LTCM 的私人救援,LTCM private rescue,紐約聯準銀行召集銀行出資超過 36 億美元。,21,380,需要紅約聯邦儲備銀行組織的私人拯敕計劃,0.95,ok,否
+sysrisk,系統性風險,systemic risk,突然清算可能危及整個金融體系。,21,380,成難以接受的系統性風險,0.95,ok,否
+mh,道德風險,moral hazard,預期會被救，就更敢冒險。,21,380,美聯儲的干預增加了道德風險,0.95,ok,否
+pa,委託人—代理人問題,principal-agent problem,代理人的利益和委託人不一致。,21,381,由於委託一代理關係,0.95,ok,否
+coi,利益衝突,conflicts of interest,資訊不對稱加上利益不一致。,21,381,當存在不對稱資訊以及委託人和代理人的利益關係沒有緊密地聯絡在一起時，利益衝突就會產,0.95,ok,否
+freeride,搭便車問題,free-rider problem,股東太多，沒有人去監督。,21,381,會產生搭便車問題,0.95,ok,否
+abuse,共同基金的濫權,mutual fund abuses,集中在延遲交易和擇時交易。,21,381,大多數的濫用職權集中在兩類活,0.95,ok,否
+late,延遲交易,late trading,4 點以後下單卻用 4 點的 NAV 成交，違法。,21,382,延遲交易是指允許下午4點以後的交易按照4點的交易價格進行交易的做法,0.95,ok,否
+timing,擇時交易,market timing,利用時區差異和過時價格套利，不道德。,21,382,市場時機選擇涉及利用不同時區帶來的套利機會,0.95,ok,否
+dilution,稀釋,dilution,特權交易的獲利來自其他股東。,21,382,那麼你的淨資產值就被稀釋了,0.95,ok,否
+reforms,監理改革,regulatory reforms,SEC 和國會考慮的改革。,21,382,斯皮特抓住了證券交易委員會沒,0.95,ok,否
+rindep,更多獨立董事,more independent directors,提高獨立董事比例，嚴格定義獨立。,21,382,更多獨立董事。一個被考慮的提議,0.95,ok,否
+r4pm,嚴格執行 4 點規則,fixing the 4 p.m. rule,4 點後的交易用下一日 NAV。,21,383,下午4點計算淨資產值的規則固定化,0.95,ok,否
+rfee,強制贖回費,mandatory redemption fees,短期贖回一律收費。,21,383,增加和提高贖回費用,0.95,ok,否
+rtrans,提高透明度,increased transparency,揭露董事關係、報酬和費用。,21,383,增加透明度,0.95,ok,否
