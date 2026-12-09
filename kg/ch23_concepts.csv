@@ -1,0 +1,81 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+ib,投資銀行,investment bank,在初級市場協助發行新證券，不吸收存款也不放款。,23,407,投資銀行(investmentbanks）除了承銷股票和債,0.95,ok,否
+pm,初級市場,primary market,新證券第一次賣給買方的市場。,23,407,在初級市場〈primarymarket）中,0.95,ok,否
+sm,次級市場,secondary market,已發行證券轉手買賣的市場。,23,407,二級市場(secondarymarket）上,0.95,ok,否
+fee,服務費,fees,投資銀行主要收服務費，不是交易佣金。,23,407,它通常依靠向客戶收取服務費而不是對股,0.95,ok,否
+gs,格拉斯—斯蒂格爾法,Glass-Steagall Act,1933 年把商業銀行和投資銀行分開。,23,408,斯一斯蒂格爾法案》(Glass-SteagallAct)的透過,0.95,ok,否
+coi,利益衝突,conflicts of interest,銀行可能用存款人的錢救自己賣不掉的證券。,23,408,還有一些人擔憂商業銀行內的利益衝,0.95,ok,否
+methods,發行方式,ways to issue securities,承銷、代銷或私募。,23,411,承銷證券的一種替代選擇就是根據代銷協議向外提供證券,0.95,ok,否
+uw,承銷,underwriting,用約定價格買下全部證券再轉賣。,23,408,證券公司以預先定好的價格購買發行的所有股票或債券,0.95,ok,否
+best,代銷,best-efforts agreement,盡力去賣，不保證價格。,23,411,在代銷協議中投資銀行以佣金代,0.95,ok,否
+priv,私募,private placement,只賣給少數大型投資人，不必登記。,23,411,採取私募方式，證券只銷售給數量有限的投資者,0.95,ok,否
+advice,提供建議,giving advice,建議發什麼、什麼時候發、什麼價格。,23,408,可以為打算銷售證券的公司提供建議,0.95,ok,否
+seasoned,增資發行,seasoned issue,已經有證券在市場交易的公司再發行。,23,409,這被稱為增發,0.95,ok,否
+ipo,首次公開發行,initial public offering (IPO),公司第一次向大眾發行股票，定價最難。,23,409,則被稱為首次公開發行(initialpublicoffering，,0.95,ok,否
+sec,證券交易委員會,Securities and Exchange Commission (SEC),審查登記表，監理證券市場。,23,409,"Exchangecommission,SEC)",0.95,ok,否
+reg,登記表,registration statement,揭露公司財務、經營、風險和資金用途。,23,409,申請上市登記表(registrationstatement),0.95,ok,否
+prosp,公開說明書,prospectus,登記表印給投資人看的部分。,23,409,這種廣泛發行的檔案稱為招股說明,0.95,ok,否
+asym,資訊不對稱,asymmetric information,投資人不如公司內部人了解證券。,23,410,投資銀行向大眾證實了這次股票發售的資質,0.95,ok,否
+synd,承銷團,syndicate,幾家投資銀行分攤承銷的風險。,23,410,組建辛迪加（syndicate）是投資銀行降低風險的,0.95,ok,否
+tomb,墓碑廣告,tombstone,列出承銷團成員的發行廣告。,23,410,因此這些廣告被稱為墓碑廣告(tombstones),0.95,ok,否
+results,發行的結果,subscription outcomes,全額認購、認購不足、超額認購。,23,410,進行聯絡的目的是為了實現發行規模的全額,0.95,ok,否
+full,全額認購,fully subscribed,發行日前剛好全部有人訂。,23,410,認購(fullysubscribe),0.95,ok,否
+under,認購不足,undersubscribed,發行日前賣不完。,23,410,行也可能是不足額訂購(undersubscribed),0.95,ok,否
+over,超額認購,oversubscribed,想買的超過要賣的，代表價格太低。,23,410,證券發行還可能是超額認購(oversubscribed),0.95,ok,否
+eqsale,股權出售,equity sales,協助出售整家公司或部門。,23,412,投資銀行提供的另一項服務是幫助出售企業或企業部門,0.95,ok,否
+cm,保密備忘錄,confidential memorandum,列出買方出價需要的財務資訊。,23,412,解備忘錄(confidentialmemorandum）,0.95,ok,否
+loi,意向書,letter of intent,買方表示有意購買並列出初步條件。,23,412,意向書(letterofintent),0.95,ok,否
+dd,實地查核,due diligence,買方查證資訊是否屬實。,23,412,盡職調查(duediligence)階段就開始了,0.95,ok,否
+da,最終協議,definitive agreement,有法律效力的買賣合約。,23,413,盡職調查的結果形成最終協議,0.95,ok,否
+ma,併購市場,mergers and acquisitions market,合併和收購的市場。,23,413,併購市場(mergersandacquisitionsmarke0,0.95,ok,否
+merger,合併,merger,兩家公司同意組成一家新公司。,23,413,合併發生於兩家公司聯合起來組建一家新的公司時,0.95,ok,否
+acq,收購,acquisition,一家公司買下另一家公司的股票。,23,413,在收購中，一家公司,0.95,ok,否
+hostile,敵意收購,hostile takeover,被收購的公司反對的收購。,23,413,受到抵制的收購,0.95,ok,否
+tender,公開收購,tender offer,向股東收購股票。,23,413,在一個被稱為要約收購的過程中,0.95,ok,否
+junk,垃圾債券,junk bonds,高風險高報酬，讓小公司也能收購大公司。,23,413,米爾肯因建立了垃圾債券市場而聞名,0.95,ok,否
+drexel,德崇證券倒閉,Drexel Burnham Lambert failure,1990 年因垃圾債券違約增加而破產。,23,413,德崇公司只能,0.95,ok,否
+broker,經紀商,broker,純粹的中間人，賺佣金。,23,413,經紀人是純粹的中間人,0.95,ok,否
+dealer,經銷商,dealer,持有存貨，賺買賣價差。,23,413,經銷商透過以一定的價格購買或銷售證券將買賣雙方聯絡起來,0.95,ok,否
+bidask,買賣價差,bid-ask spread,賣價比買價高的部分。,23,413,他們從買價和賣價的價差中獲得收,0.95,ok,否
+orders,下單方式,types of orders,市價單、限價單、停損單、放空。,23,414,你可以使用3種基本的交易方式,0.95,ok,否
+mkt,市價單,market order,用現在的市價立刻成交。,23,414,當發出一個市價指令(marketorder）時,0.95,ok,否
+lim,限價單,limit order,指定可以接受的價格。,23,414,市價指令的替代選擇是限價指令(limitorder),0.95,ok,否
+stop,停損單,stop-loss order,跌到某價格就賣出已持有的股票。,23,414,止損指令〈stoplossorder）與限價指令很相似,0.95,ok,否
+short,放空,short sale,借股票先賣，之後買回來還。,23,414,賣空(shortsell)要求投資者從經紀公司借人股票,0.95,ok,否
+spec,專業會員,specialist,在交易所負責撮合某幾檔股票。,23,414,令將會上報給在交易所內的股票專家,0.95,ok,否
+sipc,證券投資人保護公司,Securities Investor Protection Corporation (SIPC),保障放在經紀商的證券不會不見。,23,414,證券投資者保護公司(SIPC)將會為這些證券,0.95,ok,否
+margin,融資,margin credit,經紀商借錢給投資人買證券。,23,414,經紀人也提供保險金貸款(margincredit),0.95,ok,否
+cma,現金管理帳戶,cash management account,1977 年美林推出，直接和銀行競爭。,23,415,美林創立了現金管理賬戶,0.95,ok,否
+brtype,經紀商的種類,types of brokers,全方位服務和折扣經紀商。,23,415,因此產生了兩種不同的經紀公司,0.95,ok,否
+fullb,全方位服務經紀商,full-service broker,提供研究和建議，佣金高。,23,415,仝面服務經紀人為客戶提供研究和投資建議,0.95,ok,否
+disc,折扣經紀商,discount broker,只下單，佣金低。,23,415,貼現經紀人只是簡單地執行客戶所要求的交易,0.95,ok,否
+fixed,廢除固定佣金,end of fixed commissions,1975 年證券法修正案。,23,415,該修正案廢除了固定佣金制度,0.95,ok,否
+mm,造市者,market maker,隨時準備買進或賣出的經銷商。,23,416,稱為造市商（marketmakers),0.95,ok,否
+liq,流動性,liquidity,需要時能很快賣掉。,23,416,投資者還希望瞭解該投資是具有流動性的,0.95,ok,否
+insider,內線消息,insider information,只有經營階層知道的未公開資訊。,23,417,內幕資訊指的是隻為公司管理,0.95,ok,否
+lemons,檸檬問題,lemons problem,好證券退出、市場崩潰。,23,417,檸檬市場問題同樣也適用於證券市場,0.95,ok,否
+sa,1933 年和 1934 年證券法,Securities Acts of 1933 and 1934,成立證管會、要求揭露、禁止操縱。,23,417,四33年和1934年法案的主要條款如下,0.95,ok,否
+pool,聯合炒作,pools,一群人散布謠言操縱股價。,23,417,聯合投資組織的形成是為了操縱,0.95,ok,否
+iaa,投資顧問法,Investment Advisers Act of 1940,投資顧問要向證管會登記。,23,417,1940年的《投資顧問法,0.95,ok,否
+level,公平的競爭環境,level playing field,銀行要求和證券公司公平競爭。,23,418,商業銀行在國會山大聲疾呼,0.95,ok,否
+vc,創業投資公司,venture capital firm,提供資金給還不能公開發行的新公司。,23,418,風險投資公司會為創業企業提供所需的資金,0.95,ok,否
+vcap,創業資本,venture capital,提供給新創企業的資金。,23,418,風險資本通常被定義為提供給創業企業的資金,0.95,ok,否
+vcmeth,創投降低資訊不對稱的方法,how venture capital reduces asymmetric information,股權、董事會、分階段、分散。,23,419,風險投資公司可以減少資訊隔閡問題,0.95,ok,否
+equity,持有股權,equity stake,不是放款，眼光長期。,23,419,險投資公司在投資企業中擁有的是股權利益,0.95,ok,否
+board,進入董事會,board seats,積極協助並監督經營。,23,419,件是風險投資公司的合夥人會在所投資的公司的董事會中任職,0.95,ok,否
+stage,分階段給錢,staged financing,達到目標才給下一筆。,23,419,分階段向其提供資金,0.95,ok,否
+divers,分散投資,diversification,投資很多家新創公司。,23,419,透過投資於很多新成立的公司可以使風險分散,0.95,ok,否
+ard,美國研究發展公司,American Research & Development (ARD),第一家真正的創投，投資迪吉多。,23,419,第一家真正的風險投資公司是美國研究與發展公司,0.95,ok,否
+prudent,謹慎人原則,prudent man rule,1979 年允許退休基金投資高風險資產。,23,420,審慎人原則(prudentmanrule),0.95,ok,否
+lp,有限合夥,limited partnership,現在大多數創投的組織形式。,23,420,風險投資公司開始以有限合夥的形式組織起來,0.95,ok,否
+cef,封閉型基金,closed-end fund,早期創投的組織形式。,23,420,絕大多數早期的風險投資公司都是以封閉式基金形式組織起來的,0.95,ok,否
+life,創投交易的生命週期,life cycle of the venture investment,募資、投資、退出。,23,420,大部分風險投資交易遵循相似的生命週期,0.95,ok,否
+raise,募資,fund raising,向退休基金、大公司和有錢人募資。,23,420,一家風險投資公司開始時會懇求投資者向公司投人資金,0.95,ok,否
+invest,投資階段,investing,種子、早期、晚期。,23,420,風險投資基金就進人了投資階段,0.95,ok,否
+seed,種子投資,seed investing,公司還沒有產品就投資。,23,420,子投資(seedinvesting),0.95,ok,否
+early,早期投資,early-stage investing,比種子投資晚一點。,23,420,比種子投資晚一點的投資稱為初期投資,0.95,ok,否
+later,晚期投資,later-stage investing,幫公司擴大規模準備上市。,23,421,有些基金集中於晚期投資,0.95,ok,否
+exit,退出,exiting,7–10 年內退出並分配利潤。,23,421,風險投資的目的是幫助培育一家公司,0.95,ok,否
+exitipo,首次公開發行退出,exit through IPO,最常見也最吸引人。,23,421,最有吸引力和最常見的方式是透過首次公開發行退出,0.95,ok,否
+exitma,被併購退出,exit through merger or acquisition,收購公司付現金或股票。,23,421,風險投資成功退出的另兩種常見的型別分別為公司合併或收購,0.95,ok,否
+webvan,Webvan 破產,Webvan failure,錢太多、監督不足的例子。,23,421,慮webvan公司的案例,0.95,ok,否
