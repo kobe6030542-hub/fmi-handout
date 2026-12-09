@@ -1,0 +1,62 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+ins,保險,insurance,替客戶承擔風險並收取保費。,22,386,保險公司所進行的業務是因為替其客戶承擔風險而收取一定的費用,0.95,ok,否
+prem,保費,premium,替客戶承擔風險所收的費用。,22,386,即稱為保費,0.95,ok,否
+ra,風險趨避,risk aversion,寧可付確定的錢，也不願承擔大損失的風險。,22,386,是風險厭惡者,0.95,ok,否
+ce,確定等值,certainty equivalent,為了消除風險願意付的確定金額。,22,386,確定性等值(certaintyequivalent),0.95,ok,否
+princ,保險的基本原則,fundamentals of insurance,保險利益、資訊正確、不能獲利、風險可分散等。,22,387,所有的保險都要遵循幾個基本原則,0.95,ok,否
+asym,資訊不對稱,asymmetric information,投保人比保險公司更了解自己的風險。,22,387,們在第2章介紹過的資訊不對稱問題而遭受嚴重的損失,0.95,ok,否
+as,逆向選擇,adverse selection,最可能出險的人最想投保。,22,387,最有可能遭受損失的人正是那些最有可能投保的人,0.95,ok,否
+mh,道德風險,moral hazard,有了保險就不再小心預防損失。,22,388,道德風險的發生主要是因為可,0.95,ok,否
+agent,保險代理人,insurance agent,靠佣金銷售保險，不太在乎保單風險。,22,388,代理商和保險公司之間的關,0.95,ok,否
+indag,獨立代理人,independent agent,可以賣很多家公司的保險。,22,388,獨立代理商可以為不同的公司銷售保險產品,0.95,ok,否
+excag,專屬代理人,exclusive agent,只賣一家公司的保險。,22,388,而專業代理商只為一家保險公司銷售產品,0.95,ok,否
+uw,核保人員,underwriters,審查代理人賣出的保單，可以拒保。,22,388,司僱傭了一些保險商(underwriters）,0.95,ok,否
+org,保險公司的組織形式,organization of insurers,股份公司或相互公司。,22,389,保險公司的組織可以分為股,0.95,ok,否
+stock,股份保險公司,stock company,由股東擁有，目的是賺錢。,22,389,股份保險公司（stockcompany)由股東所有,0.95,ok,否
+mutual,相互保險公司,mutual insurance company,由保單持有人擁有，以最低成本提供保險。,22,389,相互保險公司（mutualinsurancecompany）則是由保單持有者所有,0.95,ok,否
+lloyds,倫敦勞依茲,Lloyd's of London,會員負無限責任的保險市場。,22,389,勞埃德協會由愛德華零勞埃德創立於1688年,0.95,ok,否
+types,保險的種類,types of insurance,人壽保險、財產和意外保險。,22,390,最常見的保險種類是人壽保險、財產和意外傷害保險,0.95,ok,否
+life,人壽保險,life insurance,處理死得太早或活得太久的風險。,22,390,人壽保險公司的幾大產品是壽險、傷殘險、年金和健康險,0.95,ok,否
+pc,產物（財產和意外）保險,property and casualty insurance,保護財產免於意外和災害，期限短、沒有儲蓄成分。,22,390,財產和意外保險保護財產,0.95,ok,否
+lln,大數法則,law of large numbers,投保的人很多時，損失可以準確預測。,22,391,大數定律(lawoflargenumbers）表明,0.95,ok,否
+term,定期壽險,term life insurance,有效期間內死亡才理賠，沒有儲蓄成分。,22,391,最簡單的人壽保險形式是定期人壽保險,0.95,ok,否
+whole,終身壽險,whole life insurance,累積現金價值，一輩子都有保障。,22,391,如果保單持有者死亡，終身人壽保險保單將會向其支付死亡金,0.95,ok,否
+cv,現金價值,cash value,終身壽險多繳的保費累積而成，可以借款。,22,391,作為現金價值被積累起來,0.95,ok,否
+univ,萬能壽險,universal life insurance,定期壽險加儲蓄，利息延後課稅。,22,392,萬能人壽保險由兩個部分組成,0.95,ok,否
+annuity,年金,annuity,在有生之年持續付款，防範活得太久。,22,392,那麼年金則可以看做是防範生存的,0.95,ok,否
+health,健康保險,health insurance,多由雇主團體提供以避開逆向選擇。,22,393,個人健康保險很容易受到逆向選擇問題的影響,0.95,ok,否
+prop,財產保險,property insurance,保護和財產有關的損失。,22,394,財產保,0.95,ok,否
+cas,責任（意外）保險,casualty (liability) insurance,保護傷害別人時要負的責任。,22,394,"意外傷害保險(casualtyinsurance,或責任保險",0.95,ok,否
+named,列名危險保單,named-peril policy,只保保單上列出的危險。,22,394,指定危險保單僅為保單中指明的危險提供保單,0.95,ok,否
+openp,概括危險保單,open-peril policy,除了排除的危險之外都保。,22,394,而開放式危險保單則為保單排除的危險,0.95,ok,否
+reins,再保險,reinsurance,把一部分風險轉給另一家公司。,22,394,保險公司降低其面臨的風險的一個方法是獲得再保險,0.95,ok,否
+tria,恐怖主義風險保險法,Terrorism Risk Insurance Act of 2002,政府分擔恐怖攻擊的大部分損失。,22,395,2002年《恐怖主義風險保,0.95,ok,否
+mf,麥卡倫—佛格森法,McCarran-Ferguson Act,保險業不受聯邦機構監理。,22,395,1945年的《麥克倫一福克森法案》,0.95,ok,否
+statereg,州政府監理,state insurance regulation,保險監理主要由各州負責。,22,395,大多數保險監管操作是在州內進行的,0.95,ok,否
+mmc,威達信醜聞,Marsh & McLennan scandal,圍標和或有佣金的利益衝突。,22,395,罪名是在其保險經紀業務中涉及欺詐行為,0.95,ok,否
+mgmt,保險管理的方法,insurance management practices,減少逆向選擇和道德風險的八種方法。,22,396,最小化逆向選擇和道德風險以降低償付是保險公司一,0.95,ok,否
+screen,篩選,screening,蒐集資訊、評定風險等級。,22,396,為了減少逆向選擇·保險公司力圖甄別保險風險,0.95,ok,否
+rbp,依風險訂保費,risk-based premiums,風險越高保費越貴。,22,396,根據投保人給保險公司帶來的風險收取保費是保險管理的一個具有悠久歷史的原則,0.95,ok,否
+restr,限制條款,restrictive provisions,禁止讓理賠更可能發生的行為。,22,396,保單中的限制性條款是降低道德風險的另一種保險管理工具,0.95,ok,否
+fraud,防止詐欺,prevention of fraud,調查理賠，只付正當的理賠。,22,397,則就是堅持調查以防止欺詐,0.95,ok,否
+cancel,取消保單,cancellation of insurance,用取消保單威脅阻止冒險。,22,397,取消保單是另一種保險管理工具,0.95,ok,否
+deduct,自付額,deductible,理賠前投保人要自己負擔的金額。,22,397,免賠額是一筆固定總額,0.95,ok,否
+coins,共保,coinsurance,投保人和保險公司各負擔一定比例的損失。,22,397,投保人與保險公司按照協議安排各自分擔損失的一定比例被稱為共保(coinsurance),0.95,ok,否
+limit,保額限制,limits on amount of insurance,保額不能太高。,22,397,保險管理的另一個重要原則是應該對保額設定一定的限制,0.95,ok,否
+pension,退休金計畫,pension plan,工作期間累積資產，退休後領取。,22,397,養老金計劃(pensionplan）是指一個人在工作期間積累資產,0.95,ok,否
+db,確定給付制,defined-benefit plan,事先承諾退休金，雇主承擔投資風險。,22,398,在固定收益養老金計劃(defined-benefitplan)下,0.95,ok,否
+dc,確定提撥制,defined-contribution plan,只規定存多少，員工承擔投資風險。,22,398,固定供款養老金計劃(defined-contributionplans)僅規定了將要存,0.95,ok,否
+under,提撥不足,underfunded,提撥的錢不夠支付承諾的退休金。,22,398,那麼該基金就是不足額基金,0.95,ok,否
+enron,安隆倒閉,Enron collapse,員工把退休金放在自家股票的教訓。,22,399,安然公司倒閉的事件引起公眾對該問題的強烈關注,0.95,ok,否
+private,私人退休金計畫,private pension plan,由雇主、團體或個人發起。,22,399,由僱主、集團或個人發起的私人養老金計劃(privatepension-plan)增長迅速,0.95,ok,否
+public,公共退休金計畫,public pension plan,由政府發起。,22,400,共養老金計劃(publicpensionplan)是由政府發起的,0.95,ok,否
+ss,社會保障,Social Security,最大的公共退休金計畫，現收現付。,22,400,最大的公共養老金計劃是聯邦老年和傷殘保險計劃,0.95,ok,否
+payg,現收現付,pay-as-you-go,現在工人繳的錢付給現在的退休人員。,22,400,這是一個“現收現付,0.95,ok,否
+boom,嬰兒潮世代退休,baby boom retirement,退休人數大增，繳稅工人相對變少。,22,400,社會保障遇到的問題是四46～1964年美國生育高峰時期出生的7700萬人將在2011年達到正常的,0.95,ok,否
+erisa,員工退休所得安全法,Employee Retirement Income Security Act (ERISA),1974 年最全面的退休金法律。,22,402,是對養老金影響最重要也是最全面的立法,0.95,ok,否
+vest,既得權,vesting,要工作多久才確定享有雇主提撥的部分。,22,402,保留退休金權利指的是一位僱員必,0.95,ok,否
+pbgc,退休金給付保證公司,Pension Benefit Guarantee Corporation (PBGC),在一定額度內保證確定給付制的退休金。,22,403,構執行的職能類似於聯邦存款保險公司,0.95,ok,否
+fdic,聯邦存款保險公司,FDIC,PBGC 的功能和它類似。,22,403,構執行的職能類似於聯邦存款保險公司,0.95,ok,否
+forb,監理寬容,regulatory forbearance,用較高利率讓退休金負債看起來較小。,22,404,來對儲蓄與貸款銀行危機進行拯救,0.95,ok,否
+ira,個人退休帳戶,individual retirement account (IRA),延後課稅的個人退休儲蓄帳戶。,22,404,個人退休賬戶允許那些沒有被其他養老金計劃覆蓋的人,0.95,ok,否
+keogh,基奧計畫,Keogh plan,給自雇者的退休儲蓄方案。,22,404,基奧計劃(Keoghplan）是可供自我僱傭者選擇的一種退休儲蓄方案,0.95,ok,否
