@@ -1,0 +1,54 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+types,銀行監理的類型,types of banking regulation,原書列出的七種（加分業共八種）監理類型。,20,355,本型別：政府保障體系、對銀行持有資本的限制條款、資本,0.95,ok,否
+asym,資訊不對稱,asymmetric information,金融合約雙方掌握的資訊不一樣。,20,355,資訊不對稱，也就是在金融合約中不同的參與者不能擁有相,0.95,ok,否
+as,逆向選擇,adverse selection,最可能出事的人最想利用保險。,20,355,逆向選擇和道德風險問題的,0.95,ok,否
+panic,銀行恐慌,bank panic,很多銀行同時被擠兌、倒閉。,20,355,因此會造成銀行恐慌,0.95,ok,否
+fcfs,先到先付,"first-come, first-served",排在後面的存款人可能拿不到錢。,20,355,先到者先接受服務,0.95,ok,否
+contag,傳染效應,contagion effect,一家銀行倒閉加速其他銀行倒閉。,20,355,一家銀行的倒閉會加速其他銀行,0.95,ok,否
+sn,政府安全網,government safety net,存款保險、最後貸款者等政府保障。,20,355,政府保障體系：存款保險和聯邦存款保險公司,0.95,ok,否
+di,存款保險,deposit insurance,保額內的存款一定拿得回來。,20,356,政府保障措施的一種形式是提供存款保險,0.95,ok,否
+lolr,最後貸款者,lender of last resort,中央銀行放款給有問題的銀行。,20,356,所以中央銀行常常充當,0.95,ok,否
+fdicm,FDIC 處理倒閉銀行的方法,FDIC resolution methods,兩種主要方法。,20,356,聯邦存款保險公司主要使用兩種方法處理一家倒閉的銀行,0.95,ok,否
+payoff,償付法,payoff method,讓銀行倒閉，只賠保額內的存款。,20,356,第一種方法被稱為償付法,0.95,ok,否
+pa,購買和承接法,purchase and assumption method,找銀行承接全部存款。,20,356,第二種方法被稱為購買和接管法,0.95,ok,否
+mh,道德風險,moral hazard,有保險就更敢冒險。,20,356,政府保障措施最嚴重的弊端來自於道德風險,0.95,ok,否
+tbtf,太大不能倒,too big to fail,大銀行倒閉時存款人和債權人都不受損。,20,357,聯邦存款保險公司對11家最大的銀行採取了,0.95,ok,否
+cont,大陸伊利諾銀行,Continental Illinois,1984 年連債券持有人都被保障。,20,357,美國大銀行之一大陸伊利諾伊銀行資不抵債時的情形,0.95,ok,否
+consol,金融整合,financial consolidation,更大、更複雜的金融機構。,20,357,金融合並以很快的速度發展,0.95,ok,否
+sys,系統性風險,systemic risk,大銀行倒閉危及整個金融體系。,20,357,因為大銀行的倒閉會導致金融系統面臨系統性風險,0.95,ok,否
+ar,限制持有資產,restrictions on asset holdings,例如不准持有普通股、要求分散。,20,357,限制銀行持有風險資產如普通股的規定是防止銀行運營風險過大的直接手段,0.95,ok,否
+cap,資本要求,bank capital requirements,要求銀行持有足夠的股權資本。,20,358,對銀行資本金的要求有3種形式,0.95,ok,否
+lev,槓桿比率,leverage ratio,資本 ÷ 總資產。,20,358,所謂的槓桿比率(leverageratio),0.95,ok,否
+basel,巴塞爾協定,Basel Accord,資本至少是風險加權資產的 8%。,20,358,《巴塞爾協議》(BaselAccord),0.95,ok,否
+obs,表外業務,off-balance-sheet activities,不在資產負債表上卻有風險的業務。,20,358,表外業務(off-balance-sheetactivities）,0.95,ok,否
+arb,監理套利,regulatory arbitrage,同類資產中留下風險較高的。,20,358,監督套利(regulatoryarbitrage),0.95,ok,否
+basel2,巴塞爾協定 II,Basel 2,為改善巴塞爾協定的缺點而推出。,20,358,巴塞爾銀行監管委員會出臺了,0.95,ok,否
+sup,銀行監理（發照和檢查）,bank supervision,監督誰經營銀行、怎麼經營。,20,358,被稱為銀行監管(banksupervision),0.95,ok,否
+charter,發照,chartering,審查新銀行的申請。,20,358,註冊銀行需要批准，這是防止逆向選擇的一種,0.95,ok,否
+exam,銀行檢查,bank examination,定期檢查是否遵守規定。,20,358,常規的銀行審查，允許監管機構監督銀行是否遵守了資本金要求和限制持有資產的規定,0.95,ok,否
+camels,CAMELS 評等,CAMELS rating,檢查人員給銀行的評等。,20,358,(CAMELSrating),0.95,ok,否
+rma,風險管理評估,assessment of risk management,評估銀行控制風險的程序。,20,359,將重點放在評估銀行關於風險控制的管理程式是否健仝上,0.95,ok,否
+barings,霸菱銀行倒閉,Barings failure,1995 年因交易虧損倒閉。,20,359,1995年巴林銀行破產的例子所證實,0.95,ok,否
+disc,揭露要求,disclosure requirements,要求銀行揭露資產和風險資訊。,20,359,為了確儲存款人和市場掌握更好的資訊，監管機構可以要求銀行遵循一定,0.95,ok,否
+cp,消費者保護,consumer protection,保護資訊不足的消費者。,20,360,對消費者保護的規定有幾,0.95,ok,否
+til,借貸真實,truth in lending,揭露年百分比利率和全部費用。,20,360,由1969年《消費者保護法案》授權,0.95,ok,否
+fcba,公平信用帳單法,Fair Credit Billing Act,說明財務費用、處理帳單爭議。,20,360,《公平信用交易法案》要求債權人,0.95,ok,否
+ecoa,平等信用機會法,Equal Credit Opportunity Act,禁止歧視借款人。,20,361,1974年的《平等信用機會法》,0.95,ok,否
+cra,社區再投資法,Community Reinvestment Act,要求銀行在吸收存款的地區放款。,20,361,《社群再投資法案》則是為了防止,0.95,ok,否
+redline,畫紅線,redlining,拒絕借錢給某些地區。,20,361,即貸款人拒絕對某一特定地區發放,0.95,ok,否
+rc,限制競爭,restrictions on competition,保護銀行不受競爭。,20,361,不斷增強的競爭也會增加銀行從事風險更大的活動的道德風險動機,0.95,ok,否
+intl,國際銀行監理,international banking regulation,銀行能把業務移到其他國家。,20,361,的特殊問題就產生了,0.95,ok,否
+bcci,國際信貸商業銀行,BCCI,由盧森堡監理，卻在 70 多國營業。,20,361,國際信貸商業銀行在包括美國和英國在內的70多個國家開展業務,0.95,ok,否
+c80,1980 年代美國銀行危機,1980s U.S. banking crisis,1981 年後倒閉家數暴增。,20,362,1981年以後，這種形式發生了急劇變化,0.95,ok,否
+fi,金融創新,financial innovation,讓傳統銀行業務變得不賺錢。,20,362,金融創新降低了商業銀行某些傳統業務的盈,0.95,ok,否
+hlt,高度槓桿交易貸款,highly leveraged transaction loans,借給併購和槓桿收購的錢。,20,363,高槓杆性交易貸款,0.95,ok,否
+didmca,存款機構放鬆管制和貨幣控制法,DIDMCA,1980 年把保額從 4 萬提高到 10 萬。,20,363,管制和貨幣控制法》將聯邦存款保險的規定額度從每戶4萬美元提高到10萬美元,0.95,ok,否
+fdicia,FDICIA,FDIC Improvement Act of 1991,1991 年改革存款保險和監理。,20,363,1991年國會透過了《聯邦存款保險公司改善法》,0.95,ok,否
+lcm,最低成本處理法,least-cost resolution,FDIC 要用成本最低的方法處理倒閉銀行。,20,363,聯邦存款保險公司必須使用成本最小的方法關閉破產銀行,0.95,ok,否
+pca,及時糾正措施,prompt corrective action,依資本分五類，及早介入。,20,363,最重要的特徵或許在於迅速採取糾正行動條款,0.95,ok,否
+rbp,風險基礎保費,risk-based insurance premiums,風險高的銀行付較高保費。,20,364,也指示聯邦存款保險公司制定以風險為基礎的保險費率,0.95,ok,否
+lib,金融自由化,financial liberalization,解除利率管制、開放市場。,20,364,銀行危機的一個重要因素是金融自由化,0.95,ok,否
+boom,放款熱潮,lending boom,自由化後放款暴增，尤其房地產。,20,364,在放松管制的環境下，一場貸款風潮爆發了,0.95,ok,否
+forb,監理寬容,regulatory forbearance,日本重蹈美國儲貸危機的覆轍。,20,366,日本正在經歷著美國20世紀80年代類似的監管寬容的問題,0.95,ok,否
+fsa,金融監督廳,Financial Services Agency,1998 年從大藏省獨立出來的日本金融監理機關。,20,366,轉移到金融監管機構(FSA),0.95,ok,否
+dv,似曾相識,déjà vu pattern,各國銀行危機非常相似。,20,367,非常相似的，給我們留下一種似曾相識的感覺,0.95,ok,否
