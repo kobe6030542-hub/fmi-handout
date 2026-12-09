@@ -1,0 +1,60 @@
+﻿id,概念,英文,定義,章,頁碼,證據原文,AI信心,證據比對,人工確認
+thrift,儲蓄機構,thrift institutions,放款重心是個人和家庭的存款機構。,19,336,被統稱為儲蓄機構的儲蓄與貸款銀行、互助儲蓄銀行和信用社,0.95,ok,否
+msb,互助儲蓄銀行,mutual savings banks,存款人擁有的儲蓄銀行，集中在東北部。,19,336,這意味著存款人是銀行的所有者,0.95,ok,否
+mutual,互助所有權,mutual ownership,不發行股票，由存款人擁有。,19,336,互助合作所有制意味著銀行不會發放或出售其股票,0.95,ok,否
+pa,委託—代理問題,principal-agent problem,代理人照自己而不是委託人的利益做事。,19,336,式使公司制企業中存在的委託一代理問題加劇,0.95,ok,否
+sl,儲貸機構,savings and loan associations,集合存款、放長期房貸的儲蓄機構。,19,337,美國國會授予第一家儲蓄與貸款銀行特許經營權,0.95,ok,否
+mort,房貸,mortgages,儲貸機構最主要的資產。,19,337,而其主要的資產（佔總資產的60％）則是抵押貸款,0.95,ok,否
+fhlbb,聯邦住宅貸款銀行委員會,Federal Home Loan Bank Board,1932 年成立的儲貸業監理機關，1989 年裁撤。,19,337,"FederalHomeLoanBankBoard,FHLBB",0.95,ok,否
+fslic,聯邦儲貸保險公司,FSLIC,1934 年成立，保險儲貸機構存款，1989 年裁撤。,19,337,FederalSavingsandLoanlnsurance,0.95,ok,否
+cap,存款利率上限,interest-rate ceilings,儲蓄帳戶利率的法定上限。,19,338,美國國會強制規定了儲蓄與貸款銀行可以為儲蓄,0.95,ok,否
+mma,貨幣市場帳戶,money market accounts,付市場利率，避開利率上限。,19,338,能夠避開利率上限的規定，即貨幣市場賬戶向短,0.95,ok,否
+dereg,放鬆管制,deregulation,1980、1982 年的法律讓儲貸機構可做更多業務。,19,338,金融創新和放松管制導致儲蓄與貸款銀行的勢力擴大,0.95,ok,否
+mh,道德風險,moral hazard,有存款保險，存款人不監督，機構冒過多風險。,19,338,監管手段的弱化以及存款保險導致的道德風險激勵,0.95,ok,否
+rise,利率急升,rising interest rates 1979–1981,資金成本暴增，固定低利房貸收益跟不上。,19,339,利率的急速上升與,0.95,ok,否
+insolv,資不抵債,insolvency,淨值是負的。1982 年底超過一半的儲貸機構如此。,19,339,美國超過半數的儲蓄與貸款銀行的淨值都是負值,0.95,ok,否
+forb,監理寬容,regulatory forbearance,不讓資不抵債的機構倒閉。,19,339,監管寬容（regulatoryforbearance）,0.95,ok,否
+gw,商譽,goodwill,被算進資本的無形資產，用來灌水資本。,19,339,被稱為商譽的無形資,0.95,ok,否
+zombie,殭屍儲貸機構,zombie S&Ls,資不抵債卻還在營業的儲貸機構。,19,339,凱恩給它起了個綽號,0.95,ok,否
+texas,德州溢價,Texas premium,殭屍機構付的比市場高的存款利率。,19,339,(Texaspremium),0.95,ok,否
+ceba,1987 年銀行公平競爭法,Competitive Equality in Banking Act of 1987,給 FSLIC 的錢不夠，還要求繼續寬容。,19,340,銀行公平競爭法案》，但這也不能滿足政府的要求,0.95,ok,否
+fico,融資公司,Financing Corporation,FSLIC 的子公司，借 108 億美元。,19,340,金融公司(FICO)的子公司借取108億美元,0.95,ok,否
+bg,官僚式賭博,bureaucratic gambling,監理者把問題藏起來，賭情況會好轉。,19,340,凱恩將監管者的這種行為形容為,0.95,ok,否
+k5,基汀五人,Keating Five,替林肯儲貸向監理者施壓的 5 位參議員。,19,341,後來人們給他們起了個綽號,0.95,ok,否
+lincoln,林肯儲貸,Lincoln Savings and Loan,1989 年倒閉，納稅人損失約 26 億美元。,19,341,林肯儲蓄與貸款銀行在四89年4月倒閉,0.95,ok,否
+firrea,FIRREA,"Financial Institutions Reform, Recovery, and Enforcement Act of 1989",1989 年收拾儲貸危機的法律。,19,342,"EnforcementAct,FIRREA）於1989年8月3日簽署",0.95,ok,否
+ots,儲蓄機構監理局,Office of Thrift Supervision,接手 FHLBB 的監理工作，2011 年裁撤。,19,342,聯邦住房貸款銀行委員會的監管職能移交給儲蓄管理局,0.95,ok,否
+fdic,聯邦存款保險公司,FDIC,接手 FSLIC 的保險工作。,19,342,而聯邦存款保險公司成為聯邦存款保險體系中唯一的管理部門,0.95,ok,否
+bif,銀行保險基金,Bank Insurance Fund,FDIC 保險銀行存款的基金。,19,342,銀行保險基金（BIF）,0.95,ok,否
+saif,儲蓄協會保險基金,Savings Association Insurance Fund,FDIC 保險儲蓄機構存款的基金。,19,342,儲蓄銀行保險基金（sAIF）,0.95,ok,否
+rtc,清理信託公司,Resolution Trust Corporation,接管並處理資不抵債的儲蓄機構。,19,342,"(ResolutionTrustcorporation,RTC)",0.95,ok,否
+pv,現值,present value,"救援實際成本的現值約 1,500 億美元。",19,342,救援行動實際成本的現值最終會達到,0.95,ok,否
+core,核心資本要求,core capital requirement,FIRREA 從 3% 提高到 8%。,19,342,把對核心資本金充足率的要求從3％提高到了8％,0.95,ok,否
+rr,法定準備金,reserve requirements,儲貸機構也要提，約占總資產 4%。,19,345,和銀行一樣，儲蓄與貸款銀行應該遵守銀行準備金要求,0.95,ok,否
+junk,垃圾債券,junk bonds,1982 年准許持有，FIRREA 要求退出。,19,345,1982年的法令允許儲蓄與貸款銀行持有總計不超,0.95,ok,否
+pass,存摺儲蓄帳戶,passbook savings accounts,過去儲貸機構的主要存款。,19,345,passbooksavingsaccounts,0.95,ok,否
+borrow,借款,borrowed funds,第二大負債，可以拉長負債期限。,19,345,第二大負債是借款,0.95,ok,否
+nwr,淨值比率,net worth ratio,股東權益 ÷ 總資產。,19,345,金融機構的資本金通常用淨值率來衡量,0.95,ok,否
+roe,股東權益報酬率,return on equity,淨利 ÷ 股東權益。,19,345,一個比淨收人更好的指標是股東權益回報率,0.95,ok,否
+secz,房貸證券化,securitized mortgages,讓房貸有很多其他資金來源。,19,347,在第12章，我們曾經介紹過證券化抵押貸款,0.95,ok,否
+cu,信用社,credit unions,會員擁有、服務會員的儲蓄機構。,19,347,第三種型別的儲蓄機構是信用社(creditunion),0.95,ok,否
+cuna,全國信用社協會,Credit Union National Association,最大的信用社同業公會。,19,348,"社協會(CreditUnionNationalAssociation,CUNA)取代",0.95,ok,否
+fcua,聯邦信用社法,Federal Credit Union Act,1934 年，聯邦可以發照給信用社。,19,348,《聯邦信用社法案》(FederalcreditUnionAct),0.95,ok,否
+div,股利,dividends,信用社存款的報酬，不保證。,19,348,其存款資金的收益形式不是利息而是紅利,0.95,ok,否
+vote,一人一票,"one member, one vote",不管存多少錢，每個會員一票。,19,348,每個存款人只擁有一個投票權,0.95,ok,否
+bond,共同聯結,common bond membership,只有特定團體的成員才能加入。,19,348,(commonbondmembership）背後的理念,0.95,ok,否
+cumaa,信用社會員資格法,Credit Union Membership Access Act,1998 年准許不同共同聯結的團體加入同一家信用社。,19,348,並導致信用社會員制準人法案在,0.95,ok,否
+tax,免稅,tax-exempt status,信用社不用繳聯邦所得稅。,19,349,信用社是非營利的，因此不用繳納聯邦稅,0.95,ok,否
+ncua,全國信用社管理局,National Credit Union Administration,監理信用社的聯邦機關。,19,349,NationalcreditUnionAdministration,0.95,ok,否
+ncusif,全國信用社股份保險基金,NCUSIF,保險信用社的存款。,19,349,"lnsuranceFund,NCUSIF)",0.95,ok,否
+corp,州立中央信用社,corporate credit unions,替信用社提供電腦和財務協助。,19,349,它們會在信用社所在地區透過提供計算機和金融協助來為其服務,0.95,ok,否
+usc,美國中央信用社,U.S. Central Credit Union,信用社的中央銀行，服務州立中央信用社。,19,349,1974年，美國中央信用社成立，目的是擔當信用社的中央銀行,0.95,ok,否
+clf,中央流動性融通機構,Central Liquidity Facility,信用社的最後貸款者。,19,349,作為信用社的最後貸款人,0.95,ok,否
+small,信用社規模小,small size of credit unions,大多數信用社資產不到 10 億美元。,19,350,信用社規模較小的原因之一在於共同聯合條件的限制,0.95,ok,否
+eos,規模經濟,economies of scale,信用社合併、加入同業公會的原因。,19,350,信用社之間的合併有助於獲得規模經濟並分散風險,0.95,ok,否
+trade,同業公會,trade associations,很多信用社組織起來共同取得服務。,19,350,解決該問題的一個方法是利用商會,0.95,ok,否
+acct,股金帳戶,share accounts,信用社的存款帳戶。,19,351,信用社主要提供4種型別的賬戶：常規股金賬戶、股金憑證、股金提,0.95,ok,否
+reg,一般股金帳戶,regular share accounts,不能開支票的儲蓄帳戶。,19,351,常規股金賬戶是儲蓄賬戶,0.95,ok,否
+cert,股金存單,share certificates,相當於定期存單。,19,351,股金憑證相當於商業銀行提供的存單,0.95,ok,否
+draft,股金提款帳戶,share draft accounts,相當於支票帳戶。,19,351,股金提款賬戶最早於1974年出現,0.95,ok,否
+auto,車貸,auto loans,原書時占信用社放款將近四成。,19,352,汽車貸款在總貸款中佔40％,0.95,ok,否
